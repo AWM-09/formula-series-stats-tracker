@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-28T17:04:52Z",
+  "updatedAt": "2026-11-29T17:05:56Z",
   "source": "Official FIA documents + MIT-licensed historical F1 penalty compilation",
-  "liveDocumentCount": 8,
+  "liveDocumentCount": 15,
   "liveDocumentsFound": true,
   "bootstrapDocumentsUsed": 0,
   "nextEvent": {
@@ -16,14 +16,171 @@
     "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14",
     "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2026-2072"
   ],
-  "documentsScanned": 8,
+  "documentsScanned": 15,
   "documents": [
+    {
+      "title": "Doc 44 - Final Starting Grid Published on 29.11.26 16:00 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_final_starting_grid.pdf",
+      "published": "2026-11-29T00:00:00Z",
+      "event": "Las Vegas Grand Prix",
+      "bootstrapFallback": false
+    },
+    {
+      "title": "Doc 50 - INFRINGEMENT - F2 Race 2 - T16 lap cancellations Published on 29.11.26 17:48 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_lusail_event_-_infringement_-_f2_race_2_-_t16_lap_cancellations.pdf",
+      "event": "Kush Maini Art Grand Prix",
+      "published": "2026-11-29T00:00:00Z",
+      "season": 2026,
+      "series": "f2",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 49 - INFRINGEMENT - F2 Race 2 track limit violations Published on 29.11.26 17:46 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_lusail_event_-_infringement_-_f2_race_2_track_limit_violations.pdf",
+      "event": "Tasanapol Inthraphuvasak Art Grand Prix",
+      "published": "2026-11-29T00:00:00Z",
+      "season": 2026,
+      "series": "f2",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 48 - INFRINGEMENT - Car 25 - moving under braking Published on 29.11.26 17:36 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_lusail_event_-_infringement_-_car_25_-_moving_under_braking.pdf",
+      "event": "Event not identified",
+      "published": "2026-11-29T00:00:00Z",
+      "season": 2026,
+      "series": "f2",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 47 - INFRINGEMENT - Car 22 - forcing another car off track Published on 29.11.26 17:33 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_lusail_event_-_infringement_-_car_22_-_forcing_another_car_off_track.pdf",
+      "event": "Event not identified",
+      "published": "2026-11-29T00:00:00Z",
+      "season": 2026,
+      "series": "f2",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 46 - INFRINGEMENT - Car 1 - mandatory pit stop violation Published on 29.11.26 17:21 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_lusail_event_-_infringement_-_car_1_-_mandatory_pit_stop_violation.pdf",
+      "event": "Event not identified",
+      "published": "2026-11-29T00:00:00Z",
+      "season": 2026,
+      "series": "f2",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 45 - INFRINGEMENT - Invicta Racing - protective equipment - recon lap Published on 29.11.26 17:20 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_lusail_event_-_infringement_-_invicta_racing_-_protective_equipment_-_recon_lap.pdf",
+      "event": "Event not identified",
+      "published": "2026-11-29T00:00:00Z",
+      "season": 2026,
+      "series": "f2",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 43 - SUMMONS - Car 1 - alleged mandatory pit stop breach Published on 29.11.26 16:53 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_lusail_event_-_summons_-_car_1_-_alleged_mandatory_pit_stop_breach.pdf",
+      "event": "Event not identified",
+      "published": "2026-11-29T00:00:00Z",
+      "season": 2026,
+      "series": "f2",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 42 - SUMMONS - INVICTA TM - Recon Lap - no protective equipment Published on 29.11.26 15:22 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_lusail_event_-_summons_-_invicta_tm_-_recon_lap_-_no_protective_equipment.pdf",
+      "event": "Event not identified",
+      "published": "2026-11-29T00:00:00Z",
+      "season": 2026,
+      "series": "f2",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 40 - F2 Race 2 (Feature) - final starting grid Published on 29.11.26 12:01 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_lusail_event_-_f2_race_2_feature_-_final_starting_grid.pdf",
+      "event": "Kush Maini Art Grand Prix",
+      "published": "2026-11-29T00:00:00Z",
+      "season": 2026,
+      "series": "f2",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 39 - Provisional Starting Grid Published on 28.11.26 21:35 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_provisional_starting_grid.pdf",
+      "published": "2026-11-28T00:00:00Z",
+      "event": "Las Vegas Grand Prix",
+      "bootstrapFallback": false
+    },
+    {
+      "title": "Doc 36 - Infringement - Car 51 - Unnecessarily impeding of Car 5 Published on 28.11.26 21:00 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_infringement_-_car_51_-_unnecessarily_impeding_of_car_5.pdf",
+      "published": "2026-11-28T00:00:00Z",
+      "event": "Qatar Grand Prix",
+      "bootstrapFallback": false
+    },
+    {
+      "title": "Doc 35 - Decision - Qualifying SC2-SC1 Times Published on 28.11.26 20:30 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_decision_-_qualifying_sc2-sc1_times.pdf",
+      "published": "2026-11-28T00:00:00Z",
+      "event": "Qatar Grand Prix",
+      "bootstrapFallback": false
+    },
+    {
+      "title": "Doc 34 - Infringement - Qualifying Deleted Lap Times Published on 28.11.26 20:25 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_infringement_-_qualifying_deleted_lap_times.pdf",
+      "published": "2026-11-28T00:00:00Z",
+      "event": "Qatar Grand Prix",
+      "bootstrapFallback": false
+    },
+    {
+      "title": "Doc 32 - Summons - Car 51 - Alleged impeding of Car 5 Published on 28.11.26 19:50 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_summons_-_car_51_-_alleged_impeding_of_car_5.pdf",
+      "published": "2026-11-28T00:00:00Z",
+      "event": "Qatar Grand Prix",
+      "bootstrapFallback": false
+    },
+    {
+      "title": "Doc 31 - Summons - Car 5 - Alleged impeding by Car 51 Published on 28.11.26 19:50 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_summons_-_car_5_-_alleged_impeding_by_car_51.pdf",
+      "published": "2026-11-28T00:00:00Z",
+      "event": "Qatar Grand Prix",
+      "bootstrapFallback": false
+    },
     {
       "title": "Doc 29 - Infringement - Free Practice 3 Deleted Lap Times Published on 28.11.26 17:00 CET",
       "url": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_infringement_-_free_practice_3_deleted_lap_times.pdf",
       "published": "2026-11-28T00:00:00Z",
       "event": "Qatar Grand Prix",
       "bootstrapFallback": false
+    },
+    {
+      "title": "Doc 39 - F2 Race 2 (Feature) - provisional grid Published on 28.11.26 21:05 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_lusail_event_-_f2_race_2_feature_-_provisional_grid.pdf",
+      "event": "Kush Maini Art Grand Prix",
+      "published": "2026-11-28T00:00:00Z",
+      "season": 2026,
+      "series": "f2",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 36 - INFRINGEMENT - Race 1 - track limit violations Published on 28.11.26 18:58 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_lusail_event_-_infringement_-_race_1_-_track_limit_violations.pdf",
+      "event": "Event not identified",
+      "published": "2026-11-28T00:00:00Z",
+      "season": 2026,
+      "series": "f2",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 35 - INFRINGEMENT - Car 21 - out of position at SCL1 Published on 28.11.26 18:27 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_lusail_event_-_infringement_-_car_21_-_out_of_position_at_scl1.pdf",
+      "event": "Event not identified",
+      "published": "2026-11-28T00:00:00Z",
+      "season": 2026,
+      "series": "f2",
+      "sourceType": "official-fia"
     },
     {
       "title": "Doc 33 - F2 Race 1 (Sprint) - final starting grid Published on 28.11.26 16:15 CET",
@@ -106,7 +263,7 @@
     {
       "title": "Doc 27 - INFRINGEMENT - Car 8 - released in an unsafe condition Published on 27.11.26 20:01 CET",
       "url": "https://www.fia.com/system/files/decision-document/2026_lusail_event_-_infringement_-_car_8_-_released_in_an_unsafe_condition.pdf",
-      "event": "Lusail",
+      "event": "Event not identified",
       "published": "2026-11-27T00:00:00Z",
       "season": 2026,
       "series": "f2",
@@ -115,7 +272,7 @@
     {
       "title": "Doc 26 - DECISION - Car 25 - yellow flag infringement in Qualifying Published on 27.11.26 20:00 CET",
       "url": "https://www.fia.com/system/files/decision-document/2026_lusail_event_-_decision_-_car_25_-_yellow_flag_infringement_in_qualifying.pdf",
-      "event": "Lusail",
+      "event": "Event not identified",
       "published": "2026-11-27T00:00:00Z",
       "season": 2026,
       "series": "f2",
@@ -124,7 +281,7 @@
     {
       "title": "Doc 24 - DECISION - Car 8 - alleged sole cause of red flag in Qualifying Published on 27.11.26 19:28 CET",
       "url": "https://www.fia.com/system/files/decision-document/2026_lusail_event_-_decision_-_car_8_-_alleged_sole_cause_of_red_flag_in_qualifying.pdf",
-      "event": "Lusail",
+      "event": "Event not identified",
       "published": "2026-11-27T00:00:00Z",
       "season": 2026,
       "series": "f2",
@@ -133,7 +290,7 @@
     {
       "title": "Doc 23 - DECISION - Car 23 - alleged sole cause of red flag in Qualifying Published on 27.11.26 19:27 CET",
       "url": "https://www.fia.com/system/files/decision-document/2026_lusail_event_-_decision_-_car_23_-_alleged_sole_cause_of_red_flag_in_qualifying.pdf",
-      "event": "Lusail",
+      "event": "Event not identified",
       "published": "2026-11-27T00:00:00Z",
       "season": 2026,
       "series": "f2",
@@ -142,7 +299,7 @@
     {
       "title": "Doc 22 - DECISION - Car 22 - yellow flag infringement in Qualifying Published on 27.11.26 19:24 CET",
       "url": "https://www.fia.com/system/files/decision-document/2026_lusail_event_-_decision_-_car_22_-_yellow_flag_infringement_in_qualifying.pdf",
-      "event": "Lusail",
+      "event": "Event not identified",
       "published": "2026-11-27T00:00:00Z",
       "season": 2026,
       "series": "f2",
@@ -151,7 +308,7 @@
     {
       "title": "Doc 21 - DECISION - Car 12 - yellow flag infringement in Qualifying Published on 27.11.26 19:23 CET",
       "url": "https://www.fia.com/system/files/decision-document/2026_lusail_event_-_decision_-_car_12_-_yellow_flag_infringement_in_qualifying.pdf",
-      "event": "Lusail",
+      "event": "Event not identified",
       "published": "2026-11-27T00:00:00Z",
       "season": 2026,
       "series": "f2",
@@ -160,7 +317,7 @@
     {
       "title": "Doc 20 - SUMMONS - Car 25 - alleged yellow flag violation Published on 27.11.26 18:14 CET",
       "url": "https://www.fia.com/system/files/decision-document/2026_lusail_event_-_summons_-_car_25_-_alleged_yellow_flag_violation.pdf",
-      "event": "Lusail",
+      "event": "Event not identified",
       "published": "2026-11-27T00:00:00Z",
       "season": 2026,
       "series": "f2",
@@ -169,7 +326,7 @@
     {
       "title": "Doc 19 - SUMMONS - Car 8 - alleged sole cause of red flag Published on 27.11.26 18:12 CET",
       "url": "https://www.fia.com/system/files/decision-document/2026_lusail_event_-_summons_-_car_8_-_alleged_sole_cause_of_red_flag.pdf",
-      "event": "Lusail",
+      "event": "Event not identified",
       "published": "2026-11-27T00:00:00Z",
       "season": 2026,
       "series": "f2",
@@ -178,7 +335,7 @@
     {
       "title": "Doc 18 - SUMMONS - Car 23 - alleged sole cause of red flag Published on 27.11.26 18:10 CET",
       "url": "https://www.fia.com/system/files/decision-document/2026_lusail_event_-_summons_-_car_23_-_alleged_sole_cause_of_red_flag.pdf",
-      "event": "Lusail",
+      "event": "Event not identified",
       "published": "2026-11-27T00:00:00Z",
       "season": 2026,
       "series": "f2",
@@ -187,7 +344,7 @@
     {
       "title": "Doc 17 - INFRINGEMENT - Car 4 practice start - end of FP Published on 27.11.26 17:48 CET",
       "url": "https://www.fia.com/system/files/decision-document/2026_lusail_event_-_infringement_-_car_4_practice_start_-_end_of_fp.pdf",
-      "event": "Lusail",
+      "event": "Event not identified",
       "published": "2026-11-27T00:00:00Z",
       "season": 2026,
       "series": "f2",
@@ -205,7 +362,7 @@
     {
       "title": "Doc 14 - INFRINGEMENT - Practice - Double waved yellow flag Published on 27.11.26 15:24 CET",
       "url": "https://www.fia.com/system/files/decision-document/2026_lusail_event_-_infringement_-_practice_-_double_waved_yellow_flag.pdf",
-      "event": "Lusail",
+      "event": "Event not identified",
       "published": "2026-11-27T00:00:00Z",
       "season": 2026,
       "series": "f2",
@@ -232,7 +389,7 @@
     {
       "title": "Doc 11 - SUMMONS - Car 4 - alleged practice start violation Published on 27.11.26 13:23 CET",
       "url": "https://www.fia.com/system/files/decision-document/2026_lusail_event_-_summons_-_car_4_-_alleged_practice_start_violation.pdf",
-      "event": "Lusail",
+      "event": "Event not identified",
       "published": "2026-11-27T00:00:00Z",
       "season": 2026,
       "series": "f2",
@@ -709,177 +866,6 @@
       "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_f3_race_2_feature_-_final_starting_grid.pdf",
       "event": "Laurens Van Hoepen Art Grand Prix",
       "published": "2025-09-07T00:00:00Z",
-      "season": 2025,
-      "series": "f3",
-      "sourceType": "official-fia"
-    },
-    {
-      "title": "Doc 61 - F3 Race 2 (Feature) - Provisional starting grid Published on 06.09.25 17:29 CET",
-      "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_f3_race_2_feature_-_provisional_starting_grid.pdf",
-      "event": "Laurens Van Hoepen Art Grand Prix",
-      "published": "2025-09-06T00:00:00Z",
-      "season": 2025,
-      "series": "f3",
-      "sourceType": "official-fia"
-    },
-    {
-      "title": "Doc 59 - INFRINGEMENT - Car 29 - Forcing another driver off track Published on 06.09.25 16:50 CET",
-      "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_infringement_-_car_29_-_forcing_another_driver_off_track.pdf",
-      "event": "Monza",
-      "published": "2025-09-06T00:00:00Z",
-      "season": 2025,
-      "series": "f3",
-      "sourceType": "official-fia"
-    },
-    {
-      "title": "Doc 58 - DECISION - Car 19 - Involved in a collision with Car 12 Published on 06.09.25 16:26 CET",
-      "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_decision_-_car_19_-_involved_in_a_collision_with_car_12.pdf",
-      "event": "Monza",
-      "published": "2025-09-06T00:00:00Z",
-      "season": 2025,
-      "series": "f3",
-      "sourceType": "official-fia"
-    },
-    {
-      "title": "Doc 57 - DECISION - Car 12 - Involved in a collision with Car 19 Published on 06.09.25 16:25 CET",
-      "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_decision_-_car_12_-_involved_in_a_collision_with_car_19.pdf",
-      "event": "Monza",
-      "published": "2025-09-06T00:00:00Z",
-      "season": 2025,
-      "series": "f3",
-      "sourceType": "official-fia"
-    },
-    {
-      "title": "Doc 56 - INFRINGEMENT - Car 5 - Leaving track and gaining an advantage over Car 8 Published on 06.09.25 16:21 CET",
-      "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_infringement_-_car_5_-_leaving_track_and_gaining_an_advantage_over_car_8.pdf",
-      "event": "Monza",
-      "published": "2025-09-06T00:00:00Z",
-      "season": 2025,
-      "series": "f3",
-      "sourceType": "official-fia"
-    },
-    {
-      "title": "Doc 55 - INFRINGEMENT - Car 29 - Starting procedure infringement - out of position at SC line one Published on 06.09.25 16:20 CET",
-      "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_infringement_-_car_29_-_starting_procedure_infringement_-_out_of_position_at_sc_line_one.pdf",
-      "event": "Monza",
-      "published": "2025-09-06T00:00:00Z",
-      "season": 2025,
-      "series": "f3",
-      "sourceType": "official-fia"
-    },
-    {
-      "title": "Doc 54 - INFRINGEMENT - Car 17 - Failure to engage start set-up procedure at start of formation lap Published on 06.09.25 16:19 CET",
-      "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_infringement_-_car_17_-_failure_to_engage_start_set-up_procedure_at_start_of_formation_lap.pdf",
-      "event": "Monza",
-      "published": "2025-09-06T00:00:00Z",
-      "season": 2025,
-      "series": "f3",
-      "sourceType": "official-fia"
-    },
-    {
-      "title": "Doc 53 - INFRINGEMENT - Car 2 - Causing a collision Published on 06.09.25 16:11 CET",
-      "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_infringement_-_car_2_-_causing_a_collision.pdf",
-      "event": "Monza",
-      "published": "2025-09-06T00:00:00Z",
-      "season": 2025,
-      "series": "f3",
-      "sourceType": "official-fia"
-    },
-    {
-      "title": "Doc 52 - INFRINGEMENT - Car 28 - Causing a collision Published on 06.09.25 16:05 CET",
-      "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_infringement_-_car_28_-_causing_a_collision.pdf",
-      "event": "Monza",
-      "published": "2025-09-06T00:00:00Z",
-      "season": 2025,
-      "series": "f3",
-      "sourceType": "official-fia"
-    },
-    {
-      "title": "Doc 51 - SUMMONS - Car 8 - Allegedly Car 5 left the track and gained an advantage over Car 8 Published on 06.09.25 15:27 CET",
-      "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_summons_-_car_8_-_allegedly_car_5_left_the_track_and_gained_an_advantage_over_car_8.pdf",
-      "event": "Art Grand Prix",
-      "published": "2025-09-06T00:00:00Z",
-      "season": 2025,
-      "series": "f3",
-      "sourceType": "official-fia"
-    },
-    {
-      "title": "Doc 50 - SUMMONS - Car 5 - Allegedly leaving the track and gaining an advantage over Car 8 Published on 06.09.25 15:27 CET",
-      "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_summons_-_car_5_-_allegedly_leaving_the_track_and_gaining_an_advantage_over_car_8.pdf",
-      "event": "Monza",
-      "published": "2025-09-06T00:00:00Z",
-      "season": 2025,
-      "series": "f3",
-      "sourceType": "official-fia"
-    },
-    {
-      "title": "Doc 49 - SUMMONS - Car 17 - Alleged failure to engage start set-up procedure at start of formation lap Published on 06.09.25 15:24 CET",
-      "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_summons_-_car_17_-_alleged_failure_to_engage_start_set-up_procedure_at_start_of_formation_lap.pdf",
-      "event": "Monza",
-      "published": "2025-09-06T00:00:00Z",
-      "season": 2025,
-      "series": "f3",
-      "sourceType": "official-fia"
-    },
-    {
-      "title": "Doc 48 - SUMMONS - Car 19 - Allegedly involved in a collision with Car 12 Published on 06.09.25 15:21 CET",
-      "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_summons_-_car_19_-_allegedly_involved_in_a_collision_with_car_12.pdf",
-      "event": "Monza",
-      "published": "2025-09-06T00:00:00Z",
-      "season": 2025,
-      "series": "f3",
-      "sourceType": "official-fia"
-    },
-    {
-      "title": "Doc 47 - SUMMONS - Car 12 - Allegedly involved in a collision with Car 19 Published on 06.09.25 15:20 CET",
-      "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_summons_-_car_12_-_allegedly_involved_in_a_collision_with_car_19.pdf",
-      "event": "Monza",
-      "published": "2025-09-06T00:00:00Z",
-      "season": 2025,
-      "series": "f3",
-      "sourceType": "official-fia"
-    },
-    {
-      "title": "Doc 45 - INFRINGEMENT - Race 1 - Lap time cancellations - Turn 11 Published on 06.09.25 13:07 CET",
-      "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_infringement_-_race_1_-_lap_time_cancellations_-_turn_11.pdf",
-      "event": "Monza",
-      "published": "2025-09-06T00:00:00Z",
-      "season": 2025,
-      "series": "f3",
-      "sourceType": "official-fia"
-    },
-    {
-      "title": "Doc 44 - INFRINGEMENT - Race 1 - Lap time cancellations Published on 06.09.25 13:02 CET",
-      "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_infringement_-_race_1_-_lap_time_cancellations_.pdf",
-      "event": "Monza",
-      "published": "2025-09-06T00:00:00Z",
-      "season": 2025,
-      "series": "f3",
-      "sourceType": "official-fia"
-    },
-    {
-      "title": "Doc 43 - SUMMONS - Car 6 - Allegedly involved in a collision with Car 1 and Car 2 Published on 06.09.25 12:42 CET",
-      "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_summons_-_car_6_-_allegedly_involved_in_a_collision_with_car_1_and_car_2.pdf",
-      "event": "Monza",
-      "published": "2025-09-06T00:00:00Z",
-      "season": 2025,
-      "series": "f3",
-      "sourceType": "official-fia"
-    },
-    {
-      "title": "Doc 42 - SUMMONS - Car 2 - Allegedly involved in a collision with Car 1 and Car 6 Published on 06.09.25 12:41 CET",
-      "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_summons_-_car_2_-_allegedly_involved_in_a_collision_with_car_1_and_car_6.pdf",
-      "event": "Monza",
-      "published": "2025-09-06T00:00:00Z",
-      "season": 2025,
-      "series": "f3",
-      "sourceType": "official-fia"
-    },
-    {
-      "title": "Doc 41 - SUMMONS - Car 1 - Allegedly involved in a collision with Car 2 and Car 6 Published on 06.09.25 12:41 CET",
-      "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_summons_-_car_1_-_allegedly_involved_in_a_collision_with_car_2_and_car_6.pdf",
-      "event": "Monza",
-      "published": "2025-09-06T00:00:00Z",
       "season": 2025,
       "series": "f3",
       "sourceType": "official-fia"
@@ -1841,12 +1827,12 @@
   ],
   "penalties": [
     {
-      "id": "fia-series-e9c590a2fcc38f22bd9dc4",
+      "id": "fia-series-cf3945177f71aa11d4a98c",
       "series": "f2",
       "season": 2026,
       "event": "Kush Maini Art Grand Prix",
-      "published": "2026-11-28T00:00:00Z",
-      "date": "2026-11-28T00:00:00Z",
+      "published": "2026-11-29T00:00:00Z",
+      "date": "2026-11-29T00:00:00Z",
       "driver": "",
       "team": "",
       "carNumber": "17",
@@ -1855,8 +1841,8 @@
       "sanctionType": "grid-drop",
       "status": "confirmed",
       "reason": "Car 17 - 5 place grid penalty - Not respecting yellow flags - Stewards' document no. 15",
-      "documentTitle": "Doc 33 - F2 Race 1 (Sprint) - final starting grid Published on 28.11.26 16:15 CET",
-      "sourceUrl": "https://www.fia.com/system/files/decision-document/2026_lusail_event_-_f2_race_1_sprint_-_final_starting_grid.pdf",
+      "documentTitle": "Doc 40 - F2 Race 2 (Feature) - final starting grid Published on 29.11.26 12:01 CET",
+      "sourceUrl": "https://www.fia.com/system/files/decision-document/2026_lusail_event_-_f2_race_2_feature_-_final_starting_grid.pdf",
       "sourceTitle": "Official FIA document",
       "sourceType": "official-fia",
       "sourcePage": "https://www.fia.com/documents/championship/championships/formula-2-championship-44"
@@ -1881,6 +1867,44 @@
       "sourceTitle": "Official FIA document",
       "sourceType": "official-fia",
       "sourcePage": "https://www.fia.com/documents/championships/formula-2-championship-44/season/season-2025-2071"
+    },
+    {
+      "id": "2026|Las Vegas Grand Prix|11|5-place grid drop|https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_final_starting_grid.pdf",
+      "series": "f1",
+      "season": 2026,
+      "event": "Las Vegas Grand Prix",
+      "published": "2026-11-29T00:00:00Z",
+      "driver": "Sergio Pérez",
+      "team": "Cadillac F1 Team",
+      "carNumber": "11",
+      "penalty": "5-place grid drop",
+      "gridPlaces": 5,
+      "sanctionType": "grid-drop",
+      "status": "confirmed",
+      "reason": "Car 11 - 5 place grid penalty - Causing a collision - Stewards' document no. 61 (2026 Las Vegas Grand Prix)",
+      "documentTitle": "Doc 44 - Final Starting Grid Published on 29.11.26 16:00 CET",
+      "sourceUrl": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_final_starting_grid.pdf",
+      "sourceTitle": "Official FIA document",
+      "sourcePage": "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14"
+    },
+    {
+      "id": "2026|Las Vegas Grand Prix|51|3-place grid drop|https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_final_starting_grid.pdf",
+      "series": "f1",
+      "season": 2026,
+      "event": "Las Vegas Grand Prix",
+      "published": "2026-11-29T00:00:00Z",
+      "driver": "Rafael Camara",
+      "team": "Haas F1 Team",
+      "carNumber": "51",
+      "penalty": "3-place grid drop",
+      "gridPlaces": 3,
+      "sanctionType": "grid-drop",
+      "status": "confirmed",
+      "reason": "Car 51 - 3 place grid penalty - Impeding another driver - Stewards' document no. 36 Doc 44 Time 18:00 Garry Connelly Mathieu Remmerie Derek Warwick Amro Al Hamad The Stewards",
+      "documentTitle": "Doc 44 - Final Starting Grid Published on 29.11.26 16:00 CET",
+      "sourceUrl": "https://www.fia.com/system/files/decision-document/2026_qatar_grand_prix_-_final_starting_grid.pdf",
+      "sourceTitle": "Official FIA document",
+      "sourcePage": "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14"
     },
     {
       "id": "historical-ce4f40e4819688815c67",
@@ -11379,7 +11403,7 @@
         2025,
         2026
       ],
-      "documentsScanned": 65,
+      "documentsScanned": 77,
       "penaltyRecords": 2,
       "sourcePages": [
         "https://www.fia.com/events/formula-2-championship/season-2017/fia-formula-2",
@@ -11419,7 +11443,7 @@
         2025,
         2026
       ],
-      "documentsScanned": 27,
+      "documentsScanned": 8,
       "penaltyRecords": 0,
       "sourcePages": [
         "https://www.fia.com/events/fia-formula-3-championship/season-2019/fia-formula-3",
@@ -11439,7 +11463,7 @@
     "url": "https://github.com/j5t3313/F1_Penalties_Dashboard",
     "license": "MIT",
     "licenseUrl": "https://github.com/j5t3313/F1_Penalties_Dashboard/blob/main/LICENSE",
-    "updatedAt": "2026-11-28T17:03:20Z",
+    "updatedAt": "2026-11-29T17:04:01Z",
     "coverage": {
       "2020": {
         "rowsRead": 139,
