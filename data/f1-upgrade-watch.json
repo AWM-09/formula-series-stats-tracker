@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-11-30T21:38:51Z",
+  "updatedAt": "2026-12-02T06:04:29Z",
   "season": 2026,
   "nextRace": {
     "name": "Abu Dhabi Grand Prix",
     "date": "2026-12-06",
     "round": "23"
   },
-  "sourceNewsUpdatedAt": "2026-11-30T21:36:43Z",
+  "sourceNewsUpdatedAt": "2026-12-02T06:01:27Z",
   "aiEnrichment": "local-structured-fallback",
   "teams": [
     {
