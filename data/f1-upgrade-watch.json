@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-02T06:04:29Z",
+  "updatedAt": "2026-12-03T10:29:27Z",
   "season": 2026,
   "nextRace": {
     "name": "Abu Dhabi Grand Prix",
     "date": "2026-12-06",
     "round": "23"
   },
-  "sourceNewsUpdatedAt": "2026-12-02T06:01:27Z",
+  "sourceNewsUpdatedAt": "2026-12-03T10:27:12Z",
   "aiEnrichment": "local-structured-fallback",
   "teams": [
     {
@@ -83,9 +83,39 @@
     },
     {
       "team": "Mercedes",
-      "nextUpgrade": null,
-      "reportedUpdates": [],
-      "status": "not-announced"
+      "nextUpgrade": {
+        "id": "46a94b05a7c195a9:Mercedes",
+        "team": "Mercedes",
+        "season": 2026,
+        "event": "Abu Dhabi Grand Prix",
+        "eventDate": "2026-12-06",
+        "components": [],
+        "status": "reported",
+        "statusLabel": "Reported by publisher",
+        "detail": "With both Formula 1 world titles already wrapped up, Mercedes can afford to dedicate part of its Abu Dhabi weekend to preparations for 2027. Kimi Antonelli and George Russell will run different aerodynamic configurations at Yas Marina, as the Brackley squad seeks a clearer under…",
+        "sourceTitle": "Mercedes to run split specification F1 cars in Abu Dhabi GP to evaluate Sepang upgrade",
+        "sourceUrl": "https://www.autosport.com/f1/news/mercedes-to-run-split-specification-f1-cars-in-abu-dhabi-gp-to-evaluate-sepang-upgrade/10880036/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+        "sourceDate": "2026-12-03",
+        "sourceType": "media-report"
+      },
+      "reportedUpdates": [
+        {
+          "id": "46a94b05a7c195a9:Mercedes",
+          "team": "Mercedes",
+          "season": 2026,
+          "event": "Abu Dhabi Grand Prix",
+          "eventDate": "2026-12-06",
+          "components": [],
+          "status": "reported",
+          "statusLabel": "Reported by publisher",
+          "detail": "With both Formula 1 world titles already wrapped up, Mercedes can afford to dedicate part of its Abu Dhabi weekend to preparations for 2027. Kimi Antonelli and George Russell will run different aerodynamic configurations at Yas Marina, as the Brackley squad seeks a clearer under…",
+          "sourceTitle": "Mercedes to run split specification F1 cars in Abu Dhabi GP to evaluate Sepang upgrade",
+          "sourceUrl": "https://www.autosport.com/f1/news/mercedes-to-run-split-specification-f1-cars-in-abu-dhabi-gp-to-evaluate-sepang-upgrade/10880036/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+          "sourceDate": "2026-12-03",
+          "sourceType": "media-report"
+        }
+      ],
+      "status": "reported"
     },
     {
       "team": "Ferrari",
