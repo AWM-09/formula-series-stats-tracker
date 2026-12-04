@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-03T10:29:27Z",
+  "updatedAt": "2026-12-04T17:17:01Z",
   "source": "Official FIA documents + MIT-licensed historical F1 penalty compilation",
-  "liveDocumentCount": 0,
-  "liveDocumentsFound": false,
-  "bootstrapDocumentsUsed": 1,
+  "liveDocumentCount": 10,
+  "liveDocumentsFound": true,
+  "bootstrapDocumentsUsed": 0,
   "nextEvent": {
     "name": "Abu Dhabi Grand Prix",
     "date": "2026-12-06",
@@ -11,109 +11,172 @@
   },
   "nextEventPenalties": [],
   "nextEventFinalGridFound": false,
-  "nextEventStatus": "unknown",
+  "nextEventStatus": "pending-final-grid",
   "sourcePages": [
     "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14",
     "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2026-2072"
   ],
-  "documentsScanned": 1,
+  "documentsScanned": 10,
   "documents": [
     {
-      "title": "Doc 80 - DECISION - Car 22 - Alleged contact with Car 4 Published on 13.09.26 13:56 CET",
-      "url": "https://www.fia.com/system/files/decision-document/2026_madrid_event_-_decision_-_car_22_-_alleged_contact_with_car_4.pdf",
-      "event": "Madrid",
-      "published": "2026-09-13T00:00:00Z",
+      "title": "Doc 28 - Infringement - Free Practice 2 Deleted Lap Times Published on 04.12.26 17:21 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_infringement_-_free_practice_2_deleted_lap_times.pdf",
+      "published": "2026-12-04T00:00:00Z",
+      "event": "Abu Dhabi Grand Prix",
+      "bootstrapFallback": false
+    },
+    {
+      "title": "Doc 27 - Infringement - Car 18 - Unnecessarily impeding of Car 81 Published on 04.12.26 17:02 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_infringement_-_car_18_-_unnecessarily_impeding_of_car_81.pdf",
+      "published": "2026-12-04T00:00:00Z",
+      "event": "Abu Dhabi Grand Prix",
+      "bootstrapFallback": false
+    },
+    {
+      "title": "Doc 26 - Infringement - Car 10 - Unnecessarily impeding of Car 27 Published on 04.12.26 16:55 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_infringement_-_car_10_-_unnecessarily_impeding_of_car_27.pdf",
+      "published": "2026-12-04T00:00:00Z",
+      "event": "Abu Dhabi Grand Prix",
+      "bootstrapFallback": false
+    },
+    {
+      "title": "Doc 24 - Infringement - Free Practice 2 Deleted Lap Times - Double Yellow Flags Published on 04.12.26 16:35 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_infringement_-_free_practice_2_deleted_lap_times_-_double_yellow_flags.pdf",
+      "published": "2026-12-04T00:00:00Z",
+      "event": "Abu Dhabi Grand Prix",
+      "bootstrapFallback": false
+    },
+    {
+      "title": "Doc 21 - Summons - Car 18 - Alleged impeding of Car 81 Published on 04.12.26 15:24 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_summons_-_car_18_-_alleged_impeding_of_car_81.pdf",
+      "published": "2026-12-04T00:00:00Z",
+      "event": "Abu Dhabi Grand Prix",
+      "bootstrapFallback": false
+    },
+    {
+      "title": "Doc 20 - Summons - Car 81 - Alleged impeding by Car 18 Published on 04.12.26 15:24 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_summons_-_car_81_-_alleged_impeding_by_car_18.pdf",
+      "published": "2026-12-04T00:00:00Z",
+      "event": "Abu Dhabi Grand Prix",
+      "bootstrapFallback": false
+    },
+    {
+      "title": "Doc 19 - Summons - Car 27 - Alleged impeding by Car 10 Published on 04.12.26 15:24 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_summons_-_car_27_-_alleged_impeding_by_car_10.pdf",
+      "published": "2026-12-04T00:00:00Z",
+      "event": "Abu Dhabi Grand Prix",
+      "bootstrapFallback": false
+    },
+    {
+      "title": "Doc 18 - Summons - Car 10 - Alleged impeding of Car 27 Published on 04.12.26 15:12 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_summons_-_car_10_-_alleged_impeding_of_car_27.pdf",
+      "published": "2026-12-04T00:00:00Z",
+      "event": "Abu Dhabi Grand Prix",
+      "bootstrapFallback": false
+    },
+    {
+      "title": "Doc 17 - Infringement - Free Practice 1 Deleted Lap Times Published on 04.12.26 13:05 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_infringement_-_free_practice_1_deleted_lap_times.pdf",
+      "published": "2026-12-04T00:00:00Z",
+      "event": "Abu Dhabi Grand Prix",
+      "bootstrapFallback": false
+    },
+    {
+      "title": "Doc 15 - Infringement - Car 27 - Pit Lane Speeding Published on 04.12.26 11:48 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_infringement_-_car_27_-_pit_lane_speeding.pdf",
+      "published": "2026-12-04T00:00:00Z",
+      "event": "Abu Dhabi Grand Prix",
+      "bootstrapFallback": false
+    },
+    {
+      "title": "Doc 25 - F2 Race 1 (Sprint) - provisional starting grid Published on 04.12.26 16:45 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_f2_race_1_sprint_-_provisional_starting_grid.pdf",
+      "event": "Tuukka Taponen Art Grand Prix",
+      "published": "2026-12-04T00:00:00Z",
       "season": 2026,
-      "series": "f3",
+      "series": "f2",
       "sourceType": "official-fia"
     },
     {
-      "title": "Doc 79 - DECISION - Car 4 - Alleged contact with Car 22 Published on 13.09.26 13:56 CET",
-      "url": "https://www.fia.com/system/files/decision-document/2026_madrid_event_-_decision_-_car_4_-_alleged_contact_with_car_22.pdf",
-      "event": "Madrid",
-      "published": "2026-09-13T00:00:00Z",
+      "title": "Doc 20 - INFRINGEMENT - V2 - F2 Qualifying track limit violations Published on 04.12.26 13:42 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_infringement_-_v2_-_f2_qualifying_track_limit_violations.pdf",
+      "event": "Event not identified",
+      "published": "2026-12-04T00:00:00Z",
       "season": 2026,
-      "series": "f3",
+      "series": "f2",
       "sourceType": "official-fia"
     },
     {
-      "title": "Doc 78 - DECISION - Car 1 - Allegedly leaving the track without justifiable reason Published on 13.09.26 13:52 CET",
-      "url": "https://www.fia.com/system/files/decision-document/2026_madrid_event_-_decision_-_car_1_-_allegedly_leaving_the_track_without_justifiable_reason.pdf",
-      "event": "Madrid",
-      "published": "2026-09-13T00:00:00Z",
+      "title": "Doc 19 - INFRINGEMENT - Qualifying - T16 track limits cancellations Published on 04.12.26 13:34 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_infringement_-_qualifying_-_t16_track_limits_cancellations.pdf",
+      "event": "Tuukka Taponen Art Grand Prix",
+      "published": "2026-12-04T00:00:00Z",
       "season": 2026,
-      "series": "f3",
+      "series": "f2",
       "sourceType": "official-fia"
     },
     {
-      "title": "Doc 77 - DECISION - Car 20 - Allegedly leaving the track without justifiable reason Published on 13.09.26 13:29 CET",
-      "url": "https://www.fia.com/system/files/decision-document/2026_madrid_event_-_decision_-_car_20_-_allegedly_leaving_the_track_without_justifiable_reason.pdf",
-      "event": "Madrid",
-      "published": "2026-09-13T00:00:00Z",
+      "title": "Doc 18 - INFRINGEMENT - Qualifying - track limit violations Published on 04.12.26 13:23 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_infringement_-_qualifying_-_track_limit_violations.pdf",
+      "event": "Event not identified",
+      "published": "2026-12-04T00:00:00Z",
       "season": 2026,
-      "series": "f3",
+      "series": "f2",
       "sourceType": "official-fia"
     },
     {
-      "title": "Doc 75 - INFRINGEMENT - Race 3 (Feature 2) - Lap time cancellations Published on 13.09.26 12:02 CET",
-      "url": "https://www.fia.com/system/files/decision-document/2026_madrid_event_-_infringement_-_race_3_feature_2_-_lap_time_cancellations.pdf",
-      "event": "Kanato Le Art Grand Prix",
-      "published": "2026-09-13T00:00:00Z",
+      "title": "Doc 17 - DECISION - Car 20 - alleged unsafe release in Qualifying Published on 04.12.26 13:15 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_decision_-_car_20_-_alleged_unsafe_release_in_qualifying.pdf",
+      "event": "Event not identified",
+      "published": "2026-12-04T00:00:00Z",
       "season": 2026,
-      "series": "f3",
+      "series": "f2",
       "sourceType": "official-fia"
     },
     {
-      "title": "Doc 74 - SUMMONS - Car 22 - Alleged contact with Car 4 Published on 13.09.26 11:36 CET",
-      "url": "https://www.fia.com/system/files/decision-document/2026_madrid_event_-_summons_-_car_22_-_alleged_contact_with_car_4.pdf",
-      "event": "Madrid",
-      "published": "2026-09-13T00:00:00Z",
+      "title": "Doc 16 - DECISION - Car 5 - alleged unsafe release in Qualifying Published on 04.12.26 13:15 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_decision_-_car_5_-_alleged_unsafe_release_in_qualifying.pdf",
+      "event": "Event not identified",
+      "published": "2026-12-04T00:00:00Z",
       "season": 2026,
-      "series": "f3",
+      "series": "f2",
       "sourceType": "official-fia"
     },
     {
-      "title": "Doc 73 - SUMMONS - Car 4 - Alleged contact with Car 22 Published on 13.09.26 11:35 CET",
-      "url": "https://www.fia.com/system/files/decision-document/2026_madrid_event_-_summons_-_car_4_-_alleged_contact_with_car_22.pdf",
-      "event": "Madrid",
-      "published": "2026-09-13T00:00:00Z",
+      "title": "Doc 14 - INFRINGEMENT - Practice - T16 track limit violations Published on 04.12.26 09:47 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_infringement_-_practice_-_t16_track_limit_violations.pdf",
+      "event": "Tasanapol Inthraphuvasak Art Grand Prix",
+      "published": "2026-12-04T00:00:00Z",
       "season": 2026,
-      "series": "f3",
+      "series": "f2",
       "sourceType": "official-fia"
     },
     {
-      "title": "Doc 72 - SUMMONS - Car 1 - Allegedly leaving the track without a justifiable reason Published on 13.09.26 11:17 CET",
-      "url": "https://www.fia.com/system/files/decision-document/2026_madrid_event_-_summons_-_car_1_-_allegedly_leaving_the_track_without_a_justifiable_reason.pdf",
-      "event": "Madrid",
-      "published": "2026-09-13T00:00:00Z",
+      "title": "Doc 13 - INFRINGEMENT - Practice - DWYF lap cancellations Published on 04.12.26 09:39 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_infringement_-_practice_-_dwyf_lap_cancellations.pdf",
+      "event": "Tuukka Taponen Art Grand Prix",
+      "published": "2026-12-04T00:00:00Z",
       "season": 2026,
-      "series": "f3",
+      "series": "f2",
       "sourceType": "official-fia"
     },
     {
-      "title": "Doc 71 - SUMMONS - Car 20 - Allegedly leaving the track without a justifiable reason Published on 13.09.26 11:14 CET",
-      "url": "https://www.fia.com/system/files/decision-document/2026_madrid_event_-_summons_-_car_20_-_allegedly_leaving_the_track_without_a_justifiable_reason.pdf",
-      "event": "Madrid",
-      "published": "2026-09-13T00:00:00Z",
+      "title": "Doc 12 - INFRINGEMENT - Practice - track limit violations Published on 04.12.26 09:36 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_infringement_-_practice_-_track_limit_violations.pdf",
+      "event": "Tuukka Taponen Art Grand Prix",
+      "published": "2026-12-04T00:00:00Z",
       "season": 2026,
-      "series": "f3",
+      "series": "f2",
       "sourceType": "official-fia"
     },
     {
-      "title": "Doc 69 - F3 Race 3 (Feature 2) - Final starting grid Published on 13.09.26 08:45 CET",
-      "url": "https://www.fia.com/system/files/decision-document/2026_madrid_event_-_f3_race_3_feature_2_-_final_starting_grid.pdf",
-      "event": "Maciej Gladysz Art Grand Prix",
-      "published": "2026-09-13T00:00:00Z",
+      "title": "Doc 11 - INFRINGEMENT - Car 12 - pit lane speeding Published on 04.12.26 09:26 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_infringement_-_car_12_-_pit_lane_speeding.pdf",
+      "event": "Event not identified",
+      "published": "2026-12-04T00:00:00Z",
       "season": 2026,
-      "series": "f3",
+      "series": "f2",
       "sourceType": "official-fia"
-    },
-    {
-      "title": "Doc 52 - Final Starting Grid - Hungarian Grand Prix",
-      "url": "https://www.fia.com/system/files/decision-document/2026_hungarian_grand_prix_-_final_starting_grid.pdf",
-      "published": "2026-07-26T12:00:00Z",
-      "event": "Hungarian Grand Prix",
-      "bootstrapFallback": true
     },
     {
       "title": "Doc 69 - INFRINGEMENT - F2 Race 2 - lap cancellations Published on 07.12.25 13:44 CET",
@@ -811,87 +874,6 @@
     {
       "title": "Doc 25 - INFRINGEMENT - Car 1 - Failure to follow Race Director instructions Published on 05.09.25 17:33 CET",
       "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_infringement_-_car_1_-_failure_to_follow_race_director_instructions.pdf",
-      "event": "Monza",
-      "published": "2025-09-05T00:00:00Z",
-      "season": 2025,
-      "series": "f3",
-      "sourceType": "official-fia"
-    },
-    {
-      "title": "Doc 24 - INFRINGEMENT - Qualifying - Lap time cancellations Published on 05.09.25 17:00 CET",
-      "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_infringement_-_qualifying_-_lap_time_cancellations.pdf",
-      "event": "Monza",
-      "published": "2025-09-05T00:00:00Z",
-      "season": 2025,
-      "series": "f3",
-      "sourceType": "official-fia"
-    },
-    {
-      "title": "Doc 23 - SUMMONS - Car 1 - Alleged failure to follow Race Director instructions Published on 05.09.25 16:46 CET",
-      "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_summons_-_car_1_-_alleged_failure_to_follow_race_director_instructions.pdf",
-      "event": "Monza",
-      "published": "2025-09-05T00:00:00Z",
-      "season": 2025,
-      "series": "f3",
-      "sourceType": "official-fia"
-    },
-    {
-      "title": "Doc 22 - SUMMONS - Car 28 - Alleged failure to follow Race Director instructions Published on 05.09.25 16:45 CET",
-      "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_summons_-_car_28_-_alleged_failure_to_follow_race_director_instructions.pdf",
-      "event": "Monza",
-      "published": "2025-09-05T00:00:00Z",
-      "season": 2025,
-      "series": "f3",
-      "sourceType": "official-fia"
-    },
-    {
-      "title": "Doc 18 - INFRINGEMENT - Practice - Lap time cancellations _ DWYF Published on 05.09.25 12:57 CET",
-      "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_infringement_-_practice_-_lap_time_cancellations_dwyf.pdf",
-      "event": "Laurens Van Hoepen Art Grand Prix",
-      "published": "2025-09-05T00:00:00Z",
-      "season": 2025,
-      "series": "f3",
-      "sourceType": "official-fia"
-    },
-    {
-      "title": "Doc 17 - INFRINGEMENT - Practice - Lap time cancellations Published on 05.09.25 12:57 CET",
-      "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_infringement_-_practice_-_lap_time_cancellations.pdf",
-      "event": "James Wharton Art Grand Prix",
-      "published": "2025-09-05T00:00:00Z",
-      "season": 2025,
-      "series": "f3",
-      "sourceType": "official-fia"
-    },
-    {
-      "title": "Doc 16 - DECISION - Car 21 - Alleged red flag infringement in Practice - below minimum delta time Published on 05.09.25 12:26 CET",
-      "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_decision_-_car_21_-_alleged_red_flag_infringement_in_practice_-_below_minimum_delta_time.pdf",
-      "event": "Monza",
-      "published": "2025-09-05T00:00:00Z",
-      "season": 2025,
-      "series": "f3",
-      "sourceType": "official-fia"
-    },
-    {
-      "title": "Doc 15 - INFRINGEMENT - Car 27 - Pit lane speeding in Practice Published on 05.09.25 12:17 CET",
-      "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_infringement_-_car_27_-_pit_lane_speeding_in_practice.pdf",
-      "event": "Monza",
-      "published": "2025-09-05T00:00:00Z",
-      "season": 2025,
-      "series": "f3",
-      "sourceType": "official-fia"
-    },
-    {
-      "title": "Doc 14 - INFRINGEMENT - Car 20 - Pit lane speeding in Practice Published on 05.09.25 12:16 CET",
-      "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_infringement_-_car_20_-_pit_lane_speeding_in_practice.pdf",
-      "event": "Monza",
-      "published": "2025-09-05T00:00:00Z",
-      "season": 2025,
-      "series": "f3",
-      "sourceType": "official-fia"
-    },
-    {
-      "title": "Doc 13 - SUMMONS - Car 21 - Alleged red flag infringement in Practice - below minimum delta time Published on 05.09.25 11:07 CET",
-      "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_summons_-_car_21_-_alleged_red_flag_infringement_in_practice_-_below_minimum_delta_time_.pdf",
       "event": "Monza",
       "published": "2025-09-05T00:00:00Z",
       "season": 2025,
@@ -1924,63 +1906,6 @@
       "sourceTitle": "Official FIA document",
       "sourceType": "official-fia",
       "sourcePage": "https://www.fia.com/documents/championships/formula-2-championship-44/season/season-2025-2071"
-    },
-    {
-      "id": "2026|Hungarian Grand Prix|11|Pit-lane start|https://www.fia.com/system/files/decision-document/2026_hungarian_grand_prix_-_final_starting_grid.pdf",
-      "series": "f1",
-      "season": 2026,
-      "event": "Hungarian Grand Prix",
-      "published": "2026-07-26T12:00:00Z",
-      "driver": "Sergio Pérez",
-      "team": "Cadillac F1 Team",
-      "carNumber": "11",
-      "penalty": "Pit-lane start",
-      "gridPlaces": null,
-      "sanctionType": "pit-lane-start",
-      "status": "confirmed",
-      "reason": "Car 11 - Required to start from the pit lane - Car modified whilst under Parc Fermé conditions - Stewards' document no. 50 The F1 FORMULA 1 logo, F1 logo, FORMULA 1, FORMULA ONE, F1, FIA FORMULA ONE WORLD CHAMPIONSHIP, GRAND PRIX and related marks are trade marks of Formula One Licensing BV, a Formula 1",
-      "documentTitle": "Doc 52 - Final Starting Grid - Hungarian Grand Prix",
-      "sourceUrl": "https://www.fia.com/system/files/decision-document/2026_hungarian_grand_prix_-_final_starting_grid.pdf",
-      "sourceTitle": "Official FIA document",
-      "sourcePage": "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2026-2072"
-    },
-    {
-      "id": "2026|Hungarian Grand Prix|44|3-place grid drop|https://www.fia.com/system/files/decision-document/2026_hungarian_grand_prix_-_final_starting_grid.pdf",
-      "series": "f1",
-      "season": 2026,
-      "event": "Hungarian Grand Prix",
-      "published": "2026-07-26T12:00:00Z",
-      "driver": "Lewis Hamilton",
-      "team": "Ferrari",
-      "carNumber": "44",
-      "penalty": "3-place grid drop",
-      "gridPlaces": 3,
-      "sanctionType": "grid-drop",
-      "status": "confirmed",
-      "reason": "Car 44 - 3 place grid penalty - Impeding another driver - Stewards' document no. 36",
-      "documentTitle": "Doc 52 - Final Starting Grid - Hungarian Grand Prix",
-      "sourceUrl": "https://www.fia.com/system/files/decision-document/2026_hungarian_grand_prix_-_final_starting_grid.pdf",
-      "sourceTitle": "Official FIA document",
-      "sourcePage": "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2026-2072"
-    },
-    {
-      "id": "2026|Hungarian Grand Prix|12|3-place grid drop|https://www.fia.com/system/files/decision-document/2026_hungarian_grand_prix_-_final_starting_grid.pdf",
-      "series": "f1",
-      "season": 2026,
-      "event": "Hungarian Grand Prix",
-      "published": "2026-07-26T12:00:00Z",
-      "driver": "Andrea Kimi Antonelli",
-      "team": "Mercedes",
-      "carNumber": "12",
-      "penalty": "3-place grid drop",
-      "gridPlaces": 3,
-      "sanctionType": "grid-drop",
-      "status": "confirmed",
-      "reason": "Car 12 - 3 place grid penalty - Failing to slow for yellow flags - Stewards' document no. 41",
-      "documentTitle": "Doc 52 - Final Starting Grid - Hungarian Grand Prix",
-      "sourceUrl": "https://www.fia.com/system/files/decision-document/2026_hungarian_grand_prix_-_final_starting_grid.pdf",
-      "sourceTitle": "Official FIA document",
-      "sourcePage": "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2026-2072"
     },
     {
       "id": "historical-ce4f40e4819688815c67",
@@ -11509,7 +11434,7 @@
         2025,
         2026
       ],
-      "documentsScanned": 46,
+      "documentsScanned": 56,
       "penaltyRecords": 1,
       "sourcePages": [
         "https://www.fia.com/events/formula-2-championship/season-2017/fia-formula-2",
@@ -11521,7 +11446,7 @@
         "https://www.fia.com/documents/championships/formula-2-championship-44/season/season-2023-2042",
         "https://www.fia.com/documents/championships/formula-2-championship-44/season/season-2024-2043",
         "https://www.fia.com/documents/championships/formula-2-championship-44/season/season-2025-2071",
-        "https://www.fia.com/events/formula-2-championship/season-2026/fia-formula-2"
+        "https://www.fia.com/documents/championship/championships/formula-2-championship-44"
       ],
       "coverageNote": "FIA decision-document archives were checked where reachable. An accessible season with no extracted grid sanctions is not proof that no penalties were issued; only explicit grid-drop, back-of-grid and pit-lane-start wording is recorded."
     },
@@ -11549,7 +11474,7 @@
         2025,
         2026
       ],
-      "documentsScanned": 53,
+      "documentsScanned": 34,
       "penaltyRecords": 2,
       "sourcePages": [
         "https://www.fia.com/events/fia-formula-3-championship/season-2019/fia-formula-3",
@@ -11569,7 +11494,7 @@
     "url": "https://github.com/j5t3313/F1_Penalties_Dashboard",
     "license": "MIT",
     "licenseUrl": "https://github.com/j5t3313/F1_Penalties_Dashboard/blob/main/LICENSE",
-    "updatedAt": "2026-12-03T10:27:16Z",
+    "updatedAt": "2026-12-04T17:14:34Z",
     "coverage": {
       "2020": {
         "rowsRead": 139,

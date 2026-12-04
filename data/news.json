@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T10:27:12Z",
+  "updatedAt": "2026-12-04T17:14:19Z",
   "source": "Crash.net, Autosport and FIA RSS",
   "feedStatus": {
     "f1:crashnet": "ok",
@@ -11,6 +11,985 @@
   "aiEnrichment": "local-structured-fallback",
   "aiModel": "",
   "articles": [
+    {
+      "id": "14dbf2ff27a981d3",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Lewis Hamilton reveals why he set up the annual F1 drivers’ dinner",
+      "summary": "Lewis Hamilton sheds light on the annual F1 drivers' dinner in Abu Dhabi.",
+      "link": "https://www.crash.net/f1/news/1111957/1/lewis-hamilton-reveals-why-he-set-annual-f1-drivers-dinner",
+      "published": "2026-12-04T16:53:41Z",
+      "source": "Crash.net",
+      "category": "General",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "b6be5f60fbddc9e8",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "How Stroll activating pit limiter caused “hairy moment” with Piastri in Abu Dhabi GP practice",
+      "summary": "In an otherwise uneventful Formula 1 second practice session at the Abu Dhabi Grand Prix, Lance Stroll provided quite a scare on Friday afternoon. The Canadian complained over the team radio about an issue with his throttle pedal and the Honda power unit, before Oscar Piastri on…",
+      "link": "https://www.autosport.com/f1/news/pit-limiter-mishap-caused-lance-strolls-hairy-moment-with-oscar-piastri/10880518/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "published": "2026-12-04T16:46:36Z",
+      "source": "Autosport",
+      "category": "Technical & rules",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "38b0ea8c219551e9",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Lance Stroll penalised for scary Oscar Piastri incident caused by bizarre gaffe",
+      "summary": "Lance Stroll has been punished for his near-miss with Oscar Piastri in FP2.",
+      "link": "https://www.crash.net/f1/news/1111954/1/lance-stroll-penalised-scary-oscar-piastri-incident-caused-bizarre-gaffe",
+      "published": "2026-12-04T16:18:54Z",
+      "source": "Crash.net",
+      "category": "General",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "f96d94e0fe647425",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Red Bull surprised by McLaren's pace in Abu Dhabi GP practice",
+      "summary": "Of the four top teams in Formula 1, only two still have something to fight for during the final weekend in Abu Dhabi. Red Bull and McLaren are battling for third place in the constructors’ championship, with the winner set to receive more than $10million in additional prize mone…",
+      "link": "https://www.autosport.com/f1/news/we-need-to-find-something-extra-red-bull-surprised-by-mclarens-pace-in-abu-dhabi/10880504/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "published": "2026-12-04T16:16:24Z",
+      "source": "Autosport",
+      "category": "Race weekend",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "McLaren",
+        "Red Bull Racing"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "260e513b9551756c",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "F1 - 2026 Abu Dhabi Grand Prix - Friday Press Conference Transcript",
+      "summary": "Sport news TEAM REPRESENTATIVES - Toto WOLFF (Mercedes), Frédéric VASSEUR (Ferrari), Pedro DE LA ROSA (Aston Martin) Q: Pedro, why don't we start with you? It's fairly unusual for both race drivers to miss the same first practice session. How is it going to impact the rest of th…",
+      "link": "https://www.fia.com/news/f1-2026-abu-dhabi-grand-prix-friday-press-conference-transcript",
+      "published": "2026-12-04T16:00:00Z",
+      "source": "FIA",
+      "category": "Race weekend",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "Mercedes",
+        "Ferrari",
+        "Aston Martin"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "a99b2d1917e5d69f",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "George Russell makes worrying Mercedes admission after Abu Dhabi GP practice",
+      "summary": "George Russell has admitted Mercedes are struggling to match the pace of McLaren and Red Bull at the Abu Dhabi Grand Prix, just five days after securing a one-two finish in Qatar",
+      "link": "https://www.crash.net/f1/news/1111951/1/george-russell-makes-worrying-mercedes-admission-after-abu-dhabi-gp-practice",
+      "published": "2026-12-04T15:35:00Z",
+      "source": "Crash.net",
+      "category": "Race weekend",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "McLaren",
+        "Mercedes",
+        "Red Bull Racing"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "ecd8a7bed9d2c4af",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Five of the best Max Verstappen and Gianpiero Lambiase F1 radio exchanges",
+      "summary": "Max Verstappen and Gianpiero Lambiase have provided plenty of F1 radio gold over the years.",
+      "link": "https://www.crash.net/f1/feature/1092971/1/five-best-max-verstappen-and-gianpiero-lambiase-f1-radio-exchanges",
+      "published": "2026-12-04T15:14:15Z",
+      "source": "Crash.net",
+      "category": "General",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "b1e4cc8e8f5c9cf4",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "F1 – Norris narrowly beats Verstappen in FP2 as McLaren and Red Bull set the pace in Abu Dhabi",
+      "summary": "Sport news Lando Norris topped the timesheets in the second free practice session for the 2026 FIA Formula One Abu Dhabi Grand Prix, the McLaren driver edging out Max Verstappen as the two teams battling for third place in the Constructors’ Championship established themselves at…",
+      "link": "https://www.fia.com/news/f1-norris-narrowly-beats-verstappen-fp2-mclaren-and-red-bull-set-pace-abu-dhabi",
+      "published": "2026-12-04T15:11:00Z",
+      "source": "FIA",
+      "category": "Governance & calendar",
+      "topicTags": [
+        "driver-moves",
+        "regulations"
+      ],
+      "teams": [
+        "McLaren",
+        "Red Bull Racing"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "e8f414311f64d3b5",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Lewis Hamilton’s political moves at Ferrari “not the Lewis I knew” says Jenson Button",
+      "summary": "Jenson Button delivers his verdict on the relationship between Lewis Hamilton and Charles Leclerc at Ferrari.",
+      "link": "https://www.crash.net/f1/news/1111947/1/lewis-hamiltons-political-moves-ferrari-not-lewis-i-knew-says-jenson-button",
+      "published": "2026-12-04T14:57:29Z",
+      "source": "Crash.net",
+      "category": "Driver moves",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "Ferrari"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "ad5f31a68952c129",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Oscar Piastri explains “hairy” Lance Stroll near-miss in F1 practice",
+      "summary": "Oscar Piastri was forced into avoiding action against Lance Stroll in Abu Dhabi FP2",
+      "link": "https://www.crash.net/f1/news/1111945/1/oscar-piastri-explains-hairy-lance-stroll-near-miss-f1-practice",
+      "published": "2026-12-04T14:48:23Z",
+      "source": "Crash.net",
+      "category": "Race weekend",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "590054369ea3294e",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "2026 F1 Abu Dhabi Grand Prix: Friday practice results",
+      "summary": "Full results from Friday’s practice sessions at the 2026 F1 Abu Dhabi Grand Prix",
+      "link": "https://www.crash.net/f1/results/1111876/1/2026-f1-abu-dhabi-grand-prix-friday-practice-results",
+      "published": "2026-12-04T14:10:00Z",
+      "source": "Crash.net",
+      "category": "Race weekend",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "a8bb91d0bcff5e32",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Lando Norris edges Max Verstappen with Ferrari off pace in key Abu Dhabi practice",
+      "summary": "Lando Norris beats Max Verstappen to top Friday practice in Abu Dhabi.",
+      "link": "https://www.crash.net/f1/news/1111940/1/lando-norris-edges-max-verstappen-ferrari-pace-key-abu-dhabi-practice",
+      "published": "2026-12-04T14:07:31Z",
+      "source": "Crash.net",
+      "category": "Race weekend",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "Ferrari"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "ffafb271dedb5e9a",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "F1 Abu Dhabi GP: Norris leads Verstappen in second practice",
+      "summary": "Lando Norris was almost a tenth and a half faster than Max Verstappen during Formula 1's second practice session for the Abu Dhabi Grand Prix, with the two teams fighting for third in the constructors’ championship – McLaren and Red Bull – leading the way. After an opening sessi…",
+      "link": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-fp2-report-10880420/10880420/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "published": "2026-12-04T14:06:20Z",
+      "source": "Autosport",
+      "category": "Race weekend",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "McLaren",
+        "Red Bull Racing"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "578e4009141631c6",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Toto Wolff pokes fun at Christian Horner with ‘pretty good group now’ jibe",
+      "summary": "Toto Wolff appeared to take a cheeky swipe at former F1 rival Christian Horner.",
+      "link": "https://www.crash.net/f1/news/1111931/1/toto-wolff-pokes-fun-christian-horner-pretty-good-group-now-jibe",
+      "published": "2026-12-04T13:46:21Z",
+      "source": "Crash.net",
+      "category": "General",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "065cfab6bc3b3795",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Toto Wolff stands by Cadillac F1 owner criticism but admits “maybe I was a bit harsh”",
+      "summary": "Toto Wolff admits he was \"maybe a bit harsh\" in his criticism of Cadillac's F1 ownership.",
+      "link": "https://www.crash.net/f1/news/1111897/1/toto-wolff-stands-cadillac-f1-owner-criticism-admits-maybe-i-was-bit-harsh",
+      "published": "2026-12-04T13:03:58Z",
+      "source": "Crash.net",
+      "category": "Team news",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "Cadillac"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "8dd9ac8c1fd83971",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Fred Vasseur responds to Lewis Hamilton’s Ferrari intervention on racing rules",
+      "summary": "Ferrari team principal Fred Vasseur responds to Lewis Hamilton's suggestion about racing rules.",
+      "link": "https://www.crash.net/f1/news/1111889/1/fred-vasseur-responds-lewis-hamiltons-ferrari-intervention-racing-rules",
+      "published": "2026-12-04T12:37:30Z",
+      "source": "Crash.net",
+      "category": "Technical & rules",
+      "topicTags": [
+        "regulations"
+      ],
+      "teams": [
+        "Ferrari"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "2a1b3e82428fc5ff",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "F1 Abu Dhabi Grand Prix Friday practice as it happened",
+      "summary": "Follow all the action from Friday practice at the 2026 F1 Abu Dhabi Grand Prix.",
+      "link": "https://www.crash.net/f1/live/1044273/f1-abu-dhabi-grand-prix-live-friday-practice-updates-from-season-finale",
+      "published": "2026-12-04T12:00:00Z",
+      "source": "Crash.net",
+      "category": "Race weekend",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "a4ff267d0fcb8d56",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Mercedes explain delayed introduction of popular F1 2026 innovation",
+      "summary": "James Allison has revealed why Mercedes waited until the Abu Dhabi Grand Prix to introduce their own version of the Macarena wing",
+      "link": "https://www.crash.net/f1/news/1111883/1/mercedes-explain-delayed-introduction-popular-f1-2026-innovation",
+      "published": "2026-12-04T11:25:00Z",
+      "source": "Crash.net",
+      "category": "Technical & rules",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "Mercedes"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "edd0d24444c664a2",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "F1 – Verstappen tops opening practice in Abu Dhabi ahead of Ferrari duo",
+      "summary": "Sport news Max Verstappen topped the opening practice session for the 2026 FIA Formula 1 Abu Dhabi Grand Prix, the Red Bull driver finishing ahead of Ferrari’s Charles Leclerc and Lewis Hamilton at Yas Marina Circuit. Verstappen set a best time of 1:26.381 to finish 0.254 second…",
+      "link": "https://www.fia.com/news/f1-verstappen-tops-opening-practice-abu-dhabi-ahead-ferrari-duo",
+      "published": "2026-12-04T11:04:00Z",
+      "source": "FIA",
+      "category": "Governance & calendar",
+      "topicTags": [
+        "driver-moves",
+        "regulations"
+      ],
+      "teams": [
+        "Ferrari",
+        "Red Bull Racing"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "89a0db1a9c68e576",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "F1 Abu Dhabi GP: Verstappen comfortably quickest in opening practice",
+      "summary": "Max Verstappen once again voiced his dissatisfaction over the team radio, but was still two and a half tenths faster than Charles Leclerc in Formula 1’s Abu Dhabi Grand Prix opening practice. A week after tackling the succession of high-speed corners at the Lusail International…",
+      "link": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-fp1-report-10880338/10880338/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "published": "2026-12-04T10:38:24Z",
+      "source": "Autosport",
+      "category": "Race weekend",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "1a4177a34f6885cc",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Max Verstappen heads Ferraris in first Abu Dhabi practice as Mercedes tests rotating rear wing",
+      "summary": "Max Verstappen sets the pace in opening practice for the season-ending Abu Dhabi.",
+      "link": "https://www.crash.net/f1/news/1111875/1/max-verstappen-heads-ferraris-first-abu-dhabi-practice-mercedes-tests-rotating",
+      "published": "2026-12-04T10:32:39Z",
+      "source": "Crash.net",
+      "category": "Technical & rules",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "Mercedes"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "ec4f742254e8f200",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Lewis Hamilton questions Nico Rosberg’s claim they shared $720,000 Mercedes crash bill",
+      "summary": "Lewis Hamilton has a different recollection to his former Mercedes F1 team-mate Nico Rosberg's version of events.",
+      "link": "https://www.crash.net/f1/news/1111835/1/lewis-hamilton-questions-nico-rosbergs-claim-they-shared-720000-mercedes-crash",
+      "published": "2026-12-04T09:45:39Z",
+      "source": "Crash.net",
+      "category": "General",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "Mercedes"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "f491bdb6f4f0cc5e",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "School's out: F1's weary paddock calls time on 2026 at reflective Abu Dhabi GP",
+      "summary": "With its pomp and oval-style overtaking bonanza, Las Vegas felt like a natural final chord of the 2026 season. The big prizes having long been decided, the Qatar and Abu Dhabi rounds felt like a season overstaying its welcome – the equivalent of bright lights being turned on in…",
+      "link": "https://www.autosport.com/f1/news/schools-out-f1s-weary-paddock-calls-time-on-2026-at-reflective-abu-dhabi-gp/10880319/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "published": "2026-12-04T09:40:16Z",
+      "source": "Autosport",
+      "category": "General",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "bdb7a5f59c53ee91",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Max Verstappen misses F1 drivers’ dinner in Abu Dhabi after family death",
+      "summary": "Max Verstappen missed the end-of-season F1 drivers' dinner after a family bereavement.",
+      "link": "https://www.crash.net/f1/news/1111820/1/max-verstappen-misses-f1-drivers-dinner-after-family-death",
+      "published": "2026-12-04T09:11:58Z",
+      "source": "Crash.net",
+      "category": "General",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "7c5066cfdb9049ee",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Why Norris doesn't even need the simulator to know F1 2027 will be better",
+      "summary": "Following what the FIA called 'refinements' for the Miami Grand Prix, racing has become slightly more natural, but Formula 1 drivers are still eagerly awaiting the further changes for 2027. F1 is moving towards a 60/40 split between the internal combustion engine and electrical…",
+      "link": "https://www.autosport.com/f1/news/why-norris-doesnt-even-need-the-simulator-to-know-f1-2027-will-be-better/10880218/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "published": "2026-12-03T16:34:27Z",
+      "source": "Autosport",
+      "category": "Technical & rules",
+      "topicTags": [
+        "regulations"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "5d0b34e4a8ee79ca",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "George Russell ‘wary’ after FIA president Mohammed Ben Sulayem’s Qatar GP comment controversy",
+      "summary": "George Russell addresses viral moment involving FIA president that caused controversy in Qatar.",
+      "link": "https://www.crash.net/f1/news/1111810/1/george-russell-wary-after-fia-president-mohammed-ben-sulayems-qatar-gp-comment",
+      "published": "2026-12-03T16:31:40Z",
+      "source": "Crash.net",
+      "category": "Governance & calendar",
+      "topicTags": [
+        "regulations"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "04a3a3373919db3a",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "F1 - 2026 Abu Dhabi Grand Prix - Thursday Press Conference Transcript",
+      "summary": "Sport news PART ONE – Lewis HAMILTON (Ferrari), Lando NORRIS (McLaren), Arvid LINDBLAD (Racing Bulls) Q: Lando, why don't we start with you? Final race of the year. The team is fighting for P3 in the Constructors' Championship. You're fighting for P3 in the Drivers' Championship…",
+      "link": "https://www.fia.com/news/f1-2026-abu-dhabi-grand-prix-thursday-press-conference-transcript",
+      "published": "2026-12-03T16:00:00Z",
+      "source": "FIA",
+      "category": "Race weekend",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "McLaren",
+        "Ferrari",
+        "Racing Bulls"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "71fedc87a3683415",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Charles Leclerc backpedals on claim Lewis Hamilton broke Ferrari rule",
+      "summary": "Charles Leclerc U-turns after suggesting Lewis Hamilton broke Ferrari's new rules.",
+      "link": "https://www.crash.net/f1/news/1111809/1/charles-leclerc-backpedals-claim-lewis-hamilton-broke-ferrari-rule",
+      "published": "2026-12-03T15:56:22Z",
+      "source": "Crash.net",
+      "category": "Technical & rules",
+      "topicTags": [
+        "regulations"
+      ],
+      "teams": [
+        "Ferrari"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "aa552446a8953d74",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Kimi Antonelli offers to foot bill at annual F1 driver dinner: “We can go full push”",
+      "summary": "Kimi Antonelli has offered to pick up the bill at the annual end-of-season F1 driver dinner.",
+      "link": "https://www.crash.net/f1/news/1111808/1/kimi-antonelli-offers-foot-bill-annual-f1-driver-dinner-we-can-go-full-push",
+      "published": "2026-12-03T15:18:49Z",
+      "source": "Crash.net",
+      "category": "General",
+      "topicTags": [
+        "driver-moves"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "f9c7651b41dc82f6",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Lance Stroll issues health update after Abu Dhabi GP participation doubts",
+      "summary": "Lance Stroll provides an update on the condition of his back ahead of the Abu Dhabi Grand Prix.",
+      "link": "https://www.crash.net/f1/news/1111807/1/lance-stroll-issues-health-update-after-abu-dhabi-gp-participation-doubts",
+      "published": "2026-12-03T14:54:29Z",
+      "source": "Crash.net",
+      "category": "Race weekend",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "2eafe9096b008cdf",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Mercedes to finally debut own Macarena wing amid Abu Dhabi GP experiments",
+      "summary": "Mercedes set to carry out experiments with its 2026 F1 car at the Abu Dhabi Grand Prix.",
+      "link": "https://www.crash.net/f1/news/1111806/1/mercedes-finally-debut-own-macarena-wing-amid-abu-dhabi-gp-experiments",
+      "published": "2026-12-03T14:35:33Z",
+      "source": "Crash.net",
+      "category": "Technical & rules",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "Mercedes"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "a04697d3ed0c8e47",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Max Verstappen sets one condition for Kimi Antonelli’s Nurburgring 24 Hours dream",
+      "summary": "Max Verstappen and Kimi Antonelli address the prospect of tackling the Nurburgring 24 Hours together.",
+      "link": "https://www.crash.net/f1/news/1111805/1/max-verstappen-sets-one-condition-kimi-antonellis-nurburgring-24-hours-dream",
+      "published": "2026-12-03T13:57:33Z",
+      "source": "Crash.net",
+      "category": "General",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "4575f5aaf6e11dce",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "MotoGP legend Marc Marquez lauded by F1 champion Max Verstappen for retiring on “own terms”",
+      "summary": "Max Verstappen says he respects Marc Marquez's decision to retire from MotoGP.",
+      "link": "https://www.crash.net/f1/news/1111804/1/motogp-legend-marc-marquez-lauded-f1-champion-max-verstappen-retiring-own-terms",
+      "published": "2026-12-03T13:31:23Z",
+      "source": "Crash.net",
+      "category": "General",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "fbc8dde1576dc1f1",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Max Verstappen confirms final F1 race with Red Bull race engineer Gianpiero Lambiase: “I’ll miss him”",
+      "summary": "The Abu Dhabi Grand Prix will mark the last F1 race for Max Verstappen and Gianpiero Lambiase.",
+      "link": "https://www.crash.net/f1/news/1111803/1/max-verstappen-confirms-final-f1-race-gianpiero-lambiase-ill-miss-him",
+      "published": "2026-12-03T13:04:06Z",
+      "source": "Crash.net",
+      "category": "Race weekend",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "Red Bull Racing"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "31b77ba4531f9724",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Herta will not be Cadillac reserve driver in F1 2027",
+      "summary": "Cadillac has announced Colton Herta will not be its reserve driver in the 2027 Formula 1 season, with his plans still to be decided after turning down the role. The American became the series newcomer’s reserve driver in 2026 after ending a seven-year stint in IndyCar, as part o…",
+      "link": "https://www.autosport.com/f1/news/herta-will-not-be-cadillac-reserve-driver-in-f1-2027/10880122/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "published": "2026-12-03T13:03:37Z",
+      "source": "Autosport",
+      "category": "Driver moves",
+      "topicTags": [
+        "driver-moves"
+      ],
+      "teams": [
+        "Cadillac"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "4bd82687fb5e6f64",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Verstappen names the main challenge of racing in the Daytona 24 Hours",
+      "summary": "Max Verstappen has opened up on some of the challenges he expects to face in his Daytona 24 Hours debut in January, although feels the main one will be simply getting used to having a spotter perform callouts over the radio. Under the Verstappen Racing banner and in conjunction…",
+      "link": "https://www.autosport.com/f1/news/max-verstappen-names-the-main-challenge-of-racing-in-the-daytona-24-hours/10880110/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "published": "2026-12-03T12:31:49Z",
+      "source": "Autosport",
+      "category": "General",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "577b9fa066dd5ded",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Hamilton gave Ferrari a plan on how to manage his battles with Leclerc",
+      "summary": "Lewis Hamilton has revealed he “presented a plan” to Ferrari after the Italian Grand Prix on how he and Formula 1 team-mate Charles Leclerc can battle each other fairly. The Ferrari duo have made headlines since the August summer break for their repeated on-track clashes amid a…",
+      "link": "https://www.autosport.com/f1/news/hamilton-gave-ferrari-a-plan-on-how-to-manage-his-battles-with-leclerc/10880103/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "published": "2026-12-03T12:16:06Z",
+      "source": "Autosport",
+      "category": "Race weekend",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "Ferrari"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "b5c3273d54a7294b",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Lewis Hamilton launches humanitarian plea after Rafah visit: “The world needs to step up”",
+      "summary": "Lewis Hamilton has urged governments to take action and launch a \"huge humanitarian rescue mission\" for Gaza.",
+      "link": "https://www.crash.net/f1/news/1111800/1/lewis-hamilton-launches-humanitarian-plea-after-rafah-visit-world-needs-step",
+      "published": "2026-12-03T12:14:44Z",
+      "source": "Crash.net",
+      "category": "General",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "67767a7ecf392ca6",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Cadillac: Wolff speculation on potential F1 team sale is \"unnecessary noise\"",
+      "summary": "Cadillac Formula 1 team boss Marcin Budkowski says Mercedes chief Toto Wolff's criticism of his squad's ownership status is \"unnecessary noise\". The American squad's majority owner TWG Global is known to be considering a sale of at least part of its stake in the squad, amid a le…",
+      "link": "https://www.autosport.com/f1/news/cadillac-toto-wolff-speculation-on-potential-sale-is-unnecessary-noise/10880091/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "published": "2026-12-03T11:58:40Z",
+      "source": "Autosport",
+      "category": "Team news",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "Mercedes",
+        "Cadillac"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "0b0fc599fd64e80a",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Lewis Hamilton “presented a plan” to Ferrari about how to stop Charles Leclerc clashes",
+      "summary": "Lewis Hamilton speaks out about Ferrari's use of team orders and racing Charles Leclerc.",
+      "link": "https://www.crash.net/f1/news/1111798/1/lewis-hamilton-presented-plan-ferrari-about-how-stop-charles-leclerc-clashes",
+      "published": "2026-12-03T11:48:41Z",
+      "source": "Crash.net",
+      "category": "General",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "Ferrari"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "30235e21530126c4",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Marc Marquez snubbed for BBC SPOTY award as F1 champion Kimi Antonelli earns nomination",
+      "summary": "Marc Marquez misses the BBC World Sport Star shortlist despite winning a record eighth MotoGP title and retiring after Valencia's finale.",
+      "link": "https://www.crash.net/motogp/news/1111795/1/marc-marquez-snubbed-bbc-spoty-award-f1-champion-kimi-antonelli-earns",
+      "published": "2026-12-03T10:58:17Z",
+      "source": "Crash.net",
+      "category": "General",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "27d724fb3bfc0286",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Max Verstappen announces heartwarming news with partner Kelly Piquet",
+      "summary": "Max Verstappen and Kelly Piquet share heartwarming news.",
+      "link": "https://www.crash.net/f1/news/1111794/1/max-verstappen-announces-heartwarming-news-partner-kelly-piquet",
+      "published": "2026-12-03T10:32:43Z",
+      "source": "Crash.net",
+      "category": "General",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
     {
       "id": "46a94b05a7c195a9",
       "series": "f1",
@@ -431,978 +1410,6 @@
       "teams": [
         "Haas",
         "Audi"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "da8c3c4b55445651",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Kimi Antonelli’s hopes of racing alongside Max Verstappen addressed by Toto Wolff",
-      "summary": "Toto Wolff has revealed his stance on Kimi Antonelli potentially racing alongside Max Verstappen outside Formula 1",
-      "link": "https://www.crash.net/f1/news/1111767/1/kimi-antonellis-hopes-racing-alongside-max-verstappen-addressed-toto-wolff",
-      "published": "2026-12-01T16:00:00Z",
-      "source": "Crash.net",
-      "category": "General",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "a5c3708ee53f224b",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "FIA reviews F1 start procedures after worrying Qatar GP safety scare",
-      "summary": "The FIA has reinforced its race start procedures following a potentially dangerous incident involving a marshal at the Qatar Grand Prix",
-      "link": "https://www.crash.net/f1/news/1111753/1/fia-reviews-f1-start-procedures-after-worrying-qatar-gp-safety-scare",
-      "published": "2026-12-01T15:15:00Z",
-      "source": "Crash.net",
-      "category": "Governance & calendar",
-      "topicTags": [
-        "regulations"
-      ],
-      "teams": [],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "b39bd485d4192ed8",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Lewis Hamilton questions Qatar GP’s place on F1 calendar without circuit changes",
-      "summary": "Lewis Hamilton has proposed a significant change to the Lusail International Circuit's layout to improve overtaking opportunities",
-      "link": "https://www.crash.net/f1/news/1111738/1/lewis-hamilton-questions-qatar-gps-place-f1-calendar-without-circuit-changes",
-      "published": "2026-12-01T14:30:00Z",
-      "source": "Crash.net",
-      "category": "Governance & calendar",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "8f6dcd1def43f100",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Fernando Alonso’s cheeky Dakar joke highlights Aston Martin’s F1 struggles",
-      "summary": "Fernando Alonso joked about the reliability of his F1 machinery after a suspected power unit issue ended his Qatar Grand Prix",
-      "link": "https://www.crash.net/f1/news/1111707/1/fernando-alonsos-cheeky-dakar-joke-highlights-aston-martins-f1-struggles",
-      "published": "2026-12-01T13:00:00Z",
-      "source": "Crash.net",
-      "category": "Technical & rules",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "Aston Martin"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "e7a81eeead660536",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "George Russell’s private talks with Mercedes revealed amid Max Verstappen feud",
-      "summary": "Bradley Lord has revealed the advice Mercedes gave George Russell following his recent war of words with Max Verstappen.",
-      "link": "https://www.crash.net/f1/news/1111690/1/george-russells-private-talks-mercedes-revealed-amid-max-verstappen-feud",
-      "published": "2026-12-01T12:00:00Z",
-      "source": "Crash.net",
-      "category": "General",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "Mercedes"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "613d18bae1f413d2",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "What actually went wrong with Hamilton’s steering wheel in Qatar",
-      "summary": "One number captures the scale of Ferrari's struggles at Formula 1’s Qatar Grand Prix: Kimi Antonelli finished a minute clear of Lewis Hamilton and Charles Leclerc. Yet that gap does not tell the whole story. For all the struggles Ferrari faced in getting the SF-26 into its opera…",
-      "link": "https://www.autosport.com/f1/news/hamiltons-steering-wheel-issue-in-qatar/10879616/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "published": "2026-12-01T11:50:32Z",
-      "source": "Autosport",
-      "category": "Race weekend",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "Ferrari"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "623d10879eb7e65a",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Kimi Antonelli sends message to Toto Wolff after Qatar GP radio intervention",
-      "summary": "Kimi Antonelli has played down Toto Wolff's concerns over his battle with George Russell at the Qatar Grand Prix.",
-      "link": "https://www.crash.net/f1/news/1111672/1/kimi-antonelli-sends-message-toto-wolff-after-qatar-gp-radio-intervention",
-      "published": "2026-12-01T11:20:00Z",
-      "source": "Crash.net",
-      "category": "Race weekend",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "4996b3e01ad4efbe",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Stefano Domenicali makes defiant statement over future of F1 engines",
-      "summary": "Stefano Domenicali has outlined his vision for Formula 1's future power units ahead of the planned return of V8 engines in 2030.",
-      "link": "https://www.crash.net/f1/news/1111659/1/stefano-domenicali-makes-defiant-statement-over-future-f1-engines",
-      "published": "2026-12-01T10:40:00Z",
-      "source": "Crash.net",
-      "category": "General",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "2539a38e54f2726f",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "What would you like to ask Juan Pablo Montoya?",
-      "summary": "As the 2026 Formula 1 campaign comes to a close at the Abu Dhabi Grand Prix, so does the maiden season of You Ask The Questions, and our final guest will be Juan Pablo Montoya this weekend. Montoya was a frontrunner throughout his five-and-a-half years in F1, during which he cla…",
-      "link": "https://www.autosport.com/f1/news/what-would-you-like-to-ask-juan-pablo-montoya/10856274/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "published": "2026-12-01T10:07:47Z",
-      "source": "Autosport",
-      "category": "Race weekend",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "488124772fd97182",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Colton Herta receives public apology from Will Buxton after brutal criticism",
-      "summary": "Will Buxton has publicly apologised to Colton Herta after his previous criticism of the American driver's decision to walk away from F2",
-      "link": "https://www.crash.net/f1/news/1111626/1/colton-herta-receives-public-apology-will-buxton-after-brutal-criticism",
-      "published": "2026-12-01T09:40:00Z",
-      "source": "Crash.net",
-      "category": "General",
-      "topicTags": [
-        "driver-moves"
-      ],
-      "teams": [],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "88ebe68d00922922",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "What time is the next F1 race? Full Abu Dhabi GP schedule and how to watch",
-      "summary": "The final round of the 2026 Formula 1 season takes place at the Abu Dhabi Grand Prix in the United Arab Emirates.",
-      "link": "https://www.crash.net/f1/news/1111577/1/what-time-next-f1-race-full-abu-dhabi-gp-schedule-and-how-watch",
-      "published": "2026-11-30T16:38:45Z",
-      "source": "Crash.net",
-      "category": "Governance & calendar",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "62cea44c53ea2641",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Kimi Antonelli joins exclusive club of elite drivers with milestone F1 win",
-      "summary": "Kimi Antonelli has just joined a very exclusive F1 club.",
-      "link": "https://www.crash.net/f1/news/1111573/1/kimi-antonelli-joins-exclusive-club-elite-drivers-milestone-f1-win",
-      "published": "2026-11-30T15:28:03Z",
-      "source": "Crash.net",
-      "category": "Driver moves",
-      "topicTags": [
-        "driver-moves"
-      ],
-      "teams": [],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "f9a0eba3597908a3",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Wolff critical of \"all show, no substance\" mooted Cadillac TWG sale",
-      "summary": "Mercedes F1 CEO Toto Wolff says a quick sale of TWG Global's Cadillac shares one year into its Formula 1 tenure is \"exactly what we didn't want\" when the grid was expanded, calling the team \"all show, no substance\". Cadillac finally made its long-awaited F1 debut this year follo…",
-      "link": "https://www.autosport.com/f1/news/all-show-no-substance-toto-wolff-critical-of-mooted-cadillac-twg-sale/10879469/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "published": "2026-11-30T14:56:30Z",
-      "source": "Autosport",
-      "category": "Race weekend",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "Mercedes",
-        "Cadillac"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "a12003b30b4f2d15",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Liam Lawson ‘a bit rude to say the least’ in Arvid Lindblad Qatar GP clash",
-      "summary": "Arvid Lindblad and Liam Lawson react to their clash in Qatar.",
-      "link": "https://www.crash.net/f1/news/1111571/1/liam-lawson-bit-rude-say-least-arvid-lindblad-qatar-gp-clash",
-      "published": "2026-11-30T14:42:19Z",
-      "source": "Crash.net",
-      "category": "General",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "ca09b5885c9193a4",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Toto Wolff attacks Cadillac F1 owner for being “all show, no substance”",
-      "summary": "Toto Wolff speaks out strongly about a potential sale of the Cadillac F1 team.",
-      "link": "https://www.crash.net/f1/news/1111568/1/toto-wolff-attacks-cadillac-f1-owner-being-all-show-no-substance",
-      "published": "2026-11-30T13:57:51Z",
-      "source": "Crash.net",
-      "category": "General",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "Cadillac"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "3e2e4f7cefed2479",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "The $10m fight that remains wide open heading into F1 season finale",
-      "summary": "Red Bull and McLaren is in a finely-poised battle for third heading into an Abu Dhabi F1 showdown.",
-      "link": "https://www.crash.net/f1/news/1111564/1/10m-fight-remains-wide-open-heading-f1-season-finale",
-      "published": "2026-11-30T12:04:53Z",
-      "source": "Crash.net",
-      "category": "General",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "McLaren",
-        "Red Bull Racing"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "35c04d5ead9f933e",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Stroll a doubt for F1's Abu Dhabi GP after back pain in Qatar",
-      "summary": "Aston Martin Formula 1 driver Lance Stroll is a fitness doubt for this weekend’s Abu Dhabi season finale after retiring from the Qatar Grand Prix due to back pain. The 28-year-old completed just 25 of the scheduled 57 laps at Lusail International Circuit on Sunday with the same…",
-      "link": "https://www.autosport.com/f1/news/lance-stroll-a-doubt-for-f1s-abu-dhabi-gp-after-back-pain-in-qatar/10879379/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "published": "2026-11-30T10:36:11Z",
-      "source": "Autosport",
-      "category": "Race weekend",
-      "topicTags": [
-        "driver-moves"
-      ],
-      "teams": [
-        "Aston Martin"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "d425786b02083867",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Lewis Hamilton ‘can’t wait’ for F1 season to end: “I don’t know how I’m still doing this”",
-      "summary": "Lewis Hamilton says he is already looking forward to a break from F1.",
-      "link": "https://www.crash.net/f1/news/1111558/1/lewis-hamilton-cant-wait-f1-season-end-i-dont-know-how-im-still-doing",
-      "published": "2026-11-30T10:34:12Z",
-      "source": "Crash.net",
-      "category": "General",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "498bd510d727fc68",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Charles Leclerc suggests Lewis Hamilton broke Ferrari’s new racing rules at Qatar GP",
-      "summary": "Charles Leclerc hints that Lewis Hamilton did not follow Ferrari's plan.",
-      "link": "https://www.crash.net/f1/news/1111557/1/charles-leclerc-suggests-lewis-hamilton-broke-ferraris-new-racing-rules-qatar-gp",
-      "published": "2026-11-30T10:00:12Z",
-      "source": "Crash.net",
-      "category": "Technical & rules",
-      "topicTags": [
-        "regulations"
-      ],
-      "teams": [
-        "Ferrari"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "b0c2887d899d7863",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "George Russell shows off Qatar GP damage that Mercedes needed a “chainsaw” to remove",
-      "summary": "George Russell reveals the full damage to his Mercedes F1 car.",
-      "link": "https://www.crash.net/f1/news/1111555/1/george-russell-shows-damage-mercedes-needed-chainsaw-remove",
-      "published": "2026-11-30T09:20:39Z",
-      "source": "Crash.net",
-      "category": "General",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "Mercedes"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "f07a5a427c18b178",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Hamilton reveals \"crazy\" steering wheel issue that cost him up to eight seconds in Qatar GP",
-      "summary": "Ferrari secured second place in this year's Formula 1 constructors' championship in Qatar, but the race itself did not give the Maranello-based team much reason to be satisfied. Hamilton and Leclerc crossed the finish line in sixth and seventh at the Lusail International Circuit…",
-      "link": "https://www.autosport.com/f1/news/what-was-the-crazy-steering-wheel-issue-that-cost-lewis-hamilton-up-to-eight-seconds-in-qatar-gp/10879274/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "published": "2026-11-29T22:12:58Z",
-      "source": "Autosport",
-      "category": "Race weekend",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "Ferrari"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "7bf43525490d80ce",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Lance Stroll in doubt for Abu Dhabi GP after back injury forces Qatar retirement",
-      "summary": "Lance Stroll's participation in the season-ending Abu Dhabi Grand Prix is up in the air.",
-      "link": "https://www.crash.net/f1/news/1111553/1/lance-stroll-doubt-abu-dhabi-gp-after-back-injury-forces-qatar-retirement",
-      "published": "2026-11-29T20:52:29Z",
-      "source": "Crash.net",
-      "category": "Race weekend",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "8cf71eb3d010ffeb",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "What caught Mercedes out with Russell’s damage issue in Qatar",
-      "summary": "The first-lap contretemps between Racing Bulls drivers Liam Lawson and Arvid Lindblad had an entirely unexpected effect on the outcome of the Qatar Grand Prix. George Russell converted pole position into the race lead – then, at the start of the second lap, encountered a debris…",
-      "link": "https://www.autosport.com/f1/news/what-caught-mercedes-out-with-russells-damage-issue-in-qatar/10879248/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "published": "2026-11-29T20:49:15Z",
-      "source": "Autosport",
-      "category": "Race weekend",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "Mercedes",
-        "Racing Bulls"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "9c36fe703b5ba572",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Lando Norris frustrated as McLaren admit fault over Qatar GP setback",
-      "summary": "McLaren has identified a clutch issue behind Lando Norris' poor start in Qatar, raising concerns ahead of the F1 season finale",
-      "link": "https://www.crash.net/f1/news/1111552/1/lando-norris-frustrated-mclaren-admit-fault-over-qatar-gp-setback",
-      "published": "2026-11-29T20:40:00Z",
-      "source": "Crash.net",
-      "category": "General",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "McLaren"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "783e39c035fbf050",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Max Verstappen lays bare Red Bull damage at Qatar GP:“Half my car was full of holes”",
-      "summary": "Max Verstappen reveals damage to his Red Bull F1 car after the Qatar Grand Prix.",
-      "link": "https://www.crash.net/f1/news/1111551/1/max-verstappen-lays-bare-red-bull-damage-qatar-gphalf-my-car-was-full-holes",
-      "published": "2026-11-29T20:13:18Z",
-      "source": "Crash.net",
-      "category": "Race weekend",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "Red Bull Racing"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "88fd3e4bbbbb17fe",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "How Ferrari’s drivers reacted to Qatar GP team orders after recent tension",
-      "summary": "Lewis Hamilton and Charles Leclerc have revealed their stance on Ferrari's team orders following their recent on-track clashes",
-      "link": "https://www.crash.net/f1/news/1111550/1/how-ferraris-drivers-reacted-qatar-gp-team-orders-after-recent-tension",
-      "published": "2026-11-29T20:00:00Z",
-      "source": "Crash.net",
-      "category": "General",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "Ferrari"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "a5fd7f540d66c9ab",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Why Kimi Antonelli twice offered to give up Qatar GP win - and George Russell’s response",
-      "summary": "Kimi Antonelli explains why he was willing to give up victory to Mercedes team-mate George Russell.",
-      "link": "https://www.crash.net/f1/news/1111549/1/why-kimi-antonelli-twice-offered-give-qatar-gp-win-and-george-russells-response",
-      "published": "2026-11-29T19:16:30Z",
-      "source": "Crash.net",
-      "category": "General",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "Mercedes"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "795e7fc21fb1a0be",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "F1 – Antonelli wins in Qatar as damage hampers Russell",
-      "summary": "Sport news Kimi Antonelli claimed his 10th victory of the 2026 season in the Qatar Grand Prix, leading home Mercedes team-mate George Russell as Oscar Piastri completed the podium for McLaren. Antonelli overtook Russell during the second round of pit stops, capitalising on damag…",
-      "link": "https://www.fia.com/news/f1-antonelli-wins-qatar-damage-hampers-russell",
-      "published": "2026-11-29T19:12:00Z",
-      "source": "FIA",
-      "category": "Race weekend",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "McLaren",
-        "Mercedes"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "25fc2a9259e01d32",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Lewis Hamilton explains ‘crazy’ time loss after bizarre Qatar GP issue",
-      "summary": "Lewis Hamilton has explained the issues he experienced under Virtual Safety Car conditions during the Qatar Grand Prix",
-      "link": "https://www.crash.net/f1/news/1111547/1/lewis-hamilton-explains-crazy-time-loss-after-bizarre-qatar-gp-issue",
-      "published": "2026-11-29T19:00:00Z",
-      "source": "Crash.net",
-      "category": "Race weekend",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "e374d6c42bbe8897",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Toto Wolff reveals full extent of George Russell’s race-wrecking damage at Qatar GP",
-      "summary": "Toto Wolff sheds light on the damage that George Russell suffered at the Qatar Grand Prix.",
-      "link": "https://www.crash.net/f1/news/1111545/1/toto-wolff-reveals-full-extent-george-russells-race-wrecking-damage-qatar-gp",
-      "published": "2026-11-29T18:49:22Z",
-      "source": "Crash.net",
-      "category": "Race weekend",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "1c11b08002880ec7",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "F1 - 2026 Qatar Grand Prix Post-Race Press Conference Transcript",
-      "summary": "Sport news DRIVERS 1 – Kimi ANTONELLI (Mercedes) 2 – George RUSSELL (Mercedes) 3 – Oscar Piastri (McLaren) TRACK INTERVIEWS (Conducted by Martin Brundle) Q: Oscar, second podium in a row. If you're not in a Mercedes tonight, third was the best you were going to be able to do, an…",
-      "link": "https://www.fia.com/news/f1-2026-qatar-grand-prix-post-race-press-conference-transcript",
-      "published": "2026-11-29T18:31:00Z",
-      "source": "FIA",
-      "category": "Race weekend",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "McLaren",
-        "Mercedes"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "c39a468673366406",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Oscar Piastri makes cheeky Lewis Hamilton-Nico Rosberg Mercedes jab after Qatar GP",
-      "summary": "Oscar Piastri poked fun at Mercedes after the Qatar Grand Prix.",
-      "link": "https://www.crash.net/f1/news/1111543/1/oscar-piastri-makes-cheeky-lewis-hamilton-nico-rosberg-mercedes-jab-after-qatar",
-      "published": "2026-11-29T18:25:16Z",
-      "source": "Crash.net",
-      "category": "Race weekend",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "Mercedes"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "ab7e9b5149a9a948",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "George Russell hits out at ‘unacceptable’ incident that cost him Qatar GP victory",
-      "summary": "George Russell has questioned why a Virtual Safety Car was not deployed before he sustained damage on the second lap of the Qatar Grand Prix",
-      "link": "https://www.crash.net/f1/news/1111541/1/george-russell-hits-out-unacceptable-incident-cost-him-qatar-gp-victory",
-      "published": "2026-11-29T18:10:00Z",
-      "source": "Crash.net",
-      "category": "Race weekend",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "6b2366b4a7707c16",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "New F1 championship standings after the Qatar Grand Prix",
-      "summary": "Updated F1 championship results after the 2026 Qatar Grand Prix.",
-      "link": "https://www.crash.net/f1/results/1111539/1/new-f1-championship-standings-after-qatar-grand-prix",
-      "published": "2026-11-29T17:55:14Z",
-      "source": "Crash.net",
-      "category": "Race weekend",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "7d6951837155bf38",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "F1 Qatar GP: Antonelli wins after Russell sustains Mercedes car damage",
-      "summary": "Kimi Antonelli has snared his 10th victory of the Formula 1 season at the Qatar Grand Prix, defeating an ailing Mercedes team-mate George Russell, as Max Verstappen claimed second in the championship. Antonelli passed long-time leader Russell during the final round of pitstops a…",
-      "link": "https://www.autosport.com/f1/news/f1-qatar-gp-report/10879111/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "published": "2026-11-29T17:44:44Z",
-      "source": "Autosport",
-      "category": "Race weekend",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "Mercedes"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "415ddbe68972d805",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "F1 Qatar Grand Prix: Full race results",
-      "summary": "Full race results from the 2026 F1 Qatar Grand Prix at the Lusail International Circuit",
-      "link": "https://www.crash.net/f1/results/1111536/1/f1-qatar-grand-prix-full-race-results",
-      "published": "2026-11-29T17:35:00Z",
-      "source": "Crash.net",
-      "category": "Race weekend",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "9e7e48c1a56608c9",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Kimi Antonelli wins Qatar GP after damage robs George Russell",
-      "summary": "Kimi Antonelli takes his 10th win of the season at the Qatar Grand Prix.",
-      "link": "https://www.crash.net/f1/race-report/1111534/1/kimi-antonelli-wins-qatar-gp-after-damage-robs-george-russell",
-      "published": "2026-11-29T17:29:23Z",
-      "source": "Crash.net",
-      "category": "Race weekend",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "dae521588cff3dc4",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "F1 Qatar Grand Prix as it happened",
-      "summary": "Follow all the action from the 2026 F1 Qatar Grand Prix.",
-      "link": "https://www.crash.net/f1/live/f1-qatar-grand-prix-live-race-updates-george-russell-pole",
-      "published": "2026-11-29T15:00:00Z",
-      "source": "Crash.net",
-      "category": "Race weekend",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "9dc2da81b5778e1c",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "F1 drivers pay tribute to Marc Marquez: “The best athlete there is”",
-      "summary": "F1 drivers honour Marc Marquez after the legendary rider bows out of MotoGP.",
-      "link": "https://www.crash.net/f1/news/1111436/1/f1-drivers-pay-tribute-marc-marquez-best-athlete-there",
-      "published": "2026-11-29T14:42:56Z",
-      "source": "Crash.net",
-      "category": "General",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "9dc40ed910865499",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Lewis Hamilton claims Ferrari is ‘a year behind everybody’ in major admission",
-      "summary": "Lewis Hamilton has raised concerns over Ferrari's ability to close the power unit performance gap to their Formula 1 rivals",
-      "link": "https://www.crash.net/f1/news/1111435/1/lewis-hamilton-claims-ferrari-year-behind-everybody-major-admission",
-      "published": "2026-11-29T14:25:00Z",
-      "source": "Crash.net",
-      "category": "Technical & rules",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "Ferrari"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "ef3acace0ebcfa92",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "George Russell determined to end ‘pretty rubbish’ run after Qatar GP pole",
-      "summary": "George Russell is looking to reverse his recent Sunday struggles after claiming pole position at the Qatar Grand Prix",
-      "link": "https://www.crash.net/f1/news/1111420/1/george-russell-determined-end-pretty-rubbish-run-after-qatar-gp-pole",
-      "published": "2026-11-29T13:40:00Z",
-      "source": "Crash.net",
-      "category": "Race weekend",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "1374ae53fdb3a6c0",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Why Verstappen thinks Qatar GP reality check is actually positive for Red Bull",
-      "summary": "Things have largely been on an upward trajectory for Max Verstappen and Red Bull over the past few Formula 1 weekends. In fact, since the Spanish Grand Prix in Madrid, Verstappen alone has scored more points than both Mercedes drivers combined, and the same applies when comparin…",
-      "link": "https://www.autosport.com/f1/news/why-max-verstappen-thinks-qatar-gp-reality-check-is-actually-positive-for-red-bull/10879009/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "published": "2026-11-29T12:35:32Z",
-      "source": "Autosport",
-      "category": "Race weekend",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "Mercedes",
-        "Red Bull Racing"
       ],
       "drivers": [],
       "event": "",
