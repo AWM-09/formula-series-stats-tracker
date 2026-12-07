@@ -1,23 +1,40 @@
 {
-  "updatedAt": "2026-12-06T17:24:00Z",
+  "updatedAt": "2026-12-07T22:06:15Z",
   "source": "Official FIA documents + MIT-licensed historical F1 penalty compilation",
-  "liveDocumentCount": 27,
+  "liveDocumentCount": 30,
   "liveDocumentsFound": true,
   "bootstrapDocumentsUsed": 0,
-  "nextEvent": {
-    "name": "Abu Dhabi Grand Prix",
-    "date": "2026-12-06",
-    "round": "23"
-  },
+  "nextEvent": null,
   "nextEventPenalties": [],
-  "nextEventFinalGridFound": true,
-  "nextEventStatus": "no-sanction-listed",
+  "nextEventFinalGridFound": false,
+  "nextEventStatus": "pending-final-grid",
   "sourcePages": [
     "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14",
     "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2026-2072"
   ],
-  "documentsScanned": 27,
+  "documentsScanned": 30,
   "documents": [
+    {
+      "title": "Doc 62 - Infringement - Car 1 - Leaving the track and gaining an advantage Published on 06.12.26 18:35 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_infringement_-_car_1_-_leaving_the_track_and_gaining_an_advantage.pdf",
+      "published": "2026-12-06T00:00:00Z",
+      "event": "Abu Dhabi Grand Prix",
+      "bootstrapFallback": false
+    },
+    {
+      "title": "Doc 61 - Infringement - Race Deleted Lap Times Published on 06.12.26 18:30 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_infringement_-_race_deleted_lap_times.pdf",
+      "published": "2026-12-06T00:00:00Z",
+      "event": "Abu Dhabi Grand Prix",
+      "bootstrapFallback": false
+    },
+    {
+      "title": "Doc 60 - Decision - Car 51 - Alleged failing to follow Race Directors Instructions - Practice Starts Published on 06.12.26 18:22 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_decision_-_car_51_-_alleged_failing_to_follow_race_directors_instructions_-_practice_starts.pdf",
+      "published": "2026-12-06T00:00:00Z",
+      "event": "Abu Dhabi Grand Prix",
+      "bootstrapFallback": false
+    },
     {
       "title": "Doc 58 - Summons - Car 63 - Leaving the track and gaining an advantage by Car 1 Published on 06.12.26 16:02 CET",
       "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_summons_-_car_63_-_leaving_the_track_and_gaining_an_advantage_by_car_1.pdf",
@@ -381,6 +398,96 @@
       "sourceType": "official-fia"
     },
     {
+      "title": "Doc 37 - DECISION - Car 15 - alleged incident with Car 2 at Turn 7 Published on 05.12.26 17:29 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_decision_-_car_15_-_alleged_incident_with_car_2_at_turn_7.pdf",
+      "event": "Event not identified",
+      "published": "2026-12-05T00:00:00Z",
+      "season": 2026,
+      "series": "f2",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 36 - INFRINGEMENT - Car 8 - moved before start lights extinguished Published on 05.12.26 17:27 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_infringement_-_car_8_-_moved_before_start_lights_extinguished.pdf",
+      "event": "Event not identified",
+      "published": "2026-12-05T00:00:00Z",
+      "season": 2026,
+      "series": "f2",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 34 - SUMMONS - Car 5 - alleged incident with Car 9 at Turn 12 Published on 05.12.26 15:49 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_summons_-_car_5_-_alleged_incident_with_car_9_at_turn_12.pdf",
+      "event": "Event not identified",
+      "published": "2026-12-05T00:00:00Z",
+      "season": 2026,
+      "series": "f2",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 33 - SUMMONS - Car 9 - alleged incident with Car 5 at Turn 12 Published on 05.12.26 15:49 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_summons_-_car_9_-_alleged_incident_with_car_5_at_turn_12.pdf",
+      "event": "Event not identified",
+      "published": "2026-12-05T00:00:00Z",
+      "season": 2026,
+      "series": "f2",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 32 - SUMMONS - Car 9 allegedly overtaken by Car 5 off track Published on 05.12.26 15:46 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_summons_-_car_9_allegedly_overtaken_by_car_5_off_track.pdf",
+      "event": "Event not identified",
+      "published": "2026-12-05T00:00:00Z",
+      "season": 2026,
+      "series": "f2",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 31 - SUMMONS - Car 5 allegedly overtook Car 9 off track Published on 05.12.26 15:45 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_summons_-_car_5_allegedly_overtook_car_9_off_track.pdf",
+      "event": "Event not identified",
+      "published": "2026-12-05T00:00:00Z",
+      "season": 2026,
+      "series": "f2",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 30 - SUMMONS - Car 2 - alleged incident with Car 15 at Turn 7 Published on 05.12.26 15:42 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_summons_-_car_2_-_alleged_incident_with_car_15_at_turn_7.pdf",
+      "event": "Event not identified",
+      "published": "2026-12-05T00:00:00Z",
+      "season": 2026,
+      "series": "f2",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 29 - SUMMONS - Car 15 - alleged incident with Car 2 at Turn 7 Published on 05.12.26 15:41 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_summons_-_car_15_-_alleged_incident_with_car_2_at_turn_7.pdf",
+      "event": "Event not identified",
+      "published": "2026-12-05T00:00:00Z",
+      "season": 2026,
+      "series": "f2",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 28 - SUMMONS - Car 8 - allegedly moved before start signal extinguished Published on 05.12.26 15:37 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_summons_-_car_8_-_allegedly_moved_before_start_signal_extinguished.pdf",
+      "event": "Event not identified",
+      "published": "2026-12-05T00:00:00Z",
+      "season": 2026,
+      "series": "f2",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 26 - F2 Race 1 (Sprint) - Final grid Published on 05.12.26 12:15 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_f2_race_1_sprint_-_final_grid.pdf",
+      "event": "Tuukka Taponen Art Grand Prix",
+      "published": "2026-12-05T00:00:00Z",
+      "season": 2026,
+      "series": "f2",
+      "sourceType": "official-fia"
+    },
+    {
       "title": "Doc 28 - Infringement - Free Practice 2 Deleted Lap Times Published on 04.12.26 17:21 CET",
       "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_infringement_-_free_practice_2_deleted_lap_times.pdf",
       "published": "2026-12-04T00:00:00Z",
@@ -449,6 +556,267 @@
       "published": "2026-12-04T00:00:00Z",
       "event": "Abu Dhabi Grand Prix",
       "bootstrapFallback": false
+    },
+    {
+      "title": "Doc 25 - F2 Race 1 (Sprint) - provisional starting grid Published on 04.12.26 16:45 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_f2_race_1_sprint_-_provisional_starting_grid.pdf",
+      "event": "Tuukka Taponen Art Grand Prix",
+      "published": "2026-12-04T00:00:00Z",
+      "season": 2026,
+      "series": "f2",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 20 - INFRINGEMENT - V2 - F2 Qualifying track limit violations Published on 04.12.26 13:42 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_infringement_-_v2_-_f2_qualifying_track_limit_violations.pdf",
+      "event": "Event not identified",
+      "published": "2026-12-04T00:00:00Z",
+      "season": 2026,
+      "series": "f2",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 19 - INFRINGEMENT - Qualifying - T16 track limits cancellations Published on 04.12.26 13:34 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_infringement_-_qualifying_-_t16_track_limits_cancellations.pdf",
+      "event": "Tuukka Taponen Art Grand Prix",
+      "published": "2026-12-04T00:00:00Z",
+      "season": 2026,
+      "series": "f2",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 18 - INFRINGEMENT - Qualifying - track limit violations Published on 04.12.26 13:23 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_infringement_-_qualifying_-_track_limit_violations.pdf",
+      "event": "Event not identified",
+      "published": "2026-12-04T00:00:00Z",
+      "season": 2026,
+      "series": "f2",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 17 - DECISION - Car 20 - alleged unsafe release in Qualifying Published on 04.12.26 13:15 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_decision_-_car_20_-_alleged_unsafe_release_in_qualifying.pdf",
+      "event": "Event not identified",
+      "published": "2026-12-04T00:00:00Z",
+      "season": 2026,
+      "series": "f2",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 16 - DECISION - Car 5 - alleged unsafe release in Qualifying Published on 04.12.26 13:15 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_decision_-_car_5_-_alleged_unsafe_release_in_qualifying.pdf",
+      "event": "Event not identified",
+      "published": "2026-12-04T00:00:00Z",
+      "season": 2026,
+      "series": "f2",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 14 - INFRINGEMENT - Practice - T16 track limit violations Published on 04.12.26 09:47 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_infringement_-_practice_-_t16_track_limit_violations.pdf",
+      "event": "Tasanapol Inthraphuvasak Art Grand Prix",
+      "published": "2026-12-04T00:00:00Z",
+      "season": 2026,
+      "series": "f2",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 13 - INFRINGEMENT - Practice - DWYF lap cancellations Published on 04.12.26 09:39 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_infringement_-_practice_-_dwyf_lap_cancellations.pdf",
+      "event": "Tuukka Taponen Art Grand Prix",
+      "published": "2026-12-04T00:00:00Z",
+      "season": 2026,
+      "series": "f2",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 12 - INFRINGEMENT - Practice - track limit violations Published on 04.12.26 09:36 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_infringement_-_practice_-_track_limit_violations.pdf",
+      "event": "Tuukka Taponen Art Grand Prix",
+      "published": "2026-12-04T00:00:00Z",
+      "season": 2026,
+      "series": "f2",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 11 - INFRINGEMENT - Car 12 - pit lane speeding Published on 04.12.26 09:26 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_infringement_-_car_12_-_pit_lane_speeding.pdf",
+      "event": "Event not identified",
+      "published": "2026-12-04T00:00:00Z",
+      "season": 2026,
+      "series": "f2",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 80 - DECISION - Car 22 - Alleged contact with Car 4 Published on 13.09.26 13:56 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_madrid_event_-_decision_-_car_22_-_alleged_contact_with_car_4.pdf",
+      "event": "Madrid",
+      "published": "2026-09-13T00:00:00Z",
+      "season": 2026,
+      "series": "f3",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 79 - DECISION - Car 4 - Alleged contact with Car 22 Published on 13.09.26 13:56 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_madrid_event_-_decision_-_car_4_-_alleged_contact_with_car_22.pdf",
+      "event": "Madrid",
+      "published": "2026-09-13T00:00:00Z",
+      "season": 2026,
+      "series": "f3",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 77 - DECISION - Car 20 - Allegedly leaving the track without justifiable reason Published on 13.09.26 13:29 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_madrid_event_-_decision_-_car_20_-_allegedly_leaving_the_track_without_justifiable_reason.pdf",
+      "event": "Madrid",
+      "published": "2026-09-13T00:00:00Z",
+      "season": 2026,
+      "series": "f3",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 72 - SUMMONS - Car 1 - Allegedly leaving the track without a justifiable reason Published on 13.09.26 11:17 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_madrid_event_-_summons_-_car_1_-_allegedly_leaving_the_track_without_a_justifiable_reason.pdf",
+      "event": "Madrid",
+      "published": "2026-09-13T00:00:00Z",
+      "season": 2026,
+      "series": "f3",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 71 - SUMMONS - Car 20 - Allegedly leaving the track without a justifiable reason Published on 13.09.26 11:14 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_madrid_event_-_summons_-_car_20_-_allegedly_leaving_the_track_without_a_justifiable_reason.pdf",
+      "event": "Madrid",
+      "published": "2026-09-13T00:00:00Z",
+      "season": 2026,
+      "series": "f3",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 61 - SUMMONS - Car 10 - Alleged failure to engage set-up procedure when leaving grid for formation lap Published on 12.09.26 21:36 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_madrid_event_-_summons_-_car_10_-_alleged_failure_to_engage_set-up_procedure_when_leaving_grid_for_formation_lap.pdf",
+      "event": "Art Grand Prix",
+      "published": "2026-09-12T00:00:00Z",
+      "season": 2026,
+      "series": "f3",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 59 - INFRINGEMENT - Car 29 - Second Pit lane speeding in Race 2 Published on 12.09.26 20:46 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_madrid_event_-_infringement_-_car_29_-_second_pit_lane_speeding_in_race_2.pdf",
+      "event": "Madrid",
+      "published": "2026-09-12T00:00:00Z",
+      "season": 2026,
+      "series": "f3",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 56 - SUMMONS - Car 21 - Allegedly leaving the track and gaining an advantage on Car 6 Published on 12.09.26 20:38 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_madrid_event_-_summons_-_car_21_-_allegedly_leaving_the_track_and_gaining_an_advantage_on_car_6.pdf",
+      "event": "Madrid",
+      "published": "2026-09-12T00:00:00Z",
+      "season": 2026,
+      "series": "f3",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 51 - F3 Race 2 (Feature 1) - Provisional starting grid Published on 12.09.26 15:11 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_madrid_event_-_f3_race_2_feature_1_-_provisional_starting_grid.pdf",
+      "event": "Taito Kato Art Grand Prix",
+      "published": "2026-09-12T00:00:00Z",
+      "season": 2026,
+      "series": "f3",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 48 - INFRINGEMENT - Car 23 - Unsafe release into the path of Car 14 Published on 12.09.26 13:57 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_madrid_event_-_infringement_-_car_23_-_unsafe_release_into_the_path_of_car_14.pdf",
+      "event": "Madrid",
+      "published": "2026-09-12T00:00:00Z",
+      "season": 2026,
+      "series": "f3",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 47 - INFRINGEMENT - Car 15 - Leaving the track and gaining an advantage Published on 12.09.26 13:26 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_madrid_event_-_infringement_-_car_15_-_leaving_the_track_and_gaining_an_advantage.pdf",
+      "event": "Madrid",
+      "published": "2026-09-12T00:00:00Z",
+      "season": 2026,
+      "series": "f3",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 34 - INFRINGEMENT - Qualifying 2 - Lap time cancellations - Double waved yellow flags Published on 11.09.26 21:28 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_madrid_event_-_infringement_-_qualifying_2_-_lap_time_cancellations_-_double_waved_yellow_flags.pdf",
+      "event": "Kanato Le Art Grand Prix",
+      "published": "2026-09-11T00:00:00Z",
+      "season": 2026,
+      "series": "f3",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 31 - INFRINGEMENT - Qualifying 1 - Lap time cancellations Published on 11.09.26 21:15 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_madrid_event_-_infringement_-_qualifying_1_-_lap_time_cancellations.pdf",
+      "event": "Madrid",
+      "published": "2026-09-11T00:00:00Z",
+      "season": 2026,
+      "series": "f3",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 30 - INFRINGEMENT - Car 24 - Failure to follow RD instructions - Escape road instructions Published on 11.09.26 21:08 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_madrid_event_-_infringement_-_car_24_-_failure_to_follow_rd_instructions_-_escape_road_instructions.pdf",
+      "event": "Madrid",
+      "published": "2026-09-11T00:00:00Z",
+      "season": 2026,
+      "series": "f3",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 26 - SUMMONS - Car 24 - Allegedly leaving the track and gaining an advantage Published on 11.09.26 19:34 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_madrid_event_-_summons_-_car_24_-_allegedly_leaving_the_track_and_gaining_an_advantage.pdf",
+      "event": "Madrid",
+      "published": "2026-09-11T00:00:00Z",
+      "season": 2026,
+      "series": "f3",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 24 - INFRINGEMENT - Car 15 - Failure to follow RD instructions - Escape road instructions Published on 11.09.26 14:43 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_madrid_event_-_infringement_-_car_15_-_failure_to_follow_rd_instructions_-_escape_road_instructions.pdf",
+      "event": "Madrid",
+      "published": "2026-09-11T00:00:00Z",
+      "season": 2026,
+      "series": "f3",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 23 - DECISION - Car 16 - Alleged failure to follow RD instructions - Escape road instructions Published on 11.09.26 14:37 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_madrid_event_-_decision_-_car_16_-_alleged_failure_to_follow_rd_instructions_-_escape_road_instructions_.pdf",
+      "event": "Madrid",
+      "published": "2026-09-11T00:00:00Z",
+      "season": 2026,
+      "series": "f3",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 20 - INFRINGEMENT - Practice - Lap time cancellations - Double waved yellow flags Published on 11.09.26 13:37 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_madrid_event_-_infringement_-_practice_-_lap_time_cancellations_-_double_waved_yellow_flags.pdf",
+      "event": "Kanato Le Art Grand Prix",
+      "published": "2026-09-11T00:00:00Z",
+      "season": 2026,
+      "series": "f3",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 16 - SUMMONS - Car 14 - Allegedly impeded by Car 11 in Practice Published on 11.09.26 11:58 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_madrid_event_-_summons_-_car_14_-_allegedly_impeded_by_car_11_in_practice.pdf",
+      "event": "Madrid",
+      "published": "2026-09-11T00:00:00Z",
+      "season": 2026,
+      "series": "f3",
+      "sourceType": "official-fia"
     },
     {
       "title": "Doc 69 - INFRINGEMENT - F2 Race 2 - lap cancellations Published on 07.12.25 13:44 CET",
@@ -865,6 +1233,294 @@
       "sourceType": "official-fia"
     },
     {
+      "title": "Doc 70 - DECISION - Car 10 - Left the track at Turn 4 and allegedly gained an advantage on Car 8 Published on 07.09.25 12:26 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_decision_-_car_10_-_left_the_track_at_turn_4_and_allegedly_gained_an_advantage_on_car_8.pdf",
+      "event": "Monza",
+      "published": "2025-09-07T00:00:00Z",
+      "season": 2025,
+      "series": "f3",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 68 - INFRINGEMENT - Race 2 - Lap time cancellations - Turn 11 Published on 07.09.25 11:41 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_infringement_-_race_2_-_lap_time_cancellations_-_turn_11.pdf",
+      "event": "Monza",
+      "published": "2025-09-07T00:00:00Z",
+      "season": 2025,
+      "series": "f3",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 67 - INFRINGEMENT - Race 2 - Lap time cancellations Published on 07.09.25 11:37 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_infringement_-_race_2_-_lap_time_cancellations.pdf",
+      "event": "James Wharton Art Grand Prix",
+      "published": "2025-09-07T00:00:00Z",
+      "season": 2025,
+      "series": "f3",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 65 - SUMMONS - Car 8 - Allegedly Car 10 left the track and gained an advantage over Car 8 Published on 07.09.25 10:44 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_summons_-_car_8_-_allegedly_car_10_left_the_track_and_gained_an_advantage_over_car_8.pdf",
+      "event": "Art Grand Prix",
+      "published": "2025-09-07T00:00:00Z",
+      "season": 2025,
+      "series": "f3",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 64 - SUMMONS - Car 10 - Allegedly left the track and gained an advantage over Car 8 Published on 07.09.25 10:44 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_summons_-_car_10_-_allegedly_left_the_track_and_gained_an_advantage_over_car_8.pdf",
+      "event": "Monza",
+      "published": "2025-09-07T00:00:00Z",
+      "season": 2025,
+      "series": "f3",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 62 - F3 Race 2 (Feature) - Final starting grid Published on 07.09.25 07:16 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_f3_race_2_feature_-_final_starting_grid.pdf",
+      "event": "Laurens Van Hoepen Art Grand Prix",
+      "published": "2025-09-07T00:00:00Z",
+      "season": 2025,
+      "series": "f3",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 61 - F3 Race 2 (Feature) - Provisional starting grid Published on 06.09.25 17:29 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_f3_race_2_feature_-_provisional_starting_grid.pdf",
+      "event": "Laurens Van Hoepen Art Grand Prix",
+      "published": "2025-09-06T00:00:00Z",
+      "season": 2025,
+      "series": "f3",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 59 - INFRINGEMENT - Car 29 - Forcing another driver off track Published on 06.09.25 16:50 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_infringement_-_car_29_-_forcing_another_driver_off_track.pdf",
+      "event": "Monza",
+      "published": "2025-09-06T00:00:00Z",
+      "season": 2025,
+      "series": "f3",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 58 - DECISION - Car 19 - Involved in a collision with Car 12 Published on 06.09.25 16:26 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_decision_-_car_19_-_involved_in_a_collision_with_car_12.pdf",
+      "event": "Monza",
+      "published": "2025-09-06T00:00:00Z",
+      "season": 2025,
+      "series": "f3",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 57 - DECISION - Car 12 - Involved in a collision with Car 19 Published on 06.09.25 16:25 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_decision_-_car_12_-_involved_in_a_collision_with_car_19.pdf",
+      "event": "Monza",
+      "published": "2025-09-06T00:00:00Z",
+      "season": 2025,
+      "series": "f3",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 56 - INFRINGEMENT - Car 5 - Leaving track and gaining an advantage over Car 8 Published on 06.09.25 16:21 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_infringement_-_car_5_-_leaving_track_and_gaining_an_advantage_over_car_8.pdf",
+      "event": "Monza",
+      "published": "2025-09-06T00:00:00Z",
+      "season": 2025,
+      "series": "f3",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 55 - INFRINGEMENT - Car 29 - Starting procedure infringement - out of position at SC line one Published on 06.09.25 16:20 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_infringement_-_car_29_-_starting_procedure_infringement_-_out_of_position_at_sc_line_one.pdf",
+      "event": "Monza",
+      "published": "2025-09-06T00:00:00Z",
+      "season": 2025,
+      "series": "f3",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 54 - INFRINGEMENT - Car 17 - Failure to engage start set-up procedure at start of formation lap Published on 06.09.25 16:19 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_infringement_-_car_17_-_failure_to_engage_start_set-up_procedure_at_start_of_formation_lap.pdf",
+      "event": "Monza",
+      "published": "2025-09-06T00:00:00Z",
+      "season": 2025,
+      "series": "f3",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 53 - INFRINGEMENT - Car 2 - Causing a collision Published on 06.09.25 16:11 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_infringement_-_car_2_-_causing_a_collision.pdf",
+      "event": "Monza",
+      "published": "2025-09-06T00:00:00Z",
+      "season": 2025,
+      "series": "f3",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 52 - INFRINGEMENT - Car 28 - Causing a collision Published on 06.09.25 16:05 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_infringement_-_car_28_-_causing_a_collision.pdf",
+      "event": "Monza",
+      "published": "2025-09-06T00:00:00Z",
+      "season": 2025,
+      "series": "f3",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 51 - SUMMONS - Car 8 - Allegedly Car 5 left the track and gained an advantage over Car 8 Published on 06.09.25 15:27 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_summons_-_car_8_-_allegedly_car_5_left_the_track_and_gained_an_advantage_over_car_8.pdf",
+      "event": "Art Grand Prix",
+      "published": "2025-09-06T00:00:00Z",
+      "season": 2025,
+      "series": "f3",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 50 - SUMMONS - Car 5 - Allegedly leaving the track and gaining an advantage over Car 8 Published on 06.09.25 15:27 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_summons_-_car_5_-_allegedly_leaving_the_track_and_gaining_an_advantage_over_car_8.pdf",
+      "event": "Monza",
+      "published": "2025-09-06T00:00:00Z",
+      "season": 2025,
+      "series": "f3",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 49 - SUMMONS - Car 17 - Alleged failure to engage start set-up procedure at start of formation lap Published on 06.09.25 15:24 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_summons_-_car_17_-_alleged_failure_to_engage_start_set-up_procedure_at_start_of_formation_lap.pdf",
+      "event": "Monza",
+      "published": "2025-09-06T00:00:00Z",
+      "season": 2025,
+      "series": "f3",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 48 - SUMMONS - Car 19 - Allegedly involved in a collision with Car 12 Published on 06.09.25 15:21 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_summons_-_car_19_-_allegedly_involved_in_a_collision_with_car_12.pdf",
+      "event": "Monza",
+      "published": "2025-09-06T00:00:00Z",
+      "season": 2025,
+      "series": "f3",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 47 - SUMMONS - Car 12 - Allegedly involved in a collision with Car 19 Published on 06.09.25 15:20 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_summons_-_car_12_-_allegedly_involved_in_a_collision_with_car_19.pdf",
+      "event": "Monza",
+      "published": "2025-09-06T00:00:00Z",
+      "season": 2025,
+      "series": "f3",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 45 - INFRINGEMENT - Race 1 - Lap time cancellations - Turn 11 Published on 06.09.25 13:07 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_infringement_-_race_1_-_lap_time_cancellations_-_turn_11.pdf",
+      "event": "Monza",
+      "published": "2025-09-06T00:00:00Z",
+      "season": 2025,
+      "series": "f3",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 44 - INFRINGEMENT - Race 1 - Lap time cancellations Published on 06.09.25 13:02 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_infringement_-_race_1_-_lap_time_cancellations_.pdf",
+      "event": "Monza",
+      "published": "2025-09-06T00:00:00Z",
+      "season": 2025,
+      "series": "f3",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 43 - SUMMONS - Car 6 - Allegedly involved in a collision with Car 1 and Car 2 Published on 06.09.25 12:42 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_summons_-_car_6_-_allegedly_involved_in_a_collision_with_car_1_and_car_2.pdf",
+      "event": "Monza",
+      "published": "2025-09-06T00:00:00Z",
+      "season": 2025,
+      "series": "f3",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 42 - SUMMONS - Car 2 - Allegedly involved in a collision with Car 1 and Car 6 Published on 06.09.25 12:41 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_summons_-_car_2_-_allegedly_involved_in_a_collision_with_car_1_and_car_6.pdf",
+      "event": "Monza",
+      "published": "2025-09-06T00:00:00Z",
+      "season": 2025,
+      "series": "f3",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 41 - SUMMONS - Car 1 - Allegedly involved in a collision with Car 2 and Car 6 Published on 06.09.25 12:41 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_summons_-_car_1_-_allegedly_involved_in_a_collision_with_car_2_and_car_6.pdf",
+      "event": "Monza",
+      "published": "2025-09-06T00:00:00Z",
+      "season": 2025,
+      "series": "f3",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 35 - F3 Race 1 (Sprint) - Provisional starting grid Published on 05.09.25 20:05 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_f3_race_1_sprint_-_provisional_starting_grid.pdf",
+      "event": "Tuukka Taponen Art Grand Prix",
+      "published": "2025-09-05T00:00:00Z",
+      "season": 2025,
+      "series": "f3",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 32 - INFRINGEMENT - Car 28 - Breach of FIA F3 Sporting Regulations Article 24.16 - Plank limitation Published on 05.09.25 19:56 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_infringement_-_car_28_-_breach_of_fia_f3_sporting_regulations_article_24.16_-_plank_limitation.pdf",
+      "event": "Monza",
+      "published": "2025-09-05T00:00:00Z",
+      "season": 2025,
+      "series": "f3",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 24 - INFRINGEMENT - Qualifying - Lap time cancellations Published on 05.09.25 17:00 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_infringement_-_qualifying_-_lap_time_cancellations.pdf",
+      "event": "Monza",
+      "published": "2025-09-05T00:00:00Z",
+      "season": 2025,
+      "series": "f3",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 23 - SUMMONS - Car 1 - Alleged failure to follow Race Director instructions Published on 05.09.25 16:46 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_summons_-_car_1_-_alleged_failure_to_follow_race_director_instructions.pdf",
+      "event": "Monza",
+      "published": "2025-09-05T00:00:00Z",
+      "season": 2025,
+      "series": "f3",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 16 - DECISION - Car 21 - Alleged red flag infringement in Practice - below minimum delta time Published on 05.09.25 12:26 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_decision_-_car_21_-_alleged_red_flag_infringement_in_practice_-_below_minimum_delta_time.pdf",
+      "event": "Monza",
+      "published": "2025-09-05T00:00:00Z",
+      "season": 2025,
+      "series": "f3",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 134 - INFRINGEMENT - Car 2 - Failure to comply with the tyre pressures as per the Technical regulations Published on 01.09.24 14:52 CET",
+      "url": "https://www.fia.com/sites/default/files/decision-document/2024_monza_event_-_infringement_-_car_2_-_failure_to_comply_with_the_tyre_pressures_as_per_the_technical_regulations.pdf",
+      "event": "Event not identified",
+      "published": "2024-09-01T00:00:00Z",
+      "season": 2024,
+      "series": "f3",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 86 - SUMMONS - Car 25 - Allegedly involved in a collision caused by Car 20 Published on 31.08.24 13:48 CET",
+      "url": "https://www.fia.com/sites/default/files/decision-document/2024_monza_event_-_summons_-_car_25_-_allegedly_involved_in_a_collision_caused_by_car_20.pdf",
+      "event": "Art Grand Prix",
+      "published": "2024-08-31T00:00:00Z",
+      "season": 2024,
+      "series": "f3",
+      "sourceType": "official-fia"
+    },
+    {
       "title": "Historical FIA penalty compilation (MIT-licensed)",
       "url": "https://www.fia.com/system/files/decision-document/2025_australian_grand_prix_-_infringement_-_car_30_-_changes_made_during_parc_ferme.pdf",
       "event": "Australia",
@@ -1266,7 +1922,7 @@
     },
     {
       "title": "Historical FIA penalty compilation (MIT-licensed)",
-      "url": "https://www.fia.com/system/files/decision-document/2026_miami_grand_prix_-_infringement_-_car_23_-_track_limits.pdf",
+      "url": "https://www.fia.com/system/files/decision-document/2026_miami_grand_prix_-_infringement_-_car_41_-_parc_ferme.pdf",
       "event": "Miami",
       "published": "",
       "season": 2026,
@@ -1274,7 +1930,7 @@
     },
     {
       "title": "Historical FIA penalty compilation (MIT-licensed)",
-      "url": "https://www.fia.com/system/files/decision-document/2026_miami_grand_prix_-_infringement_-_car_41_-_parc_ferme.pdf",
+      "url": "https://www.fia.com/system/files/decision-document/2026_miami_grand_prix_-_infringement_-_car_6_-_pu_elements_changed_under_parc_ferme.pdf",
       "event": "Miami",
       "published": "",
       "season": 2026,
@@ -1379,6 +2035,14 @@
     {
       "title": "Historical FIA penalty compilation (MIT-licensed)",
       "url": "https://www.fia.com/system/files/decision-document/2026_belgian_grand_prix_-_infringement_-_car_1_-_change_to_pu_element.pdf",
+      "event": "Belgium",
+      "published": "",
+      "season": 2026,
+      "sourceType": "historical-dataset"
+    },
+    {
+      "title": "Historical FIA penalty compilation (MIT-licensed)",
+      "url": "https://www.fia.com/system/files/decision-document/2026_belgian_grand_prix_-_infringement_-_car_18_-_change_to_pu_element.pdf",
       "event": "Belgium",
       "published": "",
       "season": 2026,
@@ -1491,6 +2155,14 @@
     {
       "title": "Historical FIA penalty compilation (MIT-licensed)",
       "url": "https://www.fia.com/system/files/decision-document/2026_spanish_grand_prix_-_infringement_-_car_55_-_impeding_of_car_77.pdf",
+      "event": "Madrid",
+      "published": "",
+      "season": 2026,
+      "sourceType": "historical-dataset"
+    },
+    {
+      "title": "Historical FIA penalty compilation (MIT-licensed)",
+      "url": "https://www.fia.com/system/files/decision-document/2026_spanish_grand_prix_-_infringement_-_car_87_-_pu_elements_changed_during_parc_ferme.pdf",
       "event": "Madrid",
       "published": "",
       "season": 2026,
@@ -1811,6 +2483,48 @@
   ],
   "penalties": [
     {
+      "id": "fia-series-05b077d2d2ef37dc773ab9",
+      "series": "f3",
+      "season": 2026,
+      "event": "Taito Kato Art Grand Prix",
+      "published": "2026-09-12T00:00:00Z",
+      "date": "2026-09-12T00:00:00Z",
+      "driver": "Nandhavud Bhirombhakdi",
+      "team": "",
+      "carNumber": "",
+      "penalty": "5-place grid drop",
+      "gridPlaces": 5,
+      "sanctionType": "grid-drop",
+      "status": "pending",
+      "reason": "yun SHIN Hitech 1:51.876 26 19 Niccolo MACCAGNANI Rodin Motorsport 1:52.700 28 28 Fernando BARRICHELLO * AIX Racing 1:51.935 * PENALTIES Cars 24 & 28 - 10 second time penalties converted to 5 place grid penalties - Causing a collision - Stewards' document nos. 77 & 79 (2026 Monza Event) The F3 FIA FORMULA 3 CHAMPIONSHIP logo, FIA logo, FIA FORMULA 3 CHAMPIONSHIP, FIA FORMULA 3, FORMULA 3, F3 and related marks are trade marks of the Fédération Internationale de L’Automobile and used under exclusive licence. All rights reserved.",
+      "documentTitle": "Doc 51 - F3 Race 2 (Feature 1) - Provisional starting grid Published on 12.09.26 15:11 CET",
+      "sourceUrl": "https://www.fia.com/system/files/decision-document/2026_madrid_event_-_f3_race_2_feature_1_-_provisional_starting_grid.pdf",
+      "sourceTitle": "Official FIA document",
+      "sourceType": "official-fia",
+      "sourcePage": "https://www.fia.com/documents/championship/championships/fia-formula-3-championship-1012"
+    },
+    {
+      "id": "fia-series-767dc6689e2bb94f50dde9",
+      "series": "f3",
+      "season": 2025,
+      "event": "Tuukka Taponen Art Grand Prix",
+      "published": "2025-09-05T00:00:00Z",
+      "date": "2025-09-05T00:00:00Z",
+      "driver": "",
+      "team": "",
+      "carNumber": "16",
+      "penalty": "5-place grid drop",
+      "gridPlaces": 5,
+      "sanctionType": "grid-drop",
+      "status": "pending",
+      "reason": "Car 16 - 10 second time penalty converted to 5 place grid penalty - Causing a collision - Stewards' document no. 73 (2025 Budapest Event) The F3 FIA FORMULA 3 CHAMPIONSHIP logo, FIA logo, FIA FORMULA 3 CHAMPIONSHIP, FIA FORMULA 3, FORMULA 3, F3 and related marks are trade marks of the Fédération Internationale de L’Automobile and used under exclusive licence. All rights reserved. No",
+      "documentTitle": "Doc 35 - F3 Race 1 (Sprint) - Provisional starting grid Published on 05.09.25 20:05 CET",
+      "sourceUrl": "https://www.fia.com/system/files/decision-document/2025_monza_event_-_f3_race_1_sprint_-_provisional_starting_grid.pdf",
+      "sourceTitle": "Official FIA document",
+      "sourceType": "official-fia",
+      "sourcePage": "https://www.fia.com/documents/championships/fia-formula-3-championship-1012/season/season-2025-2071"
+    },
+    {
       "id": "fia-series-ddae3761253bc536286782",
       "series": "f2",
       "season": 2025,
@@ -1859,7 +2573,7 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 273
+      "sourceExcelRow": 279
     },
     {
       "id": "historical-96671230dab9d1f193ea",
@@ -1889,7 +2603,7 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 266
+      "sourceExcelRow": 272
     },
     {
       "id": "historical-0bc64cb819857f9c307d",
@@ -1919,7 +2633,7 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 269
+      "sourceExcelRow": 275
     },
     {
       "id": "historical-093cdea3cbd7a4a321cf",
@@ -1949,7 +2663,7 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 265
+      "sourceExcelRow": 271
     },
     {
       "id": "historical-94a55b9b04ddd88e991c",
@@ -1979,7 +2693,7 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 267
+      "sourceExcelRow": 273
     },
     {
       "id": "historical-7218448c7cc7c2eab69f",
@@ -2009,7 +2723,7 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 109
+      "sourceExcelRow": 111
     },
     {
       "id": "historical-299febb807dbe5d7baad",
@@ -2039,7 +2753,7 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 260
+      "sourceExcelRow": 266
     },
     {
       "id": "historical-85a414455e08ad1a8626",
@@ -2069,7 +2783,7 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 259
+      "sourceExcelRow": 265
     },
     {
       "id": "historical-c112ffd0a4c787cd6382",
@@ -2099,7 +2813,7 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 247
+      "sourceExcelRow": 253
     },
     {
       "id": "historical-b7847136769fa56954f8",
@@ -2129,7 +2843,7 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 258
+      "sourceExcelRow": 264
     },
     {
       "id": "historical-e567ef561bc7849026ad",
@@ -2159,7 +2873,7 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 261
+      "sourceExcelRow": 267
     },
     {
       "id": "historical-2fa95dfad696d0bc96a8",
@@ -2189,7 +2903,7 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 248
+      "sourceExcelRow": 254
     },
     {
       "id": "historical-69f625de113eabac3ac6",
@@ -2219,7 +2933,7 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 338
+      "sourceExcelRow": 344
     },
     {
       "id": "historical-3702dfcc21f55c2ea265",
@@ -2249,7 +2963,7 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 174
+      "sourceExcelRow": 178
     },
     {
       "id": "historical-19235d8d43028c521810",
@@ -2279,7 +2993,7 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 175
+      "sourceExcelRow": 179
     },
     {
       "id": "historical-858c8055a7e4d0755cd4",
@@ -2309,7 +3023,37 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 183
+      "sourceExcelRow": 187
+    },
+    {
+      "id": "historical-061395e9af29b455c322",
+      "series": "f1",
+      "season": 2026,
+      "round": 4,
+      "event": "Miami",
+      "date": "",
+      "published": "",
+      "driver": "Isack Hadjar",
+      "team": "Red Bull",
+      "carNumber": "",
+      "session": "Q",
+      "lap": null,
+      "penalty": "Pit-lane start",
+      "gridPlaces": null,
+      "sanctionType": "pit-lane-start",
+      "status": "confirmed",
+      "reason": "Changes made under parc ferme · Grid Penalty",
+      "allegation": "Changes made under parc ferme",
+      "outcome": "Grid Penalty",
+      "penaltyPoints": null,
+      "timePenaltySeconds": null,
+      "fine": null,
+      "stewards": "Nish Shetty, Natalie Corsmit, Vitantonio Liuzzi, Steve Pence",
+      "sourceUrl": "https://www.fia.com/system/files/decision-document/2026_miami_grand_prix_-_infringement_-_car_6_-_pu_elements_changed_under_parc_ferme.pdf",
+      "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
+      "sourceType": "historical-dataset",
+      "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
+      "sourceExcelRow": 45
     },
     {
       "id": "historical-ed1e48ecd58e4535645c",
@@ -2342,36 +3086,6 @@
       "sourceExcelRow": 32
     },
     {
-      "id": "historical-b73630b25cfbc40834db",
-      "series": "f1",
-      "season": 2026,
-      "round": 4,
-      "event": "Miami",
-      "date": "",
-      "published": "",
-      "driver": "Alexander Albon",
-      "team": "Williams",
-      "carNumber": "",
-      "session": "SQ",
-      "lap": null,
-      "penalty": "Grid penalty · places not specified",
-      "gridPlaces": null,
-      "sanctionType": "grid-drop",
-      "status": "confirmed",
-      "reason": "Exceeded Track Limits · Grid Penalty",
-      "allegation": "Exceeded Track Limits",
-      "outcome": "Grid Penalty",
-      "penaltyPoints": null,
-      "timePenaltySeconds": 5,
-      "fine": null,
-      "stewards": "Nish Shetty, Natalie Corsmit, Vitantonio Liuzzi, Steve Pence",
-      "sourceUrl": "https://www.fia.com/system/files/decision-document/2026_miami_grand_prix_-_infringement_-_car_23_-_track_limits.pdf",
-      "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
-      "sourceType": "historical-dataset",
-      "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 30
-    },
-    {
       "id": "historical-3e1b80cf8a6a8c1d1999",
       "series": "f1",
       "season": 2026,
@@ -2399,7 +3113,7 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 277
+      "sourceExcelRow": 283
     },
     {
       "id": "historical-03425821394a340f9f75",
@@ -2429,7 +3143,7 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 280
+      "sourceExcelRow": 286
     },
     {
       "id": "historical-691d4b01711af96d01de",
@@ -2459,7 +3173,7 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 281
+      "sourceExcelRow": 287
     },
     {
       "id": "historical-a45451571541693e0429",
@@ -2489,7 +3203,7 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 287
+      "sourceExcelRow": 293
     },
     {
       "id": "historical-6ed4e43f8314c0e5cc5d",
@@ -2519,7 +3233,7 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 236
+      "sourceExcelRow": 242
     },
     {
       "id": "historical-9ec8bf432bce7bb66688",
@@ -2549,7 +3263,7 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 237
+      "sourceExcelRow": 243
     },
     {
       "id": "historical-778b5e491279ac9ff5f1",
@@ -2579,7 +3293,37 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 238
+      "sourceExcelRow": 244
+    },
+    {
+      "id": "historical-e2022f444bbecd064d77",
+      "series": "f1",
+      "season": 2026,
+      "round": 14,
+      "event": "Madrid",
+      "date": "",
+      "published": "",
+      "driver": "Oliver Bearman",
+      "team": "Haas",
+      "carNumber": "",
+      "session": "Q",
+      "lap": null,
+      "penalty": "Pit-lane start",
+      "gridPlaces": null,
+      "sanctionType": "pit-lane-start",
+      "status": "confirmed",
+      "reason": "Changes made under parc ferme · Grid Penalty",
+      "allegation": "Changes made under parc ferme",
+      "outcome": "Grid Penalty",
+      "penaltyPoints": null,
+      "timePenaltySeconds": null,
+      "fine": null,
+      "stewards": "Felix Holter, Natalie Corsmit, Mathieu Remmerie, Derek Warwick, David Domingo",
+      "sourceUrl": "https://www.fia.com/system/files/decision-document/2026_spanish_grand_prix_-_infringement_-_car_87_-_pu_elements_changed_during_parc_ferme.pdf",
+      "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
+      "sourceType": "historical-dataset",
+      "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
+      "sourceExcelRow": 226
     },
     {
       "id": "historical-f4f269769a402563070f",
@@ -2609,7 +3353,7 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 211
+      "sourceExcelRow": 216
     },
     {
       "id": "historical-a3f60e2a0485f2066aab",
@@ -2639,7 +3383,7 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 212
+      "sourceExcelRow": 217
     },
     {
       "id": "historical-69b1cef41d9a29e135ca",
@@ -2669,7 +3413,7 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 333
+      "sourceExcelRow": 339
     },
     {
       "id": "historical-e1ea5716ca3ac8bc0fc2",
@@ -2699,7 +3443,7 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 326
+      "sourceExcelRow": 332
     },
     {
       "id": "historical-999faf280e728d050155",
@@ -2729,7 +3473,7 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 322
+      "sourceExcelRow": 328
     },
     {
       "id": "historical-99aae0551a70a32ca7ea",
@@ -2759,7 +3503,7 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 323
+      "sourceExcelRow": 329
     },
     {
       "id": "historical-7624aac286cecf102069",
@@ -2789,7 +3533,7 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 325
+      "sourceExcelRow": 331
     },
     {
       "id": "historical-f6e2d933334a3ea545a3",
@@ -2819,7 +3563,7 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 324
+      "sourceExcelRow": 330
     },
     {
       "id": "historical-ca7ee561022216396436",
@@ -2849,7 +3593,7 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 205
+      "sourceExcelRow": 210
     },
     {
       "id": "historical-e4097f67f8fedb6926cc",
@@ -2879,7 +3623,7 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 190
+      "sourceExcelRow": 195
     },
     {
       "id": "historical-59e0add61ceecbc92f62",
@@ -2909,7 +3653,7 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 191
+      "sourceExcelRow": 196
     },
     {
       "id": "historical-e2713c82747a48103ca3",
@@ -2939,7 +3683,7 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 197
+      "sourceExcelRow": 202
     },
     {
       "id": "historical-88bbfad7ee1e4395d22a",
@@ -2969,7 +3713,7 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 199
+      "sourceExcelRow": 204
     },
     {
       "id": "historical-275a928684a40ab1cdbd",
@@ -2999,7 +3743,7 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 201
+      "sourceExcelRow": 206
     },
     {
       "id": "historical-1c1294f2d07ea5ccf222",
@@ -3029,7 +3773,7 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 158
+      "sourceExcelRow": 162
     },
     {
       "id": "historical-3749886dd32f9b7a0bc5",
@@ -3059,7 +3803,7 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 163
+      "sourceExcelRow": 167
     },
     {
       "id": "historical-aa9b4c37310139d3d797",
@@ -3089,7 +3833,7 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 162
+      "sourceExcelRow": 166
     },
     {
       "id": "historical-62fe37eb439d903c2edc",
@@ -3119,7 +3863,7 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 141
+      "sourceExcelRow": 143
     },
     {
       "id": "historical-92062b0bd0ed182d7cf3",
@@ -3149,7 +3893,7 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 135
+      "sourceExcelRow": 137
     },
     {
       "id": "historical-b9e114c33cd8668b8c55",
@@ -3179,7 +3923,7 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 133
+      "sourceExcelRow": 135
     },
     {
       "id": "historical-9c4988296aea76327d89",
@@ -3239,7 +3983,7 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 50
+      "sourceExcelRow": 51
     },
     {
       "id": "historical-ae96fa08b05108b723ce",
@@ -3269,7 +4013,7 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 52
+      "sourceExcelRow": 53
     },
     {
       "id": "historical-de78d2f9436a04f52b6e",
@@ -3299,7 +4043,7 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 51
+      "sourceExcelRow": 52
     },
     {
       "id": "historical-790cdb3d20bce1565072",
@@ -3329,7 +4073,7 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 64
+      "sourceExcelRow": 65
     },
     {
       "id": "historical-8cfd82c83d7bfcef7fea",
@@ -3359,7 +4103,7 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 53
+      "sourceExcelRow": 54
     },
     {
       "id": "historical-83a919c01153a7b8319c",
@@ -3389,7 +4133,7 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 304
+      "sourceExcelRow": 310
     },
     {
       "id": "historical-f530e3c81e84490a194c",
@@ -3419,7 +4163,7 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 301
+      "sourceExcelRow": 307
     },
     {
       "id": "historical-517a755a67230d85430f",
@@ -3449,7 +4193,7 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 303
+      "sourceExcelRow": 309
     },
     {
       "id": "historical-bcbc4c4a535c421bb569",
@@ -3479,7 +4223,7 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 306
+      "sourceExcelRow": 312
     },
     {
       "id": "historical-e53d5fd15f091857832e",
@@ -3509,7 +4253,7 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 298
+      "sourceExcelRow": 304
     },
     {
       "id": "historical-740aa6e830b8a98079f6",
@@ -3539,7 +4283,7 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 309
+      "sourceExcelRow": 315
     },
     {
       "id": "historical-061c39454eeadff729c9",
@@ -3569,7 +4313,7 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 302
+      "sourceExcelRow": 308
     },
     {
       "id": "historical-9981eb61fc63370fdea5",
@@ -3599,7 +4343,7 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 308
+      "sourceExcelRow": 314
     },
     {
       "id": "historical-52885158be03d18a2217",
@@ -3629,7 +4373,37 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 152
+      "sourceExcelRow": 154
+    },
+    {
+      "id": "historical-8e3e6c98ff3fab3ad6a5",
+      "series": "f1",
+      "season": 2026,
+      "round": 10,
+      "event": "Belgium",
+      "date": "",
+      "published": "",
+      "driver": "Lance Stroll",
+      "team": "Aston Martin",
+      "carNumber": "",
+      "session": "FP1",
+      "lap": null,
+      "penalty": "10-place grid drop",
+      "gridPlaces": 10,
+      "sanctionType": "grid-drop",
+      "status": "confirmed",
+      "reason": "New power unit element(s) · Grid Penalty",
+      "allegation": "New power unit element(s)",
+      "outcome": "Grid Penalty",
+      "penaltyPoints": null,
+      "timePenaltySeconds": null,
+      "fine": null,
+      "stewards": "Gerd Ennser, Matthew Selley, Alfonso Orihuela, Pedro Lamy, Loic Bacquelaine",
+      "sourceUrl": "https://www.fia.com/system/files/decision-document/2026_belgian_grand_prix_-_infringement_-_car_18_-_change_to_pu_element.pdf",
+      "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
+      "sourceType": "historical-dataset",
+      "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
+      "sourceExcelRow": 160
     },
     {
       "id": "historical-084fbdba7f4945be61cb",
@@ -3659,7 +4433,7 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 148
+      "sourceExcelRow": 150
     },
     {
       "id": "historical-c719c06289523e0dbfad",
@@ -3689,7 +4463,7 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 149
+      "sourceExcelRow": 151
     },
     {
       "id": "historical-77828e4426beff79ebc3",
@@ -3719,7 +4493,7 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 143
+      "sourceExcelRow": 145
     },
     {
       "id": "historical-db72d40bf8a799c3e183",
@@ -3749,7 +4523,7 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 228
+      "sourceExcelRow": 234
     },
     {
       "id": "historical-99ea4735a963d7eaaa1f",
@@ -3779,7 +4553,7 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 222
+      "sourceExcelRow": 228
     },
     {
       "id": "historical-8b431a16156ac7a3ccb8",
@@ -3809,7 +4583,7 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 230
+      "sourceExcelRow": 236
     },
     {
       "id": "historical-ade117187a6b5551a470",
@@ -3839,7 +4613,7 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 223
+      "sourceExcelRow": 229
     },
     {
       "id": "historical-998b991fb0d606890f33",
@@ -3869,7 +4643,7 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 225
+      "sourceExcelRow": 231
     },
     {
       "id": "historical-591f09edd74fc02954d3",
@@ -3899,7 +4673,7 @@
       "sourceTitle": "Historical FIA penalty compilation (MIT-licensed)",
       "sourceType": "historical-dataset",
       "sourcePage": "https://github.com/j5t3313/F1_Penalties_Dashboard",
-      "sourceExcelRow": 229
+      "sourceExcelRow": 235
     },
     {
       "id": "historical-2d5f0f6850d8c4ea4816",
@@ -11358,7 +12132,7 @@
         2025,
         2026
       ],
-      "documentsScanned": 73,
+      "documentsScanned": 93,
       "penaltyRecords": 1,
       "sourcePages": [
         "https://www.fia.com/events/formula-2-championship/season-2017/fia-formula-2",
@@ -11398,8 +12172,8 @@
         2025,
         2026
       ],
-      "documentsScanned": 0,
-      "penaltyRecords": 0,
+      "documentsScanned": 51,
+      "penaltyRecords": 2,
       "sourcePages": [
         "https://www.fia.com/events/fia-formula-3-championship/season-2019/fia-formula-3",
         "https://www.fia.com/events/fia-formula-3-championship/season-2020/fia-formula-3",
@@ -11418,7 +12192,7 @@
     "url": "https://github.com/j5t3313/F1_Penalties_Dashboard",
     "license": "MIT",
     "licenseUrl": "https://github.com/j5t3313/F1_Penalties_Dashboard/blob/main/LICENSE",
-    "updatedAt": "2026-12-06T17:22:20Z",
+    "updatedAt": "2026-12-07T22:03:39Z",
     "coverage": {
       "2020": {
         "rowsRead": 139,
@@ -11445,11 +12219,11 @@
         "gridSanctionsImported": 48
       },
       "2026": {
-        "rowsRead": 341,
-        "gridSanctionsImported": 70
+        "rowsRead": 355,
+        "gridSanctionsImported": 72
       }
     },
-    "recordCount": 319
+    "recordCount": 321
   },
   "coverageYears": [
     2026,
