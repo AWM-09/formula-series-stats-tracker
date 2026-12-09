@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T20:41:35Z",
+  "updatedAt": "2026-12-09T23:36:36Z",
   "source": "Crash.net, Autosport and FIA RSS",
   "feedStatus": {
     "f1:crashnet": "ok",
@@ -11,6 +11,144 @@
   "aiEnrichment": "local-structured-fallback",
   "aiModel": "",
   "articles": [
+    {
+      "id": "68a827865e70d7be",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "FIA sets date for McLaren's right of review on Norris Abu Dhabi GP penalty",
+      "summary": "The FIA has confirmed it has received McLaren's right of review petition regarding Lando Norris' five-second Abu Dhabi Grand Prix penalty and will hold a hearing on Friday 11 December. Norris finished fourth at Yas Marina but was handed a five-second penalty for cutting the trac…",
+      "link": "https://www.autosport.com/f1/news/fia-sets-date-for-mclarens-right-of-review-on-lando-norris-f1-abu-dhabi-gp-penalty/10881855/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "published": "2026-12-09T17:25:41Z",
+      "source": "Autosport",
+      "category": "Governance & calendar",
+      "topicTags": [
+        "regulations"
+      ],
+      "teams": [
+        "McLaren"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "77e7b23812c810ab",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "2027 F1 race start times revealed",
+      "summary": "The FIA has revealed the start times for every race in 2027",
+      "link": "https://www.crash.net/f1/news/1112297/1/2027-f1-race-start-times-revealed",
+      "published": "2026-12-09T12:24:23Z",
+      "source": "Crash.net",
+      "category": "Governance & calendar",
+      "topicTags": [
+        "regulations"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "ed84c0fd8f9dd7dd",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Popular F1 presenter announces shock exit after Abu Dhabi GP",
+      "summary": "A popular F1 presenter and broadcaster is \"off to pastures new\" in 2027.",
+      "link": "https://www.crash.net/f1/news/1112293/1/popular-f1-presenter-announces-shock-exit-after-abu-dhabi-gp",
+      "published": "2026-12-09T10:17:32Z",
+      "source": "Crash.net",
+      "category": "General",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "8949b36bd49eea57",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Hamilton: Abu Dhabi GP showed Leclerc and I can race cleanly",
+      "summary": "Lewis Hamilton reckons the Abu Dhabi Grand Prix clearly showed that he can race fairly with his Ferrari Formula 1 team-mate Charles Leclerc, following several clashes in 2026. The seven-time world champion finished sixth at Yas Marina on Sunday and one spot above Leclerc, after…",
+      "link": "https://www.autosport.com/f1/news/hamilton-abu-dhabi-gp-showed-leclerc-and-i-can-race-cleanly/10881721/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "published": "2026-12-09T10:06:58Z",
+      "source": "Autosport",
+      "category": "Race weekend",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "Ferrari"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "21cba2e918a9b0af",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Damon Hill changes stance on Max Verstappen in Abu Dhabi win verdict",
+      "summary": "Damon Hill delivers his verdict on Max Verstappen's Abu Dhabi Grand Prix victory.",
+      "link": "https://www.crash.net/f1/news/1112289/1/damon-hill-changes-stance-max-verstappen-abu-dhabi-win-verdict",
+      "published": "2026-12-09T09:07:32Z",
+      "source": "Crash.net",
+      "category": "Race weekend",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "5df59e2648581f3d",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "What next as McLaren bids to overturn Lando Norris penalty that cost team £7.7m?",
+      "summary": "What happens next after McLaren lodges right of review petition over Lando Norris' costly penalty?",
+      "link": "https://www.crash.net/f1/news/1112288/1/what-next-mclaren-bids-overturn-lando-norris-penalty-cost-team-ps77m",
+      "published": "2026-12-09T08:21:00Z",
+      "source": "Crash.net",
+      "category": "Governance & calendar",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "McLaren"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
     {
       "id": "5bd9d02d68235f8d",
       "series": "f1",
@@ -1257,141 +1395,6 @@
       "published": "2026-12-06T12:00:00Z",
       "source": "Crash.net",
       "category": "Race weekend",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "79ad6f48cb85c315",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "F1 Abu Dhabi Grand Prix: Full starting grid after qualifying",
-      "summary": "Isack Hadjar starts on pole for the first time in F1 in Abu Dhabi",
-      "link": "https://www.crash.net/f1/results/1112081/1/f1-abu-dhabi-grand-prix-full-starting-grid-after-qualifying",
-      "published": "2026-12-06T11:06:00Z",
-      "source": "Crash.net",
-      "category": "Race weekend",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "88ebe68d00922922",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "What time is the F1 Abu Dhabi GP? Full schedule and how to watch",
-      "summary": "The final round of the 2026 Formula 1 season takes place at the Abu Dhabi Grand Prix in the United Arab Emirates.",
-      "link": "https://www.crash.net/f1/news/1111577/1/what-time-next-f1-race-full-abu-dhabi-gp-schedule-and-how-watch",
-      "published": "2026-12-06T10:55:00Z",
-      "source": "Crash.net",
-      "category": "Governance & calendar",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "aca9571731d044c6",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "McLaren details Lambiase's future F1 role and agreement with Red Bull",
-      "summary": "The Abu Dhabi Grand Prix marks the end of an era – one of the most successful driver-race engineer partnerships in Formula 1 over the past few decades. Max Verstappen has already said that he will miss Lambiase, but added that the friendship means even more to him than all their…",
-      "link": "https://www.autosport.com/f1/news/mclaren-details-gianpiero-lambiases-future-f1-role-and-agreement-with-red-bull/10880940/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "published": "2026-12-06T10:53:20Z",
-      "source": "Autosport",
-      "category": "Race weekend",
-      "topicTags": [
-        "driver-moves"
-      ],
-      "teams": [
-        "McLaren",
-        "Red Bull Racing"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "ecd8a7bed9d2c4af",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Max Verstappen and Gianpiero Lambiase’s last F1 race: Five of their best radio exchanges",
-      "summary": "Max Verstappen and Gianpiero Lambiase have provided plenty of F1 radio gold over the years.",
-      "link": "https://www.crash.net/f1/feature/1092971/1/five-best-max-verstappen-and-gianpiero-lambiase-f1-radio-exchanges",
-      "published": "2026-12-06T10:50:00Z",
-      "source": "Crash.net",
-      "category": "Race weekend",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "326e6c501005efef",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Max Verstappen reflects on family bereavement ahead of F1 season finale",
-      "summary": "Max Verstappen is paying tribute to his late uncle at the Abu Dhabi Grand Prix following his sudden passing",
-      "link": "https://www.crash.net/f1/news/1112107/1/max-verstappen-reflects-family-bereavement-ahead-f1-season-finale",
-      "published": "2026-12-06T10:45:00Z",
-      "source": "Crash.net",
-      "category": "Race weekend",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "f7613d57152d430c",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Fernando Alonso provides F1 retirement hint in candid Martin Brundle interview",
-      "summary": "Fernando Alonso has opened up about when he might retire from F1.",
-      "link": "https://www.crash.net/f1/news/1112106/1/fernando-alonso-provides-f1-retirement-hint-candid-martin-brundle-interview",
-      "published": "2026-12-06T10:28:50Z",
-      "source": "Crash.net",
-      "category": "General",
       "topicTags": [
         "general"
       ],

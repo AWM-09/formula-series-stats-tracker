@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-08T20:44:31Z",
+  "updatedAt": "2026-12-09T23:38:27Z",
   "source": "Official FIA documents + MIT-licensed historical F1 penalty compilation",
-  "liveDocumentCount": 30,
+  "liveDocumentCount": 32,
   "liveDocumentsFound": true,
   "bootstrapDocumentsUsed": 0,
   "nextEvent": null,
@@ -12,8 +12,22 @@
     "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14",
     "https://www.fia.com/documents/championships/fia-formula-one-world-championship-14/season/season-2026-2072"
   ],
-  "documentsScanned": 30,
+  "documentsScanned": 32,
   "documents": [
+    {
+      "title": "DOC 66 -Summons - FIA - Right of Review (Document 62) Published on 09.12.26 11:45 CET",
+      "url": "https://www.fia.com/system/files/documents/doc_66_-_2026_abu_dhabi_grand_prix_-_summons_-_fia_-_right_of_review_document_62.pdf",
+      "published": "2026-12-09T00:00:00Z",
+      "event": "Abu Dhabi Grand Prix",
+      "bootstrapFallback": false
+    },
+    {
+      "title": "DOC 65 - Summons - Car 1 - Right of Review (Document 62) Published on 09.12.26 11:30 CET",
+      "url": "https://www.fia.com/system/files/documents/doc_65_-_2026_abu_dhabi_grand_prix_-_summons_-_car_1_-_right_of_review_document_62.pdf",
+      "published": "2026-12-09T00:00:00Z",
+      "event": "Abu Dhabi Grand Prix",
+      "bootstrapFallback": false
+    },
     {
       "title": "Doc 62 - Infringement - Car 1 - Leaving the track and gaining an advantage Published on 06.12.26 18:35 CET",
       "url": "https://www.fia.com/system/files/decision-document/2026_abu_dhabi_grand_prix_-_infringement_-_car_1_-_leaving_the_track_and_gaining_an_advantage.pdf",
@@ -346,24 +360,6 @@
     {
       "title": "Doc 43 - INFRINGEMENT - Car 23 - Exceeded track limits x4 Published on 05.12.26 17:56 CET",
       "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_infringement_-_car_23_-_exceeded_track_limits_x4.pdf",
-      "event": "Event not identified",
-      "published": "2026-12-05T00:00:00Z",
-      "season": 2026,
-      "series": "f2",
-      "sourceType": "official-fia"
-    },
-    {
-      "title": "Doc 42 - INFRINGEMENT - Car 1 - Exceeded track limits x4 Published on 05.12.26 17:56 CET",
-      "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_infringement_-_car_1_-_exceeded_track_limits_x4.pdf",
-      "event": "Event not identified",
-      "published": "2026-12-05T00:00:00Z",
-      "season": 2026,
-      "series": "f2",
-      "sourceType": "official-fia"
-    },
-    {
-      "title": "Doc 41 - DECISION - Car 5 - alleged incident with Car 9 at Turn 12 Published on 05.12.26 17:48 CET",
-      "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_decision_-_car_5_-_alleged_incident_with_car_9_at_turn_12.pdf",
       "event": "Event not identified",
       "published": "2026-12-05T00:00:00Z",
       "season": 2026,
@@ -11424,7 +11420,7 @@
         2025,
         2026
       ],
-      "documentsScanned": 70,
+      "documentsScanned": 68,
       "penaltyRecords": 1,
       "sourcePages": [
         "https://www.fia.com/events/formula-2-championship/season-2017/fia-formula-2",
@@ -11484,7 +11480,7 @@
     "url": "https://github.com/j5t3313/F1_Penalties_Dashboard",
     "license": "MIT",
     "licenseUrl": "https://github.com/j5t3313/F1_Penalties_Dashboard/blob/main/LICENSE",
-    "updatedAt": "2026-12-08T20:42:14Z",
+    "updatedAt": "2026-12-09T23:36:56Z",
     "coverage": {
       "2020": {
         "rowsRead": 139,
