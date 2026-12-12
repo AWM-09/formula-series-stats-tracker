@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T01:46:22Z",
+  "updatedAt": "2026-12-12T01:44:49Z",
   "source": "Crash.net, Autosport and FIA RSS",
   "feedStatus": {
     "f1:crashnet": "ok",
@@ -11,6 +11,261 @@
   "aiEnrichment": "local-structured-fallback",
   "aiModel": "",
   "articles": [
+    {
+      "id": "23339fc8d5cdbdbc",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "How to watch Kimi Antonelli pick up F1 trophy at FIA Prize Giving Gala",
+      "summary": "Information below on how to watch the 2026 FIA Prize Giving Ceremony, including timings and streaming details.",
+      "link": "https://www.crash.net/f1/news/1112358/1/how-watch-kimi-antonelli-pick-f1-trophy-fia-prize-giving-gala",
+      "published": "2026-12-11T16:55:35Z",
+      "source": "Crash.net",
+      "category": "Governance & calendar",
+      "topicTags": [
+        "regulations"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "21b90980c94ebe5e",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "FIA demands Russian motorsport federation close offices in occupied Ukraine",
+      "summary": "The Russian Automobile Federation has been given three months to close its offices in Ukrainian territory after the FIA ruled that its presence breached the governing body's statutes and International Sporting Code",
+      "link": "https://www.crash.net/f1/news/1112359/1/fia-demands-russian-motorsport-federation-close-offices-occupied-ukraine",
+      "published": "2026-12-11T16:55:00Z",
+      "source": "Crash.net",
+      "category": "Governance & calendar",
+      "topicTags": [
+        "regulations"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "2cdcf7ff63e76466",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Oscar Piastri urged to start exploring options away from McLaren",
+      "summary": "Guenther Steiner believes Oscar Piastri should already be putting himself on the F1 driver market despite being contracted to McLaren",
+      "link": "https://www.crash.net/f1/news/1112357/1/oscar-piastri-urged-start-exploring-options-away-mclaren",
+      "published": "2026-12-11T16:35:00Z",
+      "source": "Crash.net",
+      "category": "General",
+      "topicTags": [
+        "driver-moves"
+      ],
+      "teams": [
+        "McLaren"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "4fcb4dd6463e2d55",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Kim Kardashian addresses controversial Martin Brundle snub at Monaco Grand Prix",
+      "summary": "Kim Kardashian has explained why she avoided an interview with Martin Brundle during her first F1 appearance, insisting she did not want to take the spotlight away from Lewis Hamilton",
+      "link": "https://www.crash.net/f1/news/1112348/1/kim-kardashian-addresses-controversial-martin-brundle-snub-monaco-grand-prix",
+      "published": "2026-12-11T15:00:00Z",
+      "source": "Crash.net",
+      "category": "Race weekend",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "141e766f2654607f",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Max Verstappen reignites George Russell feud with fresh dig",
+      "summary": "Max Verstappen has questioned the level of competition George Russell provided for his Mercedes teammate during Kimi Antonelli's maiden F1 title-winning campaign",
+      "link": "https://www.crash.net/f1/news/1112343/1/max-verstappen-reignites-george-russell-feud-fresh-dig",
+      "published": "2026-12-11T13:15:00Z",
+      "source": "Crash.net",
+      "category": "General",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "Mercedes"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "984bfc8384dee831",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "How Jonathan Wheatley will fit in alongside Adrian Newey in Aston Martin’s new leadership structure",
+      "summary": "Adrian Newey has explained Aston Martin's senior management restructure as he prepares to return to his original role as managing technical partner",
+      "link": "https://www.crash.net/f1/news/1112340/1/how-jonathan-wheatley-will-fit-alongside-adrian-newey-aston-martins-new",
+      "published": "2026-12-11T12:00:00Z",
+      "source": "Crash.net",
+      "category": "Technical & rules",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "Aston Martin"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "8d615339d7ed6c2a",
+      "series": "f2",
+      "seriesLabel": "F2",
+      "title": "F2 and F3 announces significant engine supplier change for 2027",
+      "summary": "ORECA will replace Mecachrome as the engine supplier for Formula 2 and Formula 3, bringing an end to a partnership spanning more than two decades",
+      "link": "https://www.crash.net/f2/news/1112338/1/f2-and-f3-announces-significant-engine-supplier-change-2027",
+      "published": "2026-12-11T11:10:00Z",
+      "source": "Crash.net",
+      "category": "Technical & rules",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "5e788140f7c98875",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "F1 takeover by WWE owner reports shut down as ‘categorically false’",
+      "summary": "TKO Group Holdings has insisted that no discussions have taken place over a potential acquisition of Formula 1 from Liberty Media.",
+      "link": "https://www.crash.net/f1/news/1112337/1/f1-takeover-wwe-owner-reports-shut-down-categorically-false",
+      "published": "2026-12-11T10:25:00Z",
+      "source": "Crash.net",
+      "category": "General",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "0807e614bd30c00e",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "McLaren to present new evidence in bid to overturn costly Lando Norris penalty",
+      "summary": "McLaren is set to present previously unseen onboard footage to the FIA stewards as they attempt to reclaim third place in the 2026 F1 constructors' championship",
+      "link": "https://www.crash.net/f1/news/1112333/1/mclaren-present-new-evidence-bid-overturn-costly-lando-norris-penalty",
+      "published": "2026-12-11T09:35:00Z",
+      "source": "Crash.net",
+      "category": "Governance & calendar",
+      "topicTags": [
+        "regulations"
+      ],
+      "teams": [
+        "McLaren"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "240fd8d02498590a",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "McLaren \"all in\" to stay with Mercedes for when F1 imposes customer limit",
+      "summary": "McLaren Formula 1 CEO Zak Brown has expressed confidence his squad will keep its Mercedes engine for 2030 as the German marque is set to cut at least one customer team. On Thursday the FIA's World Motor Sport Council in Shanghai greenlit a framework for the 2030 power unit regul…",
+      "link": "https://www.autosport.com/f1/news/mclaren-all-in-on-mercedes-when-f1-introduces-customer-limit/10882156/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "published": "2026-12-11T09:31:08Z",
+      "source": "Autosport",
+      "category": "Technical & rules",
+      "topicTags": [
+        "regulations"
+      ],
+      "teams": [
+        "McLaren",
+        "Mercedes"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "5df59e2648581f3d",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "What next as McLaren bids to overturn Lando Norris penalty that cost team £7.7m?",
+      "summary": "What happens next after McLaren lodges right of review petition over Lando Norris' costly penalty?",
+      "link": "https://www.crash.net/f1/news/1112288/1/what-next-mclaren-bids-overturn-lando-norris-penalty-cost-team-ps77m",
+      "published": "2026-12-11T09:02:00Z",
+      "source": "Crash.net",
+      "category": "Governance & calendar",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "McLaren"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
     {
       "id": "338071f1e9272ac5",
       "series": "f1",
@@ -415,30 +670,6 @@
         "general"
       ],
       "teams": [],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "5df59e2648581f3d",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "What next as McLaren bids to overturn Lando Norris penalty that cost team £7.7m?",
-      "summary": "What happens next after McLaren lodges right of review petition over Lando Norris' costly penalty?",
-      "link": "https://www.crash.net/f1/news/1112288/1/what-next-mclaren-bids-overturn-lando-norris-penalty-cost-team-ps77m",
-      "published": "2026-12-09T08:21:00Z",
-      "source": "Crash.net",
-      "category": "Governance & calendar",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "McLaren"
-      ],
       "drivers": [],
       "event": "",
       "majorUpgrade": false,
@@ -1181,224 +1412,6 @@
       ],
       "teams": [
         "McLaren"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "0ea0a3b18e9558b4",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "McLaren disagrees with ‘disappointing’ penalty that lost $10m F1 battle with Red Bull",
-      "summary": "McLaren is considering its next steps over the penalty that cost it P3 in the F1 world championship.",
-      "link": "https://www.crash.net/f1/news/1112229/1/mclaren-appeals-lando-norris-penalty-lost-f1-constructors-battle-red-bull",
-      "published": "2026-12-06T19:52:16Z",
-      "source": "Crash.net",
-      "category": "Governance & calendar",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "McLaren",
-        "Red Bull Racing"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "1f69c15dccc9be01",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "F1 - 2026 Abu Dhabi Grand Prix Post-Race Press Conference Transcript",
-      "summary": "Sport news DRIVERS 1 – Max VERSTAPPEN (Red Bull Racing) 2 – Oscar PIASTRI (McLaren) 3 – Kimi ANTONELLI (Mercedes) TRACK INTERVIEWS (Conducted by David Coulthard) Q: Max, I see you exhaling there. We were all exhaling as we watched that Grand Prix. At one point, you looked like y…",
-      "link": "https://www.fia.com/news/f1-2026-abu-dhabi-grand-prix-post-race-press-conference-transcript",
-      "published": "2026-12-06T19:45:00Z",
-      "source": "FIA",
-      "category": "Race weekend",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "McLaren",
-        "Mercedes",
-        "Red Bull Racing"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "378a5a673b854daf",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "McLaren loses third place in F1 constructors' championship after Norris penalty",
-      "summary": "Lando Norris has been handed a five-second penalty following the Formula 1 Abu Dhabi Grand Prix, which has lost McLaren third place in the world constructors' championship to Red Bull. The outgoing world champion cut the chicane that forms Turns 6 and 7 and decided not to give t…",
-      "link": "https://www.autosport.com/f1/news/mclaren-loses-third-place-in-f1-constructors-championship-after-norris-penalty/10881109/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "published": "2026-12-06T17:51:59Z",
-      "source": "Autosport",
-      "category": "Governance & calendar",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "McLaren",
-        "Red Bull Racing"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "c20a389b9f767638",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "F1 Abu Dhabi Grand Prix: Full race results after Lando Norris penalty",
-      "summary": "Full race results from the 2026 F1 Abu Dhabi Grand Prix at the Yas Marina Circuit",
-      "link": "https://www.crash.net/f1/results/1112208/1/f1-abu-dhabi-grand-prix-full-race-results",
-      "published": "2026-12-06T17:39:00Z",
-      "source": "Crash.net",
-      "category": "Governance & calendar",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "ef2f76bcde5cd65c",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "F1 stewards drop verdict to decide McLaren-Red Bull P3 battle",
-      "summary": "The FIA has revealed its verdict on the investigation facing Lando Norris.",
-      "link": "https://www.crash.net/f1/news/1112228/1/f1-stewards-drop-verdict-decide-mclaren-red-bull-p3",
-      "published": "2026-12-06T17:36:29Z",
-      "source": "Crash.net",
-      "category": "Governance & calendar",
-      "topicTags": [
-        "regulations"
-      ],
-      "teams": [
-        "McLaren",
-        "Red Bull Racing"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "351ac5d4a697c5ca",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "F1 – Verstappen takes dramatic Abu Dhabi victory after late pass on Piastri",
-      "summary": "Sport news Max Verstappen claimed a dramatic victory in the 2026 FIA Formula 1 Abu Dhabi Grand Prix, overtaking Oscar Piastri on the penultimate lap to secure the final win of the season at Yas Marina. The Red Bull driver recovered from a difficult middle stint to take the chequ…",
-      "link": "https://www.fia.com/news/f1-verstappen-takes-dramatic-abu-dhabi-victory-after-late-pass-piastri",
-      "published": "2026-12-06T17:35:00Z",
-      "source": "FIA",
-      "category": "Governance & calendar",
-      "topicTags": [
-        "driver-moves",
-        "regulations"
-      ],
-      "teams": [
-        "Red Bull Racing"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "0a9bc7b1dbcb5e7f",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Max Verstappen discloses secret to surprise Turn 12 overtakes",
-      "summary": "Max Verstappen has revealed the secret to his race-winning overtakes in Abu Dhabi.",
-      "link": "https://www.crash.net/f1/news/1112224/1/max-verstappen-discloses-secret-surprise-turn-12-overtakes",
-      "published": "2026-12-06T16:50:27Z",
-      "source": "Crash.net",
-      "category": "Race weekend",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "aeefb5f5473bbb8b",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "George Russell comes to Lando Norris’ defence as McLaren await crucial FIA verdict",
-      "summary": "George Russell believes it would be ‘very harsh’ for Lando Norris to receive a penalty that could cost McLaren third place in the F1 constructors' championship",
-      "link": "https://www.crash.net/f1/news/1112223/1/george-russell-comes-lando-norris-defence-mclaren-await-crucial-fia-verdict",
-      "published": "2026-12-06T16:50:00Z",
-      "source": "Crash.net",
-      "category": "Governance & calendar",
-      "topicTags": [
-        "regulations"
-      ],
-      "teams": [
-        "McLaren"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "65bbbb503b0b56bb",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Fernando Alonso brands Aston Martin F1 car “borderline unsafe” in 2026",
-      "summary": "Fernando Alonso did not hold back on his criticism of Aston Martin’s car after Abu Dhabi",
-      "link": "https://www.crash.net/f1/news/1112226/1/fernando-alonso-brands-aston-martin-f1-car-borderline-unsafe-2026",
-      "published": "2026-12-06T16:48:21Z",
-      "source": "Crash.net",
-      "category": "General",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "Aston Martin"
       ],
       "drivers": [],
       "event": "",
@@ -2185,28 +2198,6 @@
       "aiTagged": false
     },
     {
-      "id": "4dde0c7eacaef714",
-      "series": "f2",
-      "seriesLabel": "F2",
-      "title": "FIA Formula 2 2022 - France - Full Qualifying Results",
-      "summary": "Full qualifying results for the ninth round of the 2022 FIA F2 Championship in France.",
-      "link": "https://www.crash.net/f2/results/1008259/1/fia-formula-2-2022-france-full-qualifying-results",
-      "published": "2022-07-22T17:23:11Z",
-      "source": "Crash.net",
-      "category": "Governance & calendar",
-      "topicTags": [
-        "regulations"
-      ],
-      "teams": [],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
       "id": "64d7f76496fc9736",
       "series": "f3",
       "seriesLabel": "F3",
@@ -2251,17 +2242,17 @@
       "aiTagged": false
     },
     {
-      "id": "52c0d9f5e1cdfe9f",
-      "series": "f3",
-      "seriesLabel": "F3",
-      "title": "FIA Formula 3 2022 - Austria - Full Qualifying Results",
-      "summary": "Full qualifying results for the fifth round of the 2022 FIA F3 Championship in Austria.",
-      "link": "https://www.crash.net/f3/results/1007495/1/fia-formula-3-2022-austria-full-qualifying-results",
-      "published": "2022-07-08T14:19:39Z",
+      "id": "45d67d17519bbc87",
+      "series": "f2",
+      "seriesLabel": "F2",
+      "title": "Juri Vips backed to continue season by Hitech but F2 call decision ‘surprising’",
+      "summary": "Juri Vips has been kept on by his team, Hitech Grand Prix, for the rest of the 2022 season after making a racist remark but F2 have said that decision “is not one we would have taken”.",
+      "link": "https://www.crash.net/f1/news/1006790/1/juri-vips-allowed-continue-season-f2-call-decision-surprising",
+      "published": "2022-06-29T15:31:55Z",
       "source": "Crash.net",
-      "category": "Governance & calendar",
+      "category": "Race weekend",
       "topicTags": [
-        "regulations"
+        "general"
       ],
       "teams": [],
       "drivers": [],
@@ -2273,13 +2264,13 @@
       "aiTagged": false
     },
     {
-      "id": "45d67d17519bbc87",
+      "id": "4833d70cdcbe1798",
       "series": "f2",
       "seriesLabel": "F2",
-      "title": "Juri Vips backed to continue season by Hitech but F2 call decision ‘surprising’",
-      "summary": "Juri Vips has been kept on by his team, Hitech Grand Prix, for the rest of the 2022 season after making a racist remark but F2 have said that decision “is not one we would have taken”.",
-      "link": "https://www.crash.net/f1/news/1006790/1/juri-vips-allowed-continue-season-f2-call-decision-surprising",
-      "published": "2022-06-29T15:31:55Z",
+      "title": "Theo Pourchaire wins Bahrain F2 feature race after slow pit stop for Vips",
+      "summary": "Theo Pourchaire has won the first Formula 2 feature race of the 2022 season after a slow pit stop for Jüri Vips.",
+      "link": "https://www.crash.net/f2/race-report/999094/1/pourchaire-wins-bahrain-f2-feature-race-after-slow-pit-stop-vips",
+      "published": "2022-03-20T12:15:56Z",
       "source": "Crash.net",
       "category": "Race weekend",
       "topicTags": [
