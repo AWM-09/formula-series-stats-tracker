@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T00:23:12Z",
+  "updatedAt": "2026-12-14T00:01:07Z",
   "source": "Official FIA documents + MIT-licensed historical F1 penalty compilation",
   "liveDocumentCount": 33,
   "liveDocumentsFound": true,
@@ -359,6 +359,33 @@
       "title": "Doc 44 - INFRINGEMENT - Car 17 - Exceeded track limits x4 Published on 05.12.26 17:57 CET",
       "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_infringement_-_car_17_-_exceeded_track_limits_x4.pdf",
       "event": "Art Grand Prix",
+      "published": "2026-12-05T00:00:00Z",
+      "season": 2026,
+      "series": "f2",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 43 - INFRINGEMENT - Car 23 - Exceeded track limits x4 Published on 05.12.26 17:56 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_infringement_-_car_23_-_exceeded_track_limits_x4.pdf",
+      "event": "Event not identified",
+      "published": "2026-12-05T00:00:00Z",
+      "season": 2026,
+      "series": "f2",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 42 - INFRINGEMENT - Car 1 - Exceeded track limits x4 Published on 05.12.26 17:56 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_infringement_-_car_1_-_exceeded_track_limits_x4.pdf",
+      "event": "Event not identified",
+      "published": "2026-12-05T00:00:00Z",
+      "season": 2026,
+      "series": "f2",
+      "sourceType": "official-fia"
+    },
+    {
+      "title": "Doc 41 - DECISION - Car 5 - alleged incident with Car 9 at Turn 12 Published on 05.12.26 17:48 CET",
+      "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_decision_-_car_5_-_alleged_incident_with_car_9_at_turn_12.pdf",
+      "event": "Event not identified",
       "published": "2026-12-05T00:00:00Z",
       "season": 2026,
       "series": "f2",
@@ -11418,7 +11445,7 @@
         2025,
         2026
       ],
-      "documentsScanned": 67,
+      "documentsScanned": 70,
       "penaltyRecords": 1,
       "sourcePages": [
         "https://www.fia.com/events/formula-2-championship/season-2017/fia-formula-2",
@@ -11478,7 +11505,7 @@
     "url": "https://github.com/j5t3313/F1_Penalties_Dashboard",
     "license": "MIT",
     "licenseUrl": "https://github.com/j5t3313/F1_Penalties_Dashboard/blob/main/LICENSE",
-    "updatedAt": "2026-12-13T00:21:46Z",
+    "updatedAt": "2026-12-13T23:59:41Z",
     "coverage": {
       "2020": {
         "rowsRead": 139,
