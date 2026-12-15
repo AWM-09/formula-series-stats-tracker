@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T23:59:19Z",
+  "updatedAt": "2026-12-15T05:30:34Z",
   "source": "Crash.net, Autosport and FIA RSS",
   "feedStatus": {
     "f1:crashnet": "ok",
@@ -12,12 +12,226 @@
   "aiModel": "",
   "articles": [
     {
-      "id": "a7fe127508c690a4",
+      "id": "460cb92ef78eb39d",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Is Massimo Rivola really the right person to replace Fred Vasseur at Ferrari?",
+      "summary": "The race is on to find Fred Vasseur’s Ferrari replacement, with numerous candidates being evaluated. One name that has cropped up is Massimo Rivola. The Aprilia CEO came from Ferrari when he joined MotoGP, so he has history. And his time with Aprilia has been commendable. But 20…",
+      "link": "https://www.crash.net/f1/feature/1112388/1/massimo-rivola-really-right-person-replace-fred-vasseur-ferrari",
+      "published": "2026-12-14T16:37:21Z",
+      "source": "Crash.net",
+      "category": "Race weekend",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "Ferrari"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "6c6c377a9254bad0",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "The big questions hanging over Ferrari after Fred Vasseur’s bombshell exit",
+      "summary": "What Fred Vasseur's sudden, bombshell exit means for Ferrari.",
+      "link": "https://www.crash.net/f1/feature/1112386/1/big-questions-hanging-over-ferrari-after-fred-vasseurs-bombshell-exit",
+      "published": "2026-12-14T15:30:46Z",
+      "source": "Crash.net",
+      "category": "General",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "Ferrari"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "adc98c7b56fd4e4d",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Lewis Hamilton and Charles Leclerc “got rid of” Fred Vasseur, Bernie Ecclestone claims",
+      "summary": "Bernie Ecclestone weighs in on Fred Vasseur's sudden exit from Ferrari.",
+      "link": "https://www.crash.net/f1/news/1112385/1/lewis-hamilton-and-charles-leclerc-got-rid-fred-vasseur-bernie-ecclestone-claims",
+      "published": "2026-12-14T14:15:40Z",
+      "source": "Crash.net",
+      "category": "General",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "Ferrari"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "4813d0c9411a63ae",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Here’s who Italian media think is getting the top job at Ferrari as new name emerges",
+      "summary": "A new name has entered the frame to replace Fred Vasseur as Ferrari's next F1 team principal.",
+      "link": "https://www.crash.net/f1/news/1112380/1/heres-who-italian-media-think-getting-top-job-ferrari-new-name-emerges",
+      "published": "2026-12-14T12:37:38Z",
+      "source": "Crash.net",
+      "category": "Team news",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "Ferrari"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "70971dfba22d01b2",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Ryanair brutally roasts Ferrari after Fred Vasseur’s resignation",
+      "summary": "Ryanair has landed a jab at Ferrari following Fred Vasseur's exit.",
+      "link": "https://www.crash.net/f1/news/1112378/1/ryanair-brutally-roasts-ferrari-after-fred-vasseurs-resignation",
+      "published": "2026-12-14T11:37:33Z",
+      "source": "Crash.net",
+      "category": "General",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "Ferrari"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "a53560feefe0273e",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Who will be the next Ferrari F1 team principal? Five options to replace Fred Vasseur",
+      "summary": "Who will replace Fred Vasseur as Ferrari's next F1 team principal following the Frenchman's shock resignation?",
+      "link": "https://www.crash.net/f1/feature/1112377/1/who-will-be-the-next-Ferrari-F1-team-principal-five-options-to-replace-Fred-Vasseur",
+      "published": "2026-12-14T10:52:41Z",
+      "source": "Crash.net",
+      "category": "Team news",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "Ferrari"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "2cf005159fad7f18",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Fred Vasseur resigns as Ferrari F1 team principal",
+      "summary": "Fred Vasseur has resigned as Ferrari F1 team principal.",
+      "link": "https://www.crash.net/f1/news/1112376/1/fred-vasseur-resigns-ferrari-f1-team-principal",
+      "published": "2026-12-14T09:34:32Z",
+      "source": "Crash.net",
+      "category": "Team news",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "Ferrari"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "ab235ef260dabb60",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Vasseur resigns as Ferrari F1 team principal",
+      "summary": "Fred Vasseur has resigned as Ferrari team principal with immediate effect after four years in charge of the Formula 1 team. Ferrari announced that it had accepted Vasseur's resignation on Monday morning, and will now be looking to find the Frenchman's successor. CEO Benedetto Vi…",
+      "link": "https://www.autosport.com/f1/news/fred-vasseur-resigns-from-ferrari-f1-team-principal-role/10882695/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "published": "2026-12-14T09:26:22Z",
+      "source": "Autosport",
+      "category": "Team news",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "Ferrari"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "00792c88ded7c61f",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Antonelli’s record-breaking F1 campaign in numbers",
+      "summary": "Youngest polesitter Previous record: Sebastian Vettel – 21y, 2m, 11d – 2008 Italian GPNew record: Kimi Antonelli – 19y, 6m, 18d – 2026 Chinese GP Kimi Antonelli broke a number of age-related records on his way to his maiden Formula 1 title, starting with his pole position at the…",
+      "link": "https://www.autosport.com/f1/news/kimi-antonellis-record-breaking-f1-campaign-in-numbers/10882685/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "published": "2026-12-14T08:11:25Z",
+      "source": "Autosport",
+      "category": "Race weekend",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "3d9b3a8217ddac61",
       "series": "f1",
       "seriesLabel": "F1",
       "title": "Aston Martin splits with F1 sponsor that supplies Israeli army after staff resignations",
       "summary": "Aston Martin has split from a team sponsor after a reported staff boycott.",
-      "link": "https://www.crash.net/f1/news/1112374/1/aston-martin-terminates-controversial-sponsorship-deal-isreal-linked-defence-firm",
+      "link": "https://www.crash.net/f1/news/1112374/1/aston-martin-splits-with-F1-sponsor-that-supplies-Israeli-army",
       "published": "2026-12-13T20:59:13Z",
       "source": "Crash.net",
       "category": "General",
@@ -40,7 +254,7 @@
       "series": "f1",
       "seriesLabel": "F1",
       "title": "Aston Martin ends controversial Ondas F1 sponsorship agreement",
-      "summary": "The Aston Martin F1 team has terminated its controversial partnership with US military contractor Ondas amid backlash over the company’s supply of military drones to Israel. Aston Martin quietly announced the deal with Ondas on 18 November, with the Florida-based company feature…",
+      "summary": "The Aston Martin Formula 1 team has terminated its controversial partnership with US military contractor Ondas amid backlash over the company’s supply of military drones to Israel. Aston Martin quietly announced the deal with Ondas on 18 November, with the Florida-based company…",
       "link": "https://www.autosport.com/f1/news/aston-martin-ends-controversial-ondas-f1-sponsorship-agreement/10882654/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "published": "2026-12-13T19:33:21Z",
       "source": "Autosport",
@@ -1201,216 +1415,6 @@
         "general"
       ],
       "teams": [],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "2afc3e4881e1a059",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "2026 F1 Abu Dhabi post-season test - Full timings and results",
-      "summary": "End-of-day results from F1 2026 post-season testing at the Yas Marina circuit.",
-      "link": "https://www.crash.net/f1/results/1112272/1/2026-f1-abu-dhabi-post-season-test-full-timings-and-results",
-      "published": "2026-12-08T14:10:00Z",
-      "source": "Crash.net",
-      "category": "General",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "a39412cc180bff57",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "More Channel 4 F1 hosts share emotional farewell with coverage shake-up confirmed",
-      "summary": "Mark Webber and Billy Monger have paid tribute to their Channel 4 colleagues following the end of an era for the broadcaster's Formula 1 coverage",
-      "link": "https://www.crash.net/f1/news/1112271/1/more-channel-4-f1-hosts-share-emotional-farewell-coverage-shake-confirmed",
-      "published": "2026-12-08T13:15:00Z",
-      "source": "Crash.net",
-      "category": "General",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "a89f672723d77a98",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "F1 75 to be replicated with Milan season launch event for 2027",
-      "summary": "Formula 1 will launch its 2027 season with a ceremonial event in Milan on 18 February, as part of a wider programme of fan-focused activities planned in the Italian city. This will be the second such launch event organised by F1 owner Liberty Media, following a glittering ceremo…",
-      "link": "https://www.autosport.com/f1/news/f1-75-to-be-replicated-in-milan-for-2027/10881531/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "published": "2026-12-08T13:05:22Z",
-      "source": "Autosport",
-      "category": "General",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "65b04da514667a76",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "FIA president backs Zak Brown as Cadillac F1 ownership talks revealed",
-      "summary": "Mohammed Ben Sulayem has echoed Zak Brown's concerns over TWG's potential sale of its stake in Cadillac and revealed that the FIA is in discussions with General Motors",
-      "link": "https://www.crash.net/f1/news/1112269/1/fia-president-backs-zak-brown-cadillac-f1-ownership-talks-revealed",
-      "published": "2026-12-08T12:25:00Z",
-      "source": "Crash.net",
-      "category": "Team news",
-      "topicTags": [
-        "regulations"
-      ],
-      "teams": [
-        "Cadillac"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "8cc4bf19e112b844",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Ferrari \"paid the price\" for prioritising chassis development in F1 2026",
-      "summary": "The end of the Formula 1 season is the time to take stock. Fred Vasseur waited until now to delve into some of the decisions that shaped Ferrari's 2026 project – decisions made long before the car even took to the track. Throughout the campaign, there was much talk about the pow…",
-      "link": "https://www.autosport.com/f1/news/what-ferrari-paid-the-price-for-in-f1-2026/10881516/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "published": "2026-12-08T12:11:55Z",
-      "source": "Autosport",
-      "category": "General",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "Ferrari"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "8c0202bfef2941a6",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "F1 champion Mika Häkkinen’s daughter to race with McLaren",
-      "summary": "Ella Häkkinen will follow in her father's footsteps by representing McLaren in the 2027 F1 Academy season",
-      "link": "https://www.crash.net/f1/news/1112266/1/f1-champion-mika-hakkinens-daughter-race-mclaren",
-      "published": "2026-12-08T11:30:00Z",
-      "source": "Crash.net",
-      "category": "Race weekend",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "McLaren"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "27ad56ed3e87141d",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "McLaren pivots away from F2 in junior programme overhaul for 2027",
-      "summary": "McLaren has announced a revamp of its junior programme for 2027, shifting focus to drivers further down the FIA's single-seater ladder. The Woking organisation has been largely successful in snapping up and guiding young drivers in recent years. But with Lando Norris and Oscar P…",
-      "link": "https://www.autosport.com/f1/news/mclaren-overhauls-f1-junior-programme/10881498/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "published": "2026-12-08T11:26:51Z",
-      "source": "Autosport",
-      "category": "Governance & calendar",
-      "topicTags": [
-        "regulations"
-      ],
-      "teams": [
-        "McLaren"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "98c04bbfc585d2af",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Martin Brundle weighs in on Lando Norris penalty that cost McLaren P3",
-      "summary": "Martin Brundle believes a 'credible argument' could be made for either outcome of the FIA stewards' investigation into Lando Norris at the Abu Dhabi Grand Prix",
-      "link": "https://www.crash.net/f1/news/1112263/1/martin-brundle-weighs-lando-norris-penalty-cost-mclaren-p3",
-      "published": "2026-12-08T11:00:00Z",
-      "source": "Crash.net",
-      "category": "Governance & calendar",
-      "topicTags": [
-        "regulations"
-      ],
-      "teams": [
-        "McLaren"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "63795931299022f8",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Lewis Hamilton and Charles Leclerc praised for ‘playing nice’ after recent Ferrari clashes",
-      "summary": "Lewis Hamilton and Charles Leclerc's willingness to work together at the Abu Dhabi Grand Prix provided an encouraging end to a turbulent 2026 F1 season for Ferrari",
-      "link": "https://www.crash.net/f1/news/1112260/1/lewis-hamilton-and-charles-leclerc-praised-playing-nice-after-recent-ferrari",
-      "published": "2026-12-08T10:10:00Z",
-      "source": "Crash.net",
-      "category": "Race weekend",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "Ferrari"
-      ],
       "drivers": [],
       "event": "",
       "majorUpgrade": false,
