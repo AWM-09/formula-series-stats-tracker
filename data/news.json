@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T03:53:05Z",
+  "updatedAt": "2026-12-16T19:04:33Z",
   "source": "Crash.net, Autosport and FIA RSS",
   "feedStatus": {
     "f1:crashnet": "ok",
@@ -11,6 +11,358 @@
   "aiEnrichment": "local-structured-fallback",
   "aiModel": "",
   "articles": [
+    {
+      "id": "4024ab7fab2b7f92",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "What Ferrari wants in its next team principal: \"We need leadership, not big names\"",
+      "summary": "Benedetto Vigna may only be the interim boss of the Ferrari Formula 1 outfit, but he looked very much at home in the seat Fred Vasseur occupied until last Monday. At Ferrari's traditional Christmas media lunch in Maranello, Vigna wanted to express his gratitude to the Frenchman…",
+      "link": "https://www.autosport.com/f1/news/5pm-gmt-what-ferrari-wants-in-its-next-team-principal-we-need-leadership-not-big-names/10883324/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "published": "2026-12-16T17:03:19Z",
+      "source": "Autosport",
+      "category": "Team news",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "Ferrari"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "8c35dfa761181301",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Ferrari reveals name and launch date for 2027 F1 car",
+      "summary": "Ferrari has christened its 2027 Formula 1 challenger the SF-27, following the naming tradition of this year's car, with a launch set for 17 February in Maranello. The Italian marque’s CEO Benedetto Vigna revealed the name and launch date at Ferrari's annual Christmas lunch with…",
+      "link": "https://www.autosport.com/f1/news/5pm-gmt-ferrari-reveals-name-and-launch-date-for-2027-f1-car/10883314/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "published": "2026-12-16T17:00:02Z",
+      "source": "Autosport",
+      "category": "General",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "Ferrari"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "47919cbb2a4957de",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Cadillac F1 owners cleared from criminal investigation in United States",
+      "summary": "Cadillac Formula 1 shareholder Mark Walter is no longer the subject of an investigation into potential fraud between his insurance companies. The 66-year-old American faced a class-action lawsuit filed in the U.S. District Court for the Southern District of Florida in September.…",
+      "link": "https://www.autosport.com/f1/news/cadillac-f1-owners-cleared-from-criminal-investigation-in-united-states/10883315/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "published": "2026-12-16T16:49:01Z",
+      "source": "Autosport",
+      "category": "Governance & calendar",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "Cadillac"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "7edca2c839a23c36",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "McLaren’s 2027 F1 car sells for millions before turning a wheel",
+      "summary": "McLaren's 2027 F1 challenger has fetched millions at auction, but the successful bidder will have to wait until late 2029 to take delivery of the car",
+      "link": "https://www.crash.net/f1/news/1112422/1/mclarens-2027-f1-car-sells-millions-turning-wheel",
+      "published": "2026-12-16T16:30:00Z",
+      "source": "Crash.net",
+      "category": "General",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "McLaren"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "a1f4a021b565634c",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Ralf Schumacher makes wild claim about Lewis Hamilton’s preferred next Ferrari boss",
+      "summary": "Ralf Schumacher makes a shock claim about who Lewis Hamilton apparently wants to become Ferrari's next team boss.",
+      "link": "https://www.crash.net/f1/news/1112421/1/ralf-schumacher-makes-wild-claim-about-lewis-hamiltons-preferred-next-ferrari",
+      "published": "2026-12-16T16:19:54Z",
+      "source": "Crash.net",
+      "category": "Team news",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "Ferrari"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "55e5c6a7596ab5ec",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "F2 champion confirms next career move with major signing",
+      "summary": "Alex Dunne will make the switch to IndyCar in 2027 after securing the Formula 2 championship, joining Dale Coyne Racing",
+      "link": "https://www.crash.net/f1/news/1112420/1/f2-champion-confirms-next-career-move-major-signing",
+      "published": "2026-12-16T16:00:00Z",
+      "source": "Crash.net",
+      "category": "Driver moves",
+      "topicTags": [
+        "driver-moves"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "cc7e4eeaab0b828e",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "David Coulthard defends Fred Vasseur after ‘unfair’ Ferrari treatment",
+      "summary": "David Coulthard believes Fred Vasseur should not be held responsible for Ferrari's prolonged F1 championship drought",
+      "link": "https://www.crash.net/f1/news/1112418/1/david-coulthard-defends-fred-vasseur-after-unfair-ferrari-treatment",
+      "published": "2026-12-16T15:15:00Z",
+      "source": "Crash.net",
+      "category": "Race weekend",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "Ferrari"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "db65baa036e88b19",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Toto Wolff first believed Kimi Antonelli would be an F1 world champion in 2018",
+      "summary": "Toto Wolff has revealed that he first saw F1 world championship potential in Kimi Antonelli during his karting days",
+      "link": "https://www.crash.net/f1/news/1112415/1/toto-wolff-first-believed-kimi-antonelli-would-be-f1-world-champion-2018",
+      "published": "2026-12-16T13:30:00Z",
+      "source": "Crash.net",
+      "category": "Race weekend",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "72384c45aba2b131",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "A 12th team in F1? Here’s how the FIA boss thinks it should happen",
+      "summary": "FIA president Mohammed Ben Sulayem has revealed that discussions are taking place over greater Chinese involvement in Formula 1",
+      "link": "https://www.crash.net/f1/news/1112414/1/12th-team-f1-heres-how-fia-boss-thinks-it-should-happen",
+      "published": "2026-12-16T12:30:00Z",
+      "source": "Crash.net",
+      "category": "Governance & calendar",
+      "topicTags": [
+        "regulations"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "93982de5a6eded53",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Lewis Hamilton and Charles Leclerc ‘chaos’ led to Fred Vasseur’s Ferrari exit, claims Jacques Villeneuve",
+      "summary": "Jacques Villeneuve believes Fred Vasseur lacked the authority to manage the tensions between Lewis Hamilton and Charles Leclerc",
+      "link": "https://www.crash.net/f1/news/1112411/1/lewis-hamilton-and-charles-leclerc-chaos-led-fred-vasseurs-ferrari-exit-claims",
+      "published": "2026-12-16T11:30:00Z",
+      "source": "Crash.net",
+      "category": "General",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "Ferrari"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "cbf680145d0fca13",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Wolff on why he doesn’t like F1 team orders: 'It puts a shadow onto a championship'",
+      "summary": "“Enough of the racing.” This is how Mercedes Formula 1 team principal Toto Wolff handled the Silver Arrows battling on the opening laps of the Qatar Grand Prix. George Russell and Kimi Antonelli locked out the front row at Lusail, and the new world champion pushed his team-mate…",
+      "link": "https://www.autosport.com/f1/news/wolff-on-why-he-doesnt-like-f1-team-orders-it-puts-a-shadow-onto-a-championship/10883181/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "published": "2026-12-16T11:15:09Z",
+      "source": "Autosport",
+      "category": "Team news",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "Mercedes"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "b911cb8c773aece9",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Max Verstappen’s outgoing race engineer reveals his biggest radio regret",
+      "summary": "Gianpiero Lambiase has admitted that some of his radio exchanges with Max Verstappen during the 2024 Hungarian Grand Prix crossed the boundary of professionalism",
+      "link": "https://www.crash.net/f1/news/1112410/1/max-verstappens-outgoing-race-engineer-reveals-his-biggest-radio-regret",
+      "published": "2026-12-16T10:30:00Z",
+      "source": "Crash.net",
+      "category": "Race weekend",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "254cad46aaa492ae",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Lewis Hamilton Ferrari contract control detail spilled by Martin Brundle",
+      "summary": "A key detail about Lewis Hamilton's Ferrari contract has been revealed by Martin Brundle.",
+      "link": "https://www.crash.net/f1/news/1112409/1/lewis-hamilton-ferrari-contract-control-detail-spilled-martin-brundle",
+      "published": "2026-12-16T09:49:46Z",
+      "source": "Crash.net",
+      "category": "Driver moves",
+      "topicTags": [
+        "driver-moves"
+      ],
+      "teams": [
+        "Ferrari"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "cf8908d0d3014546",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Cadillac loses two senior figures as major F1 restructure continues",
+      "summary": "Two of Cadillac's key appointments ahead of their Formula 1 debut have departed the team as Marcin Budkowski continues to reshape the American outfit ahead of 2027",
+      "link": "https://www.crash.net/f1/news/1112408/1/cadillac-loses-two-senior-figures-major-f1-restructure-continues",
+      "published": "2026-12-16T09:45:00Z",
+      "source": "Crash.net",
+      "category": "General",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "Cadillac"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "ac6eecd0a989e68a",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Cadillac F1 overhaul continues as Hynes and Symonds leave",
+      "summary": "Cadillac Formula 1 executives Marc Hynes and Pat Symonds have both left the American outfit as team boss Marcin Budkowski continues his overhaul of the squad. Hynes, Lewis Hamilton's former right-hand man and a long-time business associate of founding team boss Graeme Lowdon, jo…",
+      "link": "https://www.autosport.com/f1/news/cadillac-f1-overhaul-continues-as-hynes-and-symonds-leave/10883123/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "published": "2026-12-16T08:13:10Z",
+      "source": "Autosport",
+      "category": "Driver moves",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "Cadillac"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
     {
       "id": "f8ff404e777400bb",
       "series": "f1",
@@ -1095,353 +1447,6 @@
       "aiTagged": false
     },
     {
-      "id": "5e788140f7c98875",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "F1 takeover by WWE owner reports shut down as ‘categorically false’",
-      "summary": "TKO Group Holdings has insisted that no discussions have taken place over a potential acquisition of Formula 1 from Liberty Media.",
-      "link": "https://www.crash.net/f1/news/1112337/1/f1-takeover-wwe-owner-reports-shut-down-categorically-false",
-      "published": "2026-12-11T10:25:00Z",
-      "source": "Crash.net",
-      "category": "General",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "0807e614bd30c00e",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "McLaren to present new evidence in bid to overturn costly Lando Norris penalty",
-      "summary": "McLaren is set to present previously unseen onboard footage to the FIA stewards as they attempt to reclaim third place in the 2026 F1 constructors' championship",
-      "link": "https://www.crash.net/f1/news/1112333/1/mclaren-present-new-evidence-bid-overturn-costly-lando-norris-penalty",
-      "published": "2026-12-11T09:35:00Z",
-      "source": "Crash.net",
-      "category": "Governance & calendar",
-      "topicTags": [
-        "regulations"
-      ],
-      "teams": [
-        "McLaren"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "240fd8d02498590a",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "McLaren \"all in\" to stay with Mercedes for when F1 imposes customer limit",
-      "summary": "McLaren Formula 1 CEO Zak Brown has expressed confidence his squad will keep its Mercedes engine for 2030 as the German marque is set to cut at least one customer team. On Thursday the FIA's World Motor Sport Council in Shanghai greenlit a framework for the 2030 power unit regul…",
-      "link": "https://www.autosport.com/f1/news/mclaren-all-in-on-mercedes-when-f1-introduces-customer-limit/10882156/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "published": "2026-12-11T09:31:08Z",
-      "source": "Autosport",
-      "category": "Technical & rules",
-      "topicTags": [
-        "regulations"
-      ],
-      "teams": [
-        "McLaren",
-        "Mercedes"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "5df59e2648581f3d",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "What next as McLaren bids to overturn Lando Norris penalty that cost team £7.7m?",
-      "summary": "What happens next after McLaren lodges right of review petition over Lando Norris' costly penalty?",
-      "link": "https://www.crash.net/f1/news/1112288/1/what-next-mclaren-bids-overturn-lando-norris-penalty-cost-team-ps77m",
-      "published": "2026-12-11T09:02:00Z",
-      "source": "Crash.net",
-      "category": "Governance & calendar",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "McLaren"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "338071f1e9272ac5",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Aston Martin confirms Wheatley as new F1 team principal",
-      "summary": "It had been on the cards for a long time in the Formula 1 paddock, but was officially confirmed on Thursday: Jonathan Wheatley is Aston Martin’s new team principal. Autosport revealed back in March that Adrian Newey was to step down from his role as Aston’s team boss in order to…",
-      "link": "https://www.autosport.com/f1/news/aston-martin-f1-confirms-wheatley-as-new-team-principal/10882051/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "published": "2026-12-10T16:31:49Z",
-      "source": "Autosport",
-      "category": "Team news",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "Aston Martin"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "3f75711cadd70998",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Jonathan Wheatley joins Aston Martin as team principal for F1 2027",
-      "summary": "Jonathan Wheatley will reunite with Adrian Newey at Aston Martin.",
-      "link": "https://www.crash.net/f1/news/1112257/1/jonathan-wheatley-joins-aston-martin-team-principal-f1-2027",
-      "published": "2026-12-10T16:31:25Z",
-      "source": "Crash.net",
-      "category": "Driver moves",
-      "topicTags": [
-        "driver-moves"
-      ],
-      "teams": [
-        "Aston Martin"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "471859ff08edde37",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Will Buxton compares Lando Norris penalty incident to Lewis Hamilton-Max Verstappen controversy",
-      "summary": "Will Buxton makes Lewis Hamilton-Max Verstappen comparison as he gives take on Lando Norris penalty incident.",
-      "link": "https://www.crash.net/f1/news/1112313/1/will-buxton-compares-lando-norris-penalty-incident-lewis-hamilton-max-verstappen",
-      "published": "2026-12-10T15:00:00Z",
-      "source": "Crash.net",
-      "category": "Governance & calendar",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "87212078a49a9328",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "F1 veteran reveals when he will retire: “This is my last contract”",
-      "summary": "Sergio Perez has confirmed when he will retire from F1.",
-      "link": "https://www.crash.net/f1/news/1112318/1/f1-veteran-reveals-when-he-will-retire-my-last-contract",
-      "published": "2026-12-10T13:35:43Z",
-      "source": "Crash.net",
-      "category": "Driver moves",
-      "topicTags": [
-        "driver-moves"
-      ],
-      "teams": [],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "2d6c5c31dce0080e",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Perez to end F1 career in 2029: \"This is my last chapter\"",
-      "summary": "Bucking the trend for drivers trying to stay on into their fourth decade, Cadillac man Sergio Perez will not seek to remain in Formula 1 beyond his current contract. Ahead of this year's Mexico Grand Prix, Perez announced an extension which will take him to the end of the 2029 s…",
-      "link": "https://www.autosport.com/f1/news/perez-to-end-f1-career-in-2029/10881959/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "published": "2026-12-10T13:00:02Z",
-      "source": "Autosport",
-      "category": "Driver moves",
-      "topicTags": [
-        "driver-moves"
-      ],
-      "teams": [
-        "Cadillac"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "1bfd4d449280a356",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Oscar Piastri demanded McLaren “get me in front” of Lando Norris in unheard Abu Dhabi radio exchange",
-      "summary": "Oscar Piastri made a demand to McLaren in an unheard team radio exchange in Abu Dhabi.",
-      "link": "https://www.crash.net/f1/news/1112310/1/oscar-piastri-demanded-mclaren-get-me-front-lando-norris-unheard-abu-dhabi-radio",
-      "published": "2026-12-10T12:30:00Z",
-      "source": "Crash.net",
-      "category": "General",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "McLaren"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "ea8d54605873fb17",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "FIA WMSC approves F1's return to V8s in 2030",
-      "summary": "The last theoretical barrier to the return of V8 engines to Formula 1 has been cleared now that the FIA’s World Motor Sport Council has ratified a set of proposals agreed between the stakeholders earlier this month. While the formula introduced this year was originally due to re…",
-      "link": "https://www.autosport.com/f1/news/wmsc-approves-f1-return-to-v8-in-2030/10881992/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "published": "2026-12-10T12:09:56Z",
-      "source": "Autosport",
-      "category": "Governance & calendar",
-      "topicTags": [
-        "regulations"
-      ],
-      "teams": [],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "d4dd238ce068a9ab",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "F1's V8 return for 2030 confirmed as key framework details emerge",
-      "summary": "F1 will return to V8 engines in 2030 after the power unit framework was rubber-stamped.",
-      "link": "https://www.crash.net/f1/news/1112309/1/f1s-v8-return-2030-confirmed-key-framework-details-emerge",
-      "published": "2026-12-10T11:27:18Z",
-      "source": "Crash.net",
-      "category": "Technical & rules",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "0c21840859d5b9d4",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Jacques Villeneuve identifies ‘telling’ moment in Lewis Hamilton-Charles Leclerc Ferrari political battle",
-      "summary": "Jacques Villeneuve delivers his verdict on the Ferrari political battle between Lewis Hamilton and Charles Leclerc.",
-      "link": "https://www.crash.net/f1/news/1112308/1/jacques-villeneuve-identifies-telling-moment-lewis-hamilton-charles-leclerc",
-      "published": "2026-12-10T10:33:58Z",
-      "source": "Crash.net",
-      "category": "General",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "Ferrari"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "5ffd80389bce3ef5",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Max Verstappen apology before Abu Dhabi GP revealed by outgoing F1 race engineer Gianpiero Lambiase",
-      "summary": "Gianpiero Lambiase reveals why he apologised to Max Verstappen before the Abu Dhabi Grand Prix.",
-      "link": "https://www.crash.net/f1/news/1112307/1/max-verstappen-apology-abu-dhabi-gp-revealed-gianpiero-lambiase",
-      "published": "2026-12-10T09:54:32Z",
-      "source": "Crash.net",
-      "category": "Race weekend",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "7aacd06e9b714744",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Helmut Marko fires back at Lewis Hamilton over brutal ‘old guy’ jibe",
-      "summary": "Helmut Marko has responded to Lewis Hamilton's \"they got rid of the old guy\" jab.",
-      "link": "https://www.crash.net/f1/news/1112306/1/helmut-marko-fires-back-lewis-hamilton-over-brutal-old-guy-jibe",
-      "published": "2026-12-10T09:31:23Z",
-      "source": "Crash.net",
-      "category": "General",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
       "id": "e77fe2cb8c76a6cc",
       "series": "f2",
       "seriesLabel": "F2",
@@ -2196,28 +2201,6 @@
       "aiTagged": false
     },
     {
-      "id": "cec32180d2ecd6ce",
-      "series": "f2",
-      "seriesLabel": "F2",
-      "title": "FIA Formula 2 2022 - France - Full Feature Race Results",
-      "summary": "Full feature race results for the ninth round of the 2022 FIA F2 Championship in Austria.",
-      "link": "https://www.crash.net/f2/results/1008393/1/fia-formula-2-2022-france-full-feature-race-results",
-      "published": "2022-07-24T09:14:06Z",
-      "source": "Crash.net",
-      "category": "Governance & calendar",
-      "topicTags": [
-        "regulations"
-      ],
-      "teams": [],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
       "id": "64d7f76496fc9736",
       "series": "f3",
       "seriesLabel": "F3",
@@ -2291,6 +2274,28 @@
       "summary": "Theo Pourchaire has won the first Formula 2 feature race of the 2022 season after a slow pit stop for Jüri Vips.",
       "link": "https://www.crash.net/f2/race-report/999094/1/pourchaire-wins-bahrain-f2-feature-race-after-slow-pit-stop-vips",
       "published": "2022-03-20T12:15:56Z",
+      "source": "Crash.net",
+      "category": "Race weekend",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "21c07c47f52236e9",
+      "series": "f3",
+      "seriesLabel": "F3",
+      "title": "Martins wins F3 Bahrain feature race ahead of Leclerc",
+      "summary": "Victor Martins has won the first Formula 3 feature race of the 2022 season ahead of Arthur Leclerc.",
+      "link": "https://www.crash.net/f3/race-report/999082/1/martins-wins-f3-bahrain-feature-race-ahead-leclerc",
+      "published": "2022-03-20T10:04:46Z",
       "source": "Crash.net",
       "category": "Race weekend",
       "topicTags": [
