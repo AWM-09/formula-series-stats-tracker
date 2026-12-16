@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T05:32:33Z",
+  "updatedAt": "2026-12-16T03:55:27Z",
   "source": "Official FIA documents + MIT-licensed historical F1 penalty compilation",
   "liveDocumentCount": 33,
   "liveDocumentsFound": true,
@@ -295,15 +295,6 @@
     {
       "title": "Doc 51 - INFRINGEMENT - Race 1 T16 track limits Published on 05.12.26 18:14 CET",
       "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_infringement_-_race_1_t16_track_limits.pdf",
-      "event": "Tuukka Taponen Art Grand Prix",
-      "published": "2026-12-05T00:00:00Z",
-      "season": 2026,
-      "series": "f2",
-      "sourceType": "official-fia"
-    },
-    {
-      "title": "Doc 50 - INFRINGEMENT - Race 1 track limit violations Published on 05.12.26 18:12 CET",
-      "url": "https://www.fia.com/system/files/decision-document/2026_yas_marina_event_-_infringement_-_race_1_track_limit_violations.pdf",
       "event": "Tuukka Taponen Art Grand Prix",
       "published": "2026-12-05T00:00:00Z",
       "season": 2026,
@@ -11418,7 +11409,7 @@
         2025,
         2026
       ],
-      "documentsScanned": 67,
+      "documentsScanned": 66,
       "penaltyRecords": 1,
       "sourcePages": [
         "https://www.fia.com/events/formula-2-championship/season-2017/fia-formula-2",
@@ -11478,7 +11469,7 @@
     "url": "https://github.com/j5t3313/F1_Penalties_Dashboard",
     "license": "MIT",
     "licenseUrl": "https://github.com/j5t3313/F1_Penalties_Dashboard/blob/main/LICENSE",
-    "updatedAt": "2026-12-15T05:31:02Z",
+    "updatedAt": "2026-12-16T03:53:44Z",
     "coverage": {
       "2020": {
         "rowsRead": 139,
