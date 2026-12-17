@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T19:04:33Z",
+  "updatedAt": "2026-12-17T15:18:58Z",
   "source": "Crash.net, Autosport and FIA RSS",
   "feedStatus": {
     "f1:crashnet": "ok",
@@ -11,6 +11,356 @@
   "aiEnrichment": "local-structured-fallback",
   "aiModel": "",
   "articles": [
+    {
+      "id": "df0a11cdd41a700e",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Ferrari CEO opens up on circumstances surrounding Fred Vasseur’s departure",
+      "summary": "Ferrari CEO Benedetto Vigna has explained why he did not question Fred Vasseur's decision to step down as the Italian team's F1 team principal",
+      "link": "https://www.crash.net/f1/news/1112428/1/ferrari-ceo-opens-circumstances-surrounding-fred-vasseurs-departure",
+      "published": "2026-12-17T14:00:00Z",
+      "source": "Crash.net",
+      "category": "Driver moves",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "Ferrari"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "3bd7915a4906730b",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Fred Vasseur breaks silence following Ferrari F1 departure",
+      "summary": "Fred Vasseur has issued a farewell message to Ferrari's staff, fans and partners following the end of his four-year spell as the team's F1 team principal",
+      "link": "https://www.crash.net/f1/news/1112426/1/fred-vasseur-breaks-silence-following-ferrari-f1-departure",
+      "published": "2026-12-17T12:30:00Z",
+      "source": "Crash.net",
+      "category": "Driver moves",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "Ferrari"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "b6d8dab7a3e3c334",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Cadillac F1 owners no longer targets of US criminal investigation",
+      "summary": "Companies associated with Cadillac F1 shareholder Mark Walter are no longer the focus of a federal criminal fraud investigation",
+      "link": "https://www.crash.net/f1/news/1112424/1/cadillac-f1-owners-no-longer-targets-us-criminal-investigation",
+      "published": "2026-12-17T11:00:00Z",
+      "source": "Crash.net",
+      "category": "Governance & calendar",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "Cadillac"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "e35324dbad35a75b",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Ferrari outline requirements for next F1 team principal after Fred Vasseur’s exit",
+      "summary": "Ferrari CEO Benedetto Vigna has outlined the leadership qualities he is looking for in Fred Vasseur's successor and revealed that discussions have already taken place with key figures within the team",
+      "link": "https://www.crash.net/f1/news/1112423/1/ferrari-outline-requirements-next-f1-team-principal-after-fred-vasseurs-exit",
+      "published": "2026-12-17T09:45:00Z",
+      "source": "Crash.net",
+      "category": "Team news",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "Ferrari"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "344c1ef250472cc3",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Autosport Top 50 of 2026: #49 Nico Hulkenberg",
+      "summary": "He’d been seemingly forever on the cusp of the points without crossing into the top 10, and the German finally broke his duck for the year at the Hungarian Grand Prix – round 11 – after the early season was undone by iffy reliability and slow starts to races. Once Audi began to…",
+      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-49-nico-hulkenberg/10882836/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "published": "2026-12-17T08:30:27Z",
+      "source": "Autosport",
+      "category": "Race weekend",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "Audi"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "21109c86374b7ecc",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Autosport Top 50 of 2026: #40 Gabriel Bortoleto",
+      "summary": "Opened Audi’s season with a ninth-place finish in Melbourne but spent much of the season frustratingly on the outside of the top 10 as Audi faced a tough fight against its midfield adversaries. His run to two consecutive eighth-place finishes at Silverstone and Spa demonstrated…",
+      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-40-gabriel-bortoleto/10883170/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "published": "2026-12-17T08:27:32Z",
+      "source": "Autosport",
+      "category": "General",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "Audi"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "f133fb17444241e4",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Autosport Top 50 of 2026: #31 Rafael Camara",
+      "summary": "Following Gabriel Bortoleto and Leonardo Fornaroli on the successful Trident-to-Invicta, F3-to-F2 pipeline, Camara showed his pure talent with five pole positions; he never qualified outside the top six. Mistakes in wheel-to-wheel combat were costly in the Montreal, Monaco and M…",
+      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-31-rafael-camara/10883192/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "published": "2026-12-17T08:23:16Z",
+      "source": "Autosport",
+      "category": "Race weekend",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "6350364920c3c190",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Autosport Top 50 of 2026: #29 Oscar Piastri",
+      "summary": "Had a curiously anonymous season, as if what happened in Australia was a portent: an unexpected torque surge caught him out on the lap to the grid, rotating him into the barrier so he didn’t even start his home race. His cause wasn’t aided by the McLaren’s tetchy handling. The M…",
+      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-29-oscar-piastri/10883196/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "published": "2026-12-17T08:22:21Z",
+      "source": "Autosport",
+      "category": "Race weekend",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "McLaren"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "505503cbe5c9cc2e",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Autosport Top 50 of 2026: #25 Ollie Bearman",
+      "summary": "When the F1 field was struggling to find its feet at the start of 2026, Bearman revelled in the chaos and was one of the brightest lights in the opening races. His run to seventh in the Albert Park opener preceded a scintillating fifth in Shanghai, where the Briton beat Pierre G…",
+      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-25-ollie-bearman/10883228/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "published": "2026-12-17T08:20:12Z",
+      "source": "Autosport",
+      "category": "General",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "c8184122161f72a2",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Autosport Top 50 of 2026: #24 Arvid Lindblad",
+      "summary": "s F1’s sole rookie at the start of the year, the Briton made an immediate impact with his first-lap heroics in Australia, where he briefly worked his way up to third – later finishing eighth as the first race under the 2026 rules eventually normalised. On qualifying pace, he was…",
+      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-24-arvid-lindblad/10883231/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "published": "2026-12-17T08:20:02Z",
+      "source": "Autosport",
+      "category": "Technical & rules",
+      "topicTags": [
+        "regulations"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "6b8038e72d9187ff",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Autosport Top 50 of 2026: #22 Pierre Gasly",
+      "summary": "Saddled with a car that generally qualified better than it raced, Gasly had a roller-coaster season. One thing that could be said of the A526 was that it had remarkable straightline efficiency, and yet one of his best early-season finishes was at Suzuka, that great test of a dri…",
+      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-22-pierre-gasly/10883239/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "published": "2026-12-17T08:19:11Z",
+      "source": "Autosport",
+      "category": "General",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "4533fa262d62e680",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Autosport Top 50 of 2026: #19 Isack Hadjar",
+      "summary": "After being elevated to the Red Bull line-up in his sophomore year, the Frenchman has perhaps been more of a match for Max Verstappen than most of his team-mates across the past few seasons. Underpinned by exceptional qualifying pace, Hadjar enjoyed a strong first year with Red…",
+      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-19-isack-hadjar/10883250/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "published": "2026-12-17T08:18:08Z",
+      "source": "Autosport",
+      "category": "Driver moves",
+      "topicTags": [
+        "driver-moves"
+      ],
+      "teams": [
+        "Red Bull Racing"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "ab687777e4f50d7d",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Autosport Top 50 of 2026: #13 George Russell",
+      "summary": "Russell began 2026 as favourite to win the drivers’ championship but the season soon unravelled. Some of it was bad luck – a safety car deployment just after he pitted in Japan, engine failures at Barcelona and Sepang, opening-lap deployment glitches in Belgium and Mexico. With…",
+      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-13-george-russell/10883279/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "published": "2026-12-17T08:16:35Z",
+      "source": "Autosport",
+      "category": "Technical & rules",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "f5be93127a6eceae",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Autosport Top 50 of 2026: #11 Liam Lawson",
+      "summary": "This has been a true career renaissance. Seemingly down and out after being bumped out of Red Bull last year just two races in, Lawson dug deep to become one of 2026’s top performers. Frequently the gatekeeper between the frontrunners and the midfield, Lawson was consistently ex…",
+      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-11-liam-lawson/10883283/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "published": "2026-12-17T08:15:52Z",
+      "source": "Autosport",
+      "category": "General",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "Red Bull Racing"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "1b5ff1b7e46a5892",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Autosport Top 50 of 2026: #10 Charles Leclerc",
+      "summary": "Ferrari’s poster boy saw off Lewis Hamilton in the final season of ground-effect machinery but the tables turned in 2026 as Hamilton found the latest cars more to his liking. Leclerc struggled with braking early on but returned to form after adopting Carbone Industrie components…",
+      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-10-charles-leclerc/10883286/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "published": "2026-12-17T08:15:33Z",
+      "source": "Autosport",
+      "category": "General",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "Ferrari"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
     {
       "id": "4024ab7fab2b7f92",
       "series": "f1",
@@ -1068,353 +1418,6 @@
       "teams": [
         "Haas",
         "Audi"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "8a4ebc25aea00b4e",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Hamilton rules out following Alonso and Verstappen into non-F1 competition - for now",
-      "summary": "The Formula 1 season is particularly long these days – far too long according to many drivers – but that does not stop some of them from venturing outside the pinnacle of motorsport. Fernando Alonso will contest the Dakar Rally for the second time in his career in January, while…",
-      "link": "https://www.autosport.com/f1/news/hamilton-rules-out-following-alonso-and-verstappen-into-non-f1-competition/10882449/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "published": "2026-12-12T14:00:02Z",
-      "source": "Autosport",
-      "category": "Technical & rules",
-      "topicTags": [
-        "regulations"
-      ],
-      "teams": [],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "b4d58328dfed10be",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Kimi Antonelli finally lifts F1 world championship trophy as Max Verstappen misses FIA gala in Shanghai",
-      "summary": "Kimi Antonelli and Mercedes collect their F1 trophies at FIA gala in Shanghai.",
-      "link": "https://www.crash.net/f1/news/1112349/1/kimi-antonelli-finally-lifts-f1-world-championship-trophy-fia-gala",
-      "published": "2026-12-12T14:00:00Z",
-      "source": "Crash.net",
-      "category": "Governance & calendar",
-      "topicTags": [
-        "regulations"
-      ],
-      "teams": [
-        "Mercedes"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "0f003bdadee6c95a",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "McLaren questions consistency in response to rejected right of review",
-      "summary": "McLaren has acknowledged the FIA rejecting its right of review of Lando Norris's five-second penalty at the Formula 1 Abu Dhabi Grand Prix - but has raised two lingering questions on stewarding consistency. On Friday, the FIA stewards handled McLaren's right of review petition a…",
-      "link": "https://www.autosport.com/f1/news/mclaren-questions-consistency-in-right-of-review-rejection/10882429/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "published": "2026-12-12T11:40:02Z",
-      "source": "Autosport",
-      "category": "Governance & calendar",
-      "topicTags": [
-        "regulations"
-      ],
-      "teams": [
-        "McLaren"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "6adb7aa157b88a13",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "McLaren wants “two fundamental questions” answered after penalty review denied",
-      "summary": "McLaren has issued a response to the FIA rejecting its penalty review",
-      "link": "https://www.crash.net/f1/news/1112365/1/mclaren-wants-two-fundamental-questions-answered-after-penalty-review-denied",
-      "published": "2026-12-12T11:18:42Z",
-      "source": "Crash.net",
-      "category": "Governance & calendar",
-      "topicTags": [
-        "regulations"
-      ],
-      "teams": [
-        "McLaren"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "afffd995aa681806",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "FIA rejects crucial McLaren penalty appeal as new evidence “not significant”",
-      "summary": "The FIA has rejected McLaren’s appeal to overturn Lando Norris penalty",
-      "link": "https://www.crash.net/f1/news/1112362/1/fia-rejects-crucial-mclaren-penalty-appeal-new-evidence-not-significant",
-      "published": "2026-12-12T09:08:20Z",
-      "source": "Crash.net",
-      "category": "Governance & calendar",
-      "topicTags": [
-        "regulations"
-      ],
-      "teams": [
-        "McLaren"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "23339fc8d5cdbdbc",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Watch Kimi Antonelli pick up F1 trophy at FIA Prize Giving Gala",
-      "summary": "Information below on how to watch the 2026 FIA Prize Giving Ceremony, including timings and streaming details.",
-      "link": "https://www.crash.net/f1/news/1112358/1/how-watch-kimi-antonelli-pick-f1-trophy-fia-prize-giving-gala",
-      "published": "2026-12-12T09:05:00Z",
-      "source": "Crash.net",
-      "category": "Governance & calendar",
-      "topicTags": [
-        "regulations"
-      ],
-      "teams": [],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "a4846a5fa2b202c8",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Red Bull retains third in F1 standings as McLaren's right of review is rejected",
-      "summary": "McLaren has lost its bid to overturn a five-second penalty for Lando Norris at the Abu Dhabi Grand Prix - so Red Bull has retained third in the 2026 Formula 1 constructors' championship. Norris finished fourth at Yas Marina last Sunday but was penalised for cutting the Turn 6-7…",
-      "link": "https://www.autosport.com/f1/news/red-bull-retains-third-in-f1-standings-as-mclaren-right-of-review-is-rejected/10882392/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "published": "2026-12-12T09:03:53Z",
-      "source": "Autosport",
-      "category": "Governance & calendar",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "McLaren",
-        "Red Bull Racing"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "6d4775aa16d3a0d3",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "F1 Abu Dhabi 2021: What happened in controversy involving Lewis Hamilton, Max Verstappen and Michael Masi?",
-      "summary": "Five years ago, the 2021 F1 season ended in controversial circumstances as Max Verstappen clinched his maiden drivers' title. This is what happened in Abu Dhabi...",
-      "link": "https://www.crash.net/f1/news/1009871/1/f1-abu-dhabi-2021-lewis-hamilton-max-verstappen-what-happened",
-      "published": "2026-12-12T09:00:00Z",
-      "source": "Crash.net",
-      "category": "General",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "6253afae42244c26",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "How F1 has changed in the five years since the 2021 Abu Dhabi GP controversy",
-      "summary": "What has changed in F1 since the 2021 Abu Dhabi Grand Prix five years ago today.",
-      "link": "https://www.crash.net/f1/feature/1112242/1/how-f1-has-changed-five-years-2021-abu-dhabi-gp-controversy",
-      "published": "2026-12-12T08:00:00Z",
-      "source": "Crash.net",
-      "category": "Race weekend",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "0155b6b147a822ee",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "FIA and Kimi Antonelli team up for ‘game-changing’ karting initiative",
-      "summary": "The FIA has unveiled a new affordable racing kart in a bid to more than halve the cost of purchasing a ready-to-race kart, with F1 world champion Kimi Antonelli appointed as an ambassador for the project",
-      "link": "https://www.crash.net/f1/news/1112353/1/fia-and-kimi-antonelli-team-game-changing-karting-initiative",
-      "published": "2026-12-12T04:00:00Z",
-      "source": "Crash.net",
-      "category": "Governance & calendar",
-      "topicTags": [
-        "regulations"
-      ],
-      "teams": [],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "21b90980c94ebe5e",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "FIA demands Russian motorsport federation close offices in occupied Ukraine",
-      "summary": "The Russian Automobile Federation has been given three months to close its offices in Ukrainian territory after the FIA ruled that its presence breached the governing body's statutes and International Sporting Code",
-      "link": "https://www.crash.net/f1/news/1112359/1/fia-demands-russian-motorsport-federation-close-offices-occupied-ukraine",
-      "published": "2026-12-11T16:55:00Z",
-      "source": "Crash.net",
-      "category": "Governance & calendar",
-      "topicTags": [
-        "regulations"
-      ],
-      "teams": [],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "2cdcf7ff63e76466",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Oscar Piastri urged to start exploring options away from McLaren",
-      "summary": "Guenther Steiner believes Oscar Piastri should already be putting himself on the F1 driver market despite being contracted to McLaren",
-      "link": "https://www.crash.net/f1/news/1112357/1/oscar-piastri-urged-start-exploring-options-away-mclaren",
-      "published": "2026-12-11T16:35:00Z",
-      "source": "Crash.net",
-      "category": "General",
-      "topicTags": [
-        "driver-moves"
-      ],
-      "teams": [
-        "McLaren"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "4fcb4dd6463e2d55",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Kim Kardashian addresses controversial Martin Brundle snub at Monaco Grand Prix",
-      "summary": "Kim Kardashian has explained why she avoided an interview with Martin Brundle during her first F1 appearance, insisting she did not want to take the spotlight away from Lewis Hamilton",
-      "link": "https://www.crash.net/f1/news/1112348/1/kim-kardashian-addresses-controversial-martin-brundle-snub-monaco-grand-prix",
-      "published": "2026-12-11T15:00:00Z",
-      "source": "Crash.net",
-      "category": "Race weekend",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "141e766f2654607f",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Max Verstappen reignites George Russell feud with fresh dig",
-      "summary": "Max Verstappen has questioned the level of competition George Russell provided for his Mercedes teammate during Kimi Antonelli's maiden F1 title-winning campaign",
-      "link": "https://www.crash.net/f1/news/1112343/1/max-verstappen-reignites-george-russell-feud-fresh-dig",
-      "published": "2026-12-11T13:15:00Z",
-      "source": "Crash.net",
-      "category": "General",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "Mercedes"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "984bfc8384dee831",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "How Jonathan Wheatley will fit in alongside Adrian Newey in Aston Martin’s new leadership structure",
-      "summary": "Adrian Newey has explained Aston Martin's senior management restructure as he prepares to return to his original role as managing technical partner",
-      "link": "https://www.crash.net/f1/news/1112340/1/how-jonathan-wheatley-will-fit-alongside-adrian-newey-aston-martins-new",
-      "published": "2026-12-11T12:00:00Z",
-      "source": "Crash.net",
-      "category": "Technical & rules",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "Aston Martin"
       ],
       "drivers": [],
       "event": "",
