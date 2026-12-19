@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T15:16:36Z",
+  "updatedAt": "2026-12-19T14:30:14Z",
   "source": "Official FIA documents + MIT-licensed historical F1 penalty compilation",
   "liveDocumentCount": 33,
   "liveDocumentsFound": true,
@@ -11478,7 +11478,7 @@
     "url": "https://github.com/j5t3313/F1_Penalties_Dashboard",
     "license": "MIT",
     "licenseUrl": "https://github.com/j5t3313/F1_Penalties_Dashboard/blob/main/LICENSE",
-    "updatedAt": "2026-12-18T15:14:30Z",
+    "updatedAt": "2026-12-19T14:28:34Z",
     "coverage": {
       "2020": {
         "rowsRead": 139,

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T15:13:54Z",
+  "updatedAt": "2026-12-19T14:28:10Z",
   "source": "Crash.net, Autosport and FIA RSS",
   "feedStatus": {
     "f1:crashnet": "ok",
@@ -11,6 +11,122 @@
   "aiEnrichment": "local-structured-fallback",
   "aiModel": "",
   "articles": [
+    {
+      "id": "5cae02f470242fa5",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Lando Norris loses number one on his car despite ‘best year in F1’",
+      "summary": "Lando Norris believes 2026 was his \"best year\" yet in F1.",
+      "link": "https://www.crash.net/f1/news/1112254/1/lando-norris-loses-number-one-his-car-despite-best-year-f1",
+      "published": "2026-12-19T11:00:00Z",
+      "source": "Crash.net",
+      "category": "General",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "7c98bd5451f13a8a",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "George Russell faces make-or-break winter after F1 title humiliation",
+      "summary": "George Russell badly needs a winter reset ahead of a crucial 2027 F1 season.",
+      "link": "https://www.crash.net/f1/feature/1112251/1/george-russell-faces-make-or-break-winter-after-f1-title-humiliation",
+      "published": "2026-12-19T09:00:00Z",
+      "source": "Crash.net",
+      "category": "General",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "31eb0a8fa38846a2",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Cadillac opens factory for F1 2030 V8 engines",
+      "summary": "General Motors has unveiled GM Performance Power Units, a joint venture between the manufacturer and its Formula 1 team's majority shareholder TWG, which will build its works engines for the 2030 regulations. Located in Concord, North Carolina, next to GM’s Charlotte Technical C…",
+      "link": "https://www.autosport.com/f1/news/cadillac-opens-factory-for-f1-2030-v8-engines/10883874/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "published": "2026-12-19T08:18:07Z",
+      "source": "Autosport",
+      "category": "Technical & rules",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "Cadillac"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "92eeed96e4c36968",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Christian Horner to be 'evaluated' by Ferrari despite Lewis Hamilton concerns",
+      "summary": "Ferrari is reportedly open to evaluating Christian Horner as a potential replacement for Fred Vasseur, but his relationship with Lewis Hamilton could prove problematic",
+      "link": "https://www.crash.net/f1/news/1112441/1/christian-horner-be-evaluated-ferrari-despite-lewis-hamilton-concerns",
+      "published": "2026-12-18T16:50:00Z",
+      "source": "Crash.net",
+      "category": "General",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "Ferrari"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "db98272bd16b01e2",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Max Verstappen’s private ‘telling off’ marked turning point in Gianpiero Lambiase relationship",
+      "summary": "Gianpiero Lambiase has revealed how a private conversation at Suzuka over Max Verstappen's team radio behaviour helped strengthen their relationship during the early years of their Red Bull partnership",
+      "link": "https://www.crash.net/f1/news/1112440/1/max-verstappens-private-telling-marked-turning-point-gianpiero-lambiase",
+      "published": "2026-12-18T15:25:00Z",
+      "source": "Crash.net",
+      "category": "General",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "Red Bull Racing"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
     {
       "id": "831a7032623518a0",
       "series": "f1",
@@ -1302,126 +1418,6 @@
       "published": "2026-12-14T14:15:40Z",
       "source": "Crash.net",
       "category": "General",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "Ferrari"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "4813d0c9411a63ae",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Here’s who Italian media think is getting the top job at Ferrari as new name emerges",
-      "summary": "A new name has entered the frame to replace Fred Vasseur as Ferrari's next F1 team principal.",
-      "link": "https://www.crash.net/f1/news/1112380/1/heres-who-italian-media-think-getting-top-job-ferrari-new-name-emerges",
-      "published": "2026-12-14T12:37:38Z",
-      "source": "Crash.net",
-      "category": "Team news",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "Ferrari"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "70971dfba22d01b2",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Ryanair brutally roasts Ferrari after Fred Vasseur’s resignation",
-      "summary": "Ryanair has landed a jab at Ferrari following Fred Vasseur's exit.",
-      "link": "https://www.crash.net/f1/news/1112378/1/ryanair-brutally-roasts-ferrari-after-fred-vasseurs-resignation",
-      "published": "2026-12-14T11:37:33Z",
-      "source": "Crash.net",
-      "category": "General",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "Ferrari"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "a53560feefe0273e",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Who will be the next Ferrari F1 team principal? Five options to replace Fred Vasseur",
-      "summary": "Who will replace Fred Vasseur as Ferrari's next F1 team principal following the Frenchman's shock resignation?",
-      "link": "https://www.crash.net/f1/feature/1112377/1/who-will-be-the-next-Ferrari-F1-team-principal-five-options-to-replace-Fred-Vasseur",
-      "published": "2026-12-14T10:52:41Z",
-      "source": "Crash.net",
-      "category": "Team news",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "Ferrari"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "2cf005159fad7f18",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Fred Vasseur resigns as Ferrari F1 team principal",
-      "summary": "Fred Vasseur has resigned as Ferrari F1 team principal.",
-      "link": "https://www.crash.net/f1/news/1112376/1/fred-vasseur-resigns-ferrari-f1-team-principal",
-      "published": "2026-12-14T09:34:32Z",
-      "source": "Crash.net",
-      "category": "Team news",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "Ferrari"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "ab235ef260dabb60",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Vasseur resigns as Ferrari F1 team principal",
-      "summary": "Fred Vasseur has resigned as Ferrari team principal with immediate effect after four years in charge of the Formula 1 team. Ferrari announced that it had accepted Vasseur's resignation on Monday morning, and will now be looking to find the Frenchman's successor. CEO Benedetto Vi…",
-      "link": "https://www.autosport.com/f1/news/fred-vasseur-resigns-from-ferrari-f1-team-principal-role/10882695/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "published": "2026-12-14T09:26:22Z",
-      "source": "Autosport",
-      "category": "Team news",
       "topicTags": [
         "general"
       ],
