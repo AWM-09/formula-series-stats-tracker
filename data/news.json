@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T14:28:10Z",
+  "updatedAt": "2026-12-20T14:45:17Z",
   "source": "Crash.net, Autosport and FIA RSS",
   "feedStatus": {
     "f1:crashnet": "ok",
@@ -11,6 +11,76 @@
   "aiEnrichment": "local-structured-fallback",
   "aiModel": "",
   "articles": [
+    {
+      "id": "a58569a1d3044919",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "F1 2027 pre-season testing: All dates, details and key information",
+      "summary": "It is the traditional curtain-raiser to motorsport’s new season: the official 2027 Formula 1 pre-season tests will see the new cars take to the track together for the first time. Drivers and teams will use the limited testing time to get up to speed and prepare their cars as tho…",
+      "link": "https://www.autosport.com/f1/news/f1-2027-pre-season-testing-all-dates-details-and-key-information/10883782/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "published": "2026-12-20T13:00:03Z",
+      "source": "Autosport",
+      "category": "General",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "f1eef58a6f35db51",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "David Coulthard issues ‘be careful what you wish for’ Ferrari warning",
+      "summary": "David Coulthard weighs in on Ferrari's sparring drivers.",
+      "link": "https://www.crash.net/f1/news/1112404/1/david-coulthard-issues-be-careful-what-you-wish-ferrari-warning",
+      "published": "2026-12-20T11:00:00Z",
+      "source": "Crash.net",
+      "category": "General",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "Ferrari"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "6b878fb2ff935572",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Lewis Hamilton pinpoints main area Ferrari must improve for F1 2027",
+      "summary": "Lewis Hamilton highlights key area of Ferrari improvement for F1 2027.",
+      "link": "https://www.crash.net/f1/news/1112301/1/lewis-hamilton-pinpoints-main-area-ferrari-must-improve-f1-2027",
+      "published": "2026-12-20T09:00:00Z",
+      "source": "Crash.net",
+      "category": "General",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "Ferrari"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
     {
       "id": "5cae02f470242fa5",
       "series": "f1",
@@ -1344,78 +1414,6 @@
       "summary": "Martin Brundle reacts to the news of Fred Vasseur's Ferrari resignation.",
       "link": "https://www.crash.net/f1/news/1112390/1/martin-brundle-delivers-verdict-fred-vasseurs-shock-ferrari-exit",
       "published": "2026-12-15T09:18:01Z",
-      "source": "Crash.net",
-      "category": "General",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "Ferrari"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "460cb92ef78eb39d",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Is Massimo Rivola really the right person to replace Fred Vasseur at Ferrari?",
-      "summary": "The race is on to find Fred Vasseur’s Ferrari replacement, with numerous candidates being evaluated. One name that has cropped up is Massimo Rivola. The Aprilia CEO came from Ferrari when he joined MotoGP, so he has history. And his time with Aprilia has been commendable. But 20…",
-      "link": "https://www.crash.net/f1/feature/1112388/1/massimo-rivola-really-right-person-replace-fred-vasseur-ferrari",
-      "published": "2026-12-14T16:37:21Z",
-      "source": "Crash.net",
-      "category": "Race weekend",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "Ferrari"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "6c6c377a9254bad0",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "The big questions hanging over Ferrari after Fred Vasseur’s bombshell exit",
-      "summary": "What Fred Vasseur's sudden, bombshell exit means for Ferrari.",
-      "link": "https://www.crash.net/f1/feature/1112386/1/big-questions-hanging-over-ferrari-after-fred-vasseurs-bombshell-exit",
-      "published": "2026-12-14T15:30:46Z",
-      "source": "Crash.net",
-      "category": "General",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "Ferrari"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "adc98c7b56fd4e4d",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Lewis Hamilton and Charles Leclerc “got rid of” Fred Vasseur, Bernie Ecclestone claims",
-      "summary": "Bernie Ecclestone weighs in on Fred Vasseur's sudden exit from Ferrari.",
-      "link": "https://www.crash.net/f1/news/1112385/1/lewis-hamilton-and-charles-leclerc-got-rid-fred-vasseur-bernie-ecclestone-claims",
-      "published": "2026-12-14T14:15:40Z",
       "source": "Crash.net",
       "category": "General",
       "topicTags": [
