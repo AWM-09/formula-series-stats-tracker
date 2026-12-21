@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T14:45:17Z",
+  "updatedAt": "2026-12-21T18:05:13Z",
   "source": "Crash.net, Autosport and FIA RSS",
   "feedStatus": {
     "f1:crashnet": "ok",
@@ -11,6 +11,218 @@
   "aiEnrichment": "local-structured-fallback",
   "aiModel": "",
   "articles": [
+    {
+      "id": "85f9852369b1c758",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Max Verstappen explains why new F1 race engineer doesn’t need to replicate Gianpiero Lambiase",
+      "summary": "Max Verstappen has outlined his expectations for new race engineer Tom Hart as he prepares for life without Gianpiero Lambiase at Red Bull",
+      "link": "https://www.crash.net/f1/news/1112453/1/max-verstappen-explains-why-new-f1-race-engineer-doesnt-need-replicate-gianpiero",
+      "published": "2026-12-21T16:20:00Z",
+      "source": "Crash.net",
+      "category": "Race weekend",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "Red Bull Racing"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "137a31086c940b96",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Guenther Steiner claims Fred Vasseur ‘regrets’ signing Lewis Hamilton for Ferrari",
+      "summary": "Guenther Steiner believes Fred Vasseur had envisaged replicating the successful relationship between Michael Schumacher and Jean Todt when he brought Lewis Hamilton to Ferrari",
+      "link": "https://www.crash.net/f1/news/1112451/1/guenther-steiner-claims-fred-vasseur-regrets-signing-lewis-hamilton-ferrari",
+      "published": "2026-12-21T15:40:00Z",
+      "source": "Crash.net",
+      "category": "Driver moves",
+      "topicTags": [
+        "driver-moves"
+      ],
+      "teams": [
+        "Ferrari"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "b3aca36669d1d8e6",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Ferrari told Lewis Hamilton does not deserve number one status over Charles Leclerc",
+      "summary": "Former Ferrari driver Eddie Irvine believes Lewis Hamilton has not done enough to warrant number one status ahead of Charles Leclerc",
+      "link": "https://www.crash.net/f1/news/1112450/1/ferrari-told-lewis-hamilton-does-not-deserve-number-one-status-over-charles",
+      "published": "2026-12-21T14:25:00Z",
+      "source": "Crash.net",
+      "category": "General",
+      "topicTags": [
+        "driver-moves"
+      ],
+      "teams": [
+        "Ferrari"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "f1d622d13a873087",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Aston Martin announce two major F1 team changes after disaster 2026 season",
+      "summary": "Aston Martin has confirmed the departure of Andy Cowell and announced a new senior technical appointment as they look to strengthen their partnership with Honda ahead of 2027",
+      "link": "https://www.crash.net/f1/news/1112449/1/aston-martin-announce-two-major-f1-team-changes-after-disaster-2026-season",
+      "published": "2026-12-21T13:40:00Z",
+      "source": "Crash.net",
+      "category": "Driver moves",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "Aston Martin"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "cb8cdc32be73cd9b",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Cowell leaves Aston Martin as former Honda engineer joins",
+      "summary": "Aston Martin has brought on board former Honda Formula 1 engineer David George to shore up its power unit integration, with former team principal Andy Cowell leaving the Silverstone team. Former Mercedes HPP chief Cowell performed a number of roles since joining Aston Martin, 20…",
+      "link": "https://www.autosport.com/f1/news/cowell-leaves-aston-martin-as-former-honda-engineer-joins/10884219/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "published": "2026-12-21T13:38:29Z",
+      "source": "Autosport",
+      "category": "Driver moves",
+      "topicTags": [
+        "driver-moves"
+      ],
+      "teams": [
+        "Mercedes",
+        "Aston Martin"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "8a1797f6294443d0",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Lewis Hamilton comes under fire from Jeremy Clarkson over ‘weird view of the world’",
+      "summary": "Jeremy Clarkson has questioned the influence of social media on Lewis Hamilton's opinions and criticised the seven-time F1 world champion's recent comments on global wealth inequality",
+      "link": "https://www.crash.net/f1/news/1112446/1/lewis-hamilton-comes-under-fire-jeremy-clarkson-over-weird-view-world",
+      "published": "2026-12-21T11:25:00Z",
+      "source": "Crash.net",
+      "category": "General",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "b7305025cf40e252",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Former F1 driver could face prison sentence over alleged luxury car fraud",
+      "summary": "Adrian Sutil has gone on trial in Germany over fraud and embezzlement charges, with prosecutors alleging financial losses of at least €48 million in connection with his luxury car business",
+      "link": "https://www.crash.net/f1/news/1112445/1/former-f1-driver-facing-prison-sentence-over-alleged-luxury-car-fraud",
+      "published": "2026-12-21T10:25:00Z",
+      "source": "Crash.net",
+      "category": "General",
+      "topicTags": [
+        "driver-moves"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "6b248c350a6488ab",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Max Verstappen’s former race engineer had ‘given up all hope’ at 2021 Abu Dhabi GP",
+      "summary": "Gianpiero Lambiase has admitted he had given up hope of Max Verstappen securing his maiden F1 world championship for much of the 2021 Abu Dhabi Grand Prix",
+      "link": "https://www.crash.net/f1/news/1112444/1/max-verstappens-former-race-engineer-had-given-all-hope-2021-abu-dhabi-gp",
+      "published": "2026-12-21T09:30:00Z",
+      "source": "Crash.net",
+      "category": "Race weekend",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "263fddf5a3fe1316",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Red Bull explains the key factors to its 2026 F1 turnaround",
+      "summary": "Red Bull’s transformation from narrowly beating the Formula 1 midfield in the opener to defeating McLaren for third in the world constructors’ championship was down to multiple factors, explains Pierre Wache. The Milton Keynes-based team entered the new era of regulations knowin…",
+      "link": "https://www.autosport.com/f1/news/red-bull-explains-the-key-factors-to-its-2026-f1-turnaround/10884144/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "published": "2026-12-21T09:24:17Z",
+      "source": "Autosport",
+      "category": "Race weekend",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "McLaren",
+        "Red Bull Racing"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
     {
       "id": "a58569a1d3044919",
       "series": "f1",
@@ -1204,223 +1416,6 @@
       ],
       "teams": [
         "Williams"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "174fd746bb0f8255",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Toto Wolff gifts surprise trophy to FIA president Mohammed Ben Sulayem at awards gala",
-      "summary": "FIA president Mohammed Ben Sulayem received his own trophy from Mercedes boss Toto Wolff.",
-      "link": "https://www.crash.net/f1/news/1112401/1/toto-wolff-gifts-surprise-trophy-fia-president-awards-gala",
-      "published": "2026-12-15T14:45:20Z",
-      "source": "Crash.net",
-      "category": "Governance & calendar",
-      "topicTags": [
-        "regulations"
-      ],
-      "teams": [
-        "Mercedes"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "3da0ed39693af18f",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Wolff: Antonelli being F1 champion should aid Russell's \"mindset\" in 2027",
-      "summary": "Mercedes boss Toto Wolff has fully backed George Russell to overcome a bruising 2026 Formula 1 campaign - claiming it’ll be “much easier” now Kimi Antonelli is champion. The 20-year-old became F1’s youngest ever world champion after a dominant 2026 by taking the crown with four…",
-      "link": "https://www.autosport.com/f1/news/wolff-antonelli-being-f1-champion-should-help-russell-in-f1-2027/10882951/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "published": "2026-12-15T14:13:12Z",
-      "source": "Autosport",
-      "category": "General",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "Mercedes"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "1c8ba69759bedda5",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Lewis Hamilton breaks silence on Fred Vasseur’s Ferrari resignation",
-      "summary": "Lewis Hamilton responds in the wake of Fred Vasseur's shock exit from Ferrari.",
-      "link": "https://www.crash.net/f1/news/1112400/1/lewis-hamilton-breaks-silence-fred-vasseurs-ferrari-resignation",
-      "published": "2026-12-15T13:55:13Z",
-      "source": "Crash.net",
-      "category": "General",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "Ferrari"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "e3de8fbb83ac61f2",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "McLaren’s Zak Brown sends message to Fred Vasseur after Ferrari exit",
-      "summary": "McLaren's Zak Brown reacts to the news of Fred Vasseur's departure from Ferrari.",
-      "link": "https://www.crash.net/f1/news/1112399/1/mclarens-zak-brown-sends-message-fred-vasseur-after-ferrari-exit",
-      "published": "2026-12-15T12:59:28Z",
-      "source": "Crash.net",
-      "category": "Driver moves",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "McLaren",
-        "Ferrari"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "4127fb0a17aa40f5",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "When Wolff believed Antonelli would become F1 world champion: \"2018\"",
-      "summary": "Back in 2018, Kimi Antonelli was an 11-year-old karting driver, but Mercedes team principal Toto Wolff says he already believed the Italian youngster could become a Formula 1 world champion. After signing with the German brand then – which was made official one year later – Anto…",
-      "link": "https://www.autosport.com/f1/news/when-wolff-believed-antonelli-would-become-f1-champion/10882938/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "published": "2026-12-15T12:01:34Z",
-      "source": "Autosport",
-      "category": "Driver moves",
-      "topicTags": [
-        "driver-moves"
-      ],
-      "teams": [
-        "Mercedes"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "ba93818619fe1208",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Ferrari urged to involve Lewis Hamilton in Fred Vasseur successor decision",
-      "summary": "Ferrari has been urged to \"listen\" to Lewis Hamilton's view on who should be the Scuderia's next F1 team principal.",
-      "link": "https://www.crash.net/f1/news/1112397/1/ferrari-urged-involve-lewis-hamilton-fred-vasseur-successor-decision",
-      "published": "2026-12-15T11:55:58Z",
-      "source": "Crash.net",
-      "category": "Team news",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "Ferrari"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "fdb0892e5985fc58",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Revealed: The factors behind Fred Vasseur’s decision to quit Ferrari",
-      "summary": "The reported factors behind Fred Vasseur's Ferrari resignation have been shared.",
-      "link": "https://www.crash.net/f1/news/1112395/1/revealed-factors-behind-fred-vasseurs-decision-quit-ferrari",
-      "published": "2026-12-15T11:15:58Z",
-      "source": "Crash.net",
-      "category": "General",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "Ferrari"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "8cc6197058de8cf1",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Martin Brundle ignored by Christian Horner after text suggesting Ferrari move",
-      "summary": "Martin Brundle reveals he was left on read by Christian Horner over a text about Ferrari.",
-      "link": "https://www.crash.net/f1/news/1112392/1/martin-brundle-ignored-christian-horner-after-text-suggesting-ferrari-move",
-      "published": "2026-12-15T10:05:29Z",
-      "source": "Crash.net",
-      "category": "Driver moves",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "Ferrari"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "9a8805b46d3505fb",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Martin Brundle delivers verdict on Fred Vasseur’s shock Ferrari exit",
-      "summary": "Martin Brundle reacts to the news of Fred Vasseur's Ferrari resignation.",
-      "link": "https://www.crash.net/f1/news/1112390/1/martin-brundle-delivers-verdict-fred-vasseurs-shock-ferrari-exit",
-      "published": "2026-12-15T09:18:01Z",
-      "source": "Crash.net",
-      "category": "General",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "Ferrari"
       ],
       "drivers": [],
       "event": "",
