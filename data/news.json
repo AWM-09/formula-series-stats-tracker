@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T18:05:13Z",
+  "updatedAt": "2026-12-22T16:03:09Z",
   "source": "Crash.net, Autosport and FIA RSS",
   "feedStatus": {
     "f1:crashnet": "ok",
@@ -11,6 +11,144 @@
   "aiEnrichment": "local-structured-fallback",
   "aiModel": "",
   "articles": [
+    {
+      "id": "8855707af9b62860",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Alpine sets date to reveal new 2027 F1 Gucci livery",
+      "summary": "Alpine has set a date of 17 February for its 2027 Formula 1 season launch, and is expected to reveal its new livery having secured fashion brand Gucci as its title sponsor. The team is expected to depart from its usual blue hue as it takes on the Gucci branding, with a gold, gre…",
+      "link": "https://www.autosport.com/f1/news/alpine-sets-date-to-reveal-new-2027-gucci-livery/10884430/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "published": "2026-12-22T15:18:48Z",
+      "source": "Autosport",
+      "category": "General",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "Alpine"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "80b0edcdc7e48da3",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Why Horner should be Ferrari's first choice to replace Vasseur",
+      "summary": "Among the candidates to succeed Fred Vasseur, Massimo Rivola, currently in charge of Aprilia's MotoGP project, remains the frontrunner. Antonello Coletta, Ferrari's head of GT and Hypercar programmes, has also been mentioned, although he is believed to have turned down the oppor…",
+      "link": "https://www.autosport.com/f1/news/why-horner-should-be-ferraris-first-choice-to-replace-vasseur/10884381/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "published": "2026-12-22T11:48:45Z",
+      "source": "Autosport",
+      "category": "General",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "Ferrari"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "32de8d7b20ae2bcc",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Max Verstappen responds to glowing Dale Earnhardt Jr. praise ahead of Daytona debut",
+      "summary": "Dale Earnhardt Jr. believes Max Verstappen's Daytona 24 Hours entry could be the biggest for the event since his legendary father's appearance in 2001",
+      "link": "https://www.crash.net/f1/news/1112425/1/max-verstappen-responds-glowing-dale-earnhardt-jr-praise-ahead-daytona-debut",
+      "published": "2026-12-22T11:00:00Z",
+      "source": "Crash.net",
+      "category": "General",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "ade223b3067d93bc",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Which F1 team had the worst reliability in 2026?",
+      "summary": "Which F1 team completed the fewest - and most - racing laps in 2026?",
+      "link": "https://www.crash.net/f1/news/1112416/1/which-f1-team-had-worst-reliability-2026",
+      "published": "2026-12-22T10:00:00Z",
+      "source": "Crash.net",
+      "category": "General",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "bce8388941e80733",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Why Miami was the first sign Piastri needed to change his driving style for F1 2026",
+      "summary": "From fighting for the Formula 1 world championship a year prior, Oscar Piastri suffered his first real setback in 2026 as the Australian found it hard to cope with the McLaren MCL40 and the way it needed to be driven on the limit. In fact, before that problem even really present…",
+      "link": "https://www.autosport.com/f1/news/why-miami-was-the-first-sign-piastri-needed-to-change-his-driving-style-for-f1-2026/10884348/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "published": "2026-12-22T09:25:53Z",
+      "source": "Autosport",
+      "category": "Driver moves",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "McLaren"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "38a1c82cd3a98ff0",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Kimi Antonelli relishing much-needed F1 break after ‘intense’’ season",
+      "summary": "New F1 world champion Kimi Antonelli admits he is ready for a break.",
+      "link": "https://www.crash.net/f1/news/1112302/1/kimi-antonelli-relishing-much-needed-f1-break-after-intense-season",
+      "published": "2026-12-22T09:00:00Z",
+      "source": "Crash.net",
+      "category": "General",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
     {
       "id": "85f9852369b1c758",
       "series": "f1",
@@ -1270,152 +1408,6 @@
       ],
       "teams": [
         "Cadillac"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "ac6eecd0a989e68a",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Cadillac F1 overhaul continues as Hynes and Symonds leave",
-      "summary": "Cadillac Formula 1 executives Marc Hynes and Pat Symonds have both left the American outfit as team boss Marcin Budkowski continues his overhaul of the squad. Hynes, Lewis Hamilton's former right-hand man and a long-time business associate of founding team boss Graeme Lowdon, jo…",
-      "link": "https://www.autosport.com/f1/news/cadillac-f1-overhaul-continues-as-hynes-and-symonds-leave/10883123/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "published": "2026-12-16T08:13:10Z",
-      "source": "Autosport",
-      "category": "Driver moves",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "Cadillac"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "f8ff404e777400bb",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Ferrari drivers react to Vasseur's exit",
-      "summary": "Lewis Hamilton has released a statement on Fred Vasseur’s resignation from his position as Ferrari’s Formula 1 team principal. Hamilton expressed gratitude towards Vasseur, who was instrumental in luring the seven-time world champion to Ferrari but also played a key role in his…",
-      "link": "https://www.autosport.com/f1/news/ferrari-drivers-react-to-vasseur-exit/10883030/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "published": "2026-12-15T16:59:28Z",
-      "source": "Autosport",
-      "category": "Team news",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "Ferrari"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "c1049a0c5e262cdd",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Charles Leclerc releases statement after Fred Vasseur leaves Ferrari",
-      "summary": "Charles Leclerc issues statement in the wake of Fred Vasseur's Ferrari exit.",
-      "link": "https://www.crash.net/f1/news/1112407/1/charles-leclerc-releases-statement-after-fred-vasseur-leaves-ferrari",
-      "published": "2026-12-15T16:57:18Z",
-      "source": "Crash.net",
-      "category": "Driver moves",
-      "topicTags": [
-        "driver-moves"
-      ],
-      "teams": [
-        "Ferrari"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "07631cbe9da3c374",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Lambiase to officially join McLaren in July during 2027 F1 season",
-      "summary": "Gianpiero Lambiase will start his new role as chief racing officer at McLaren's Formula 1 team on 1 July 2027, when his gardening leave from Red Bull ends. Lambiase concluded his final race with Red Bull at the 2026 Abu Dhabi finale, culminating in victory with Max Verstappen -…",
-      "link": "https://www.autosport.com/f1/news/lambiase-to-join-mclaren-in-july/10883024/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "published": "2026-12-15T16:42:19Z",
-      "source": "Autosport",
-      "category": "Driver moves",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "McLaren",
-        "Red Bull Racing"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "e7b3c670a47f212b",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "McLaren reveals start date for Gianpiero Lambiase as Red Bull reshapes racing structure",
-      "summary": "McLaren has revealed when Gianpiero Lambiase will join the team, as Red Bull reshapes its racing structure.",
-      "link": "https://www.crash.net/f1/news/1112406/1/mclaren-reveals-start-date-gianpiero-lambiase-red-bull-reshapes-racing-structure",
-      "published": "2026-12-15T16:23:18Z",
-      "source": "Crash.net",
-      "category": "Driver moves",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "McLaren",
-        "Red Bull Racing"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "b52bead8bbe2af99",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Williams to unveil F1 2027 livery on date of 50th anniversary",
-      "summary": "Williams will unveil its 2027 Formula 1 livery at a London season launch event on 8 February, selecting the day on which Williams Grand Prix Engineering was officially incorporated 50 years ago. The team will then hold a two-week \"immersive fan experience\" in Waterloo from 11-28…",
-      "link": "https://www.autosport.com/f1/news/williams-to-unveil-f1-2027-livery-in-february/10883003/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "published": "2026-12-15T15:36:15Z",
-      "source": "Autosport",
-      "category": "Race weekend",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "Williams"
       ],
       "drivers": [],
       "event": "",
