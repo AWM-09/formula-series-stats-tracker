@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T16:03:09Z",
+  "updatedAt": "2026-12-23T15:56:55Z",
   "source": "Crash.net, Autosport and FIA RSS",
   "feedStatus": {
     "f1:crashnet": "ok",
@@ -11,6 +11,103 @@
   "aiEnrichment": "local-structured-fallback",
   "aiModel": "",
   "articles": [
+    {
+      "id": "0113a359789ed996",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Alex Albon admits Williams have ‘big mountain to climb’ to catch F1 midfield rivals in 2027",
+      "summary": "Alex Albon has highlighted the need for improvements beyond car performance as Williams look to address shortcomings ahead of the 2027 F1 season",
+      "link": "https://www.crash.net/f1/news/1112427/1/alex-albon-admits-williams-have-big-mountain-climb-catch-f1-midfield-rivals-2027",
+      "published": "2026-12-23T11:00:00Z",
+      "source": "Crash.net",
+      "category": "General",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "Williams"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "2311aae85feb8402",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "George Russell urged to leave Mercedes and join rival F1 team by Guenther Steiner",
+      "summary": "Guenther Steiner believes George Russell would be better off leaving Mercedes.",
+      "link": "https://www.crash.net/f1/news/1112417/1/george-russell-urged-leave-mercedes-and-join-rival-f1-team-guenther-steiner",
+      "published": "2026-12-23T10:00:00Z",
+      "source": "Crash.net",
+      "category": "Driver moves",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "Mercedes"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "dd073be76e2bbe53",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Why Mekies will never regret Red Bull's 2025 push that led to 2026 compromise",
+      "summary": "One of the biggest stories of the 2026 season has been Red Bull's extraordinary debut as a power unit manufacturer, having been able to hold its own against Mercedes from day one and produce a more powerful engine than the likes of Ferrari and Audi. But as impressive as that was…",
+      "link": "https://www.autosport.com/f1/news/why-laurent-mekies-will-never-regret-red-bulls-2025-push-that-led-to-2026-compromise/10884560/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "published": "2026-12-23T09:26:38Z",
+      "source": "Autosport",
+      "category": "Technical & rules",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "Mercedes",
+        "Ferrari",
+        "Red Bull Racing",
+        "Audi"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "78b145a11e2cb312",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Fernando Alonso reveals his top four F1 drivers - including himself",
+      "summary": "Fernando Alonso ranks his top four F1 drivers on the current grid.",
+      "link": "https://www.crash.net/f1/news/1112323/1/fernando-alonso-reveals-his-top-four-f1-drivers-including-himself",
+      "published": "2026-12-23T09:00:00Z",
+      "source": "Crash.net",
+      "category": "Race weekend",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
     {
       "id": "8855707af9b62860",
       "series": "f1",
@@ -1314,100 +1411,6 @@
       ],
       "teams": [
         "Ferrari"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "cbf680145d0fca13",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Wolff on why he doesn’t like F1 team orders: 'It puts a shadow onto a championship'",
-      "summary": "“Enough of the racing.” This is how Mercedes Formula 1 team principal Toto Wolff handled the Silver Arrows battling on the opening laps of the Qatar Grand Prix. George Russell and Kimi Antonelli locked out the front row at Lusail, and the new world champion pushed his team-mate…",
-      "link": "https://www.autosport.com/f1/news/wolff-on-why-he-doesnt-like-f1-team-orders-it-puts-a-shadow-onto-a-championship/10883181/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "published": "2026-12-16T11:15:09Z",
-      "source": "Autosport",
-      "category": "Team news",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "Mercedes"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "b911cb8c773aece9",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Max Verstappen’s outgoing race engineer reveals his biggest radio regret",
-      "summary": "Gianpiero Lambiase has admitted that some of his radio exchanges with Max Verstappen during the 2024 Hungarian Grand Prix crossed the boundary of professionalism",
-      "link": "https://www.crash.net/f1/news/1112410/1/max-verstappens-outgoing-race-engineer-reveals-his-biggest-radio-regret",
-      "published": "2026-12-16T10:30:00Z",
-      "source": "Crash.net",
-      "category": "Race weekend",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "254cad46aaa492ae",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Lewis Hamilton Ferrari contract control detail spilled by Martin Brundle",
-      "summary": "A key detail about Lewis Hamilton's Ferrari contract has been revealed by Martin Brundle.",
-      "link": "https://www.crash.net/f1/news/1112409/1/lewis-hamilton-ferrari-contract-control-detail-spilled-martin-brundle",
-      "published": "2026-12-16T09:49:46Z",
-      "source": "Crash.net",
-      "category": "Driver moves",
-      "topicTags": [
-        "driver-moves"
-      ],
-      "teams": [
-        "Ferrari"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "cf8908d0d3014546",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Cadillac loses two senior figures as major F1 restructure continues",
-      "summary": "Two of Cadillac's key appointments ahead of their Formula 1 debut have departed the team as Marcin Budkowski continues to reshape the American outfit ahead of 2027",
-      "link": "https://www.crash.net/f1/news/1112408/1/cadillac-loses-two-senior-figures-major-f1-restructure-continues",
-      "published": "2026-12-16T09:45:00Z",
-      "source": "Crash.net",
-      "category": "General",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "Cadillac"
       ],
       "drivers": [],
       "event": "",
