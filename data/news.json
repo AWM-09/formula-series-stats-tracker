@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T15:56:55Z",
+  "updatedAt": "2026-12-24T15:50:32Z",
   "source": "Crash.net, Autosport and FIA RSS",
   "feedStatus": {
     "f1:crashnet": "ok",
@@ -11,6 +11,28 @@
   "aiEnrichment": "local-structured-fallback",
   "aiModel": "",
   "articles": [
+    {
+      "id": "173e9fb326633b62",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "How Lewis Hamilton has inspired Lando Norris to prepare for life after F1",
+      "summary": "Lando Norris sheds light on his plans to build a future outside of F1.",
+      "link": "https://www.crash.net/f1/news/1112325/1/how-lewis-hamilton-has-inspired-lando-norris-life-after-f1",
+      "published": "2026-12-24T09:00:00Z",
+      "source": "Crash.net",
+      "category": "General",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
     {
       "id": "0113a359789ed996",
       "series": "f1",
@@ -1388,30 +1410,6 @@
         "regulations"
       ],
       "teams": [],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "93982de5a6eded53",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Lewis Hamilton and Charles Leclerc ‘chaos’ led to Fred Vasseur’s Ferrari exit, claims Jacques Villeneuve",
-      "summary": "Jacques Villeneuve believes Fred Vasseur lacked the authority to manage the tensions between Lewis Hamilton and Charles Leclerc",
-      "link": "https://www.crash.net/f1/news/1112411/1/lewis-hamilton-and-charles-leclerc-chaos-led-fred-vasseurs-ferrari-exit-claims",
-      "published": "2026-12-16T11:30:00Z",
-      "source": "Crash.net",
-      "category": "General",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "Ferrari"
-      ],
       "drivers": [],
       "event": "",
       "majorUpgrade": false,
