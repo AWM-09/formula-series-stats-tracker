@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T15:50:32Z",
+  "updatedAt": "2026-12-25T15:55:40Z",
   "source": "Crash.net, Autosport and FIA RSS",
   "feedStatus": {
     "f1:crashnet": "ok",
@@ -11,6 +11,72 @@
   "aiEnrichment": "local-structured-fallback",
   "aiModel": "",
   "articles": [
+    {
+      "id": "018464070d3e6dcc",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Oscar Piastri: First time in my career I had to adapt so much",
+      "summary": "Oscar Piastri says that 2026's Formula 1 cars have required \"a fundamental overhaul\" in driving style, and feels he's never had to work on adapting to a new car as much in his racing career. A strong end to 2026 was reflected in Piastri's trio of podium finishes, two third place…",
+      "link": "https://www.autosport.com/f1/news/oscar-piastri-first-time-in-my-career-i-had-to-adapt-so-much/10884897/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "published": "2026-12-25T15:30:05Z",
+      "source": "Autosport",
+      "category": "Race weekend",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "0cf7f15f276068e5",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "FIA reflects on F1's 2026 rules: \"Far more complex than we would like it to be\"",
+      "summary": "The 2026 Formula 1 season has certainly got both drivers and fans talking, and not just because it produced the youngest world champion in the series' history. At the start of the year, the all-new technical regulations sharply divided opinion, with drivers and diehard fans feel…",
+      "link": "https://www.autosport.com/f1/news/fia-reflects-on-f1s-2026-rules-far-more-complex-than-we-would-like-it-to-be/10884893/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "published": "2026-12-25T09:00:02Z",
+      "source": "Autosport",
+      "category": "Technical & rules",
+      "topicTags": [
+        "regulations"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "a64139a6e4f2f034",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "The top 10 F1 drivers of 2026: Who outshone Kimi Antonelli as early favourite falls short",
+      "summary": "Crash.net ranks the top 10 drivers of the 2026 Formula 1 season.",
+      "link": "https://www.crash.net/f1/feature/1112342/1/top-10-f1-drivers-2026-who-outshone-kimi-antonelli-early-favourite-falls-short",
+      "published": "2026-12-25T09:00:00Z",
+      "source": "Crash.net",
+      "category": "General",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
     {
       "id": "173e9fb326633b62",
       "series": "f1",
@@ -1340,74 +1406,6 @@
       "category": "Driver moves",
       "topicTags": [
         "driver-moves"
-      ],
-      "teams": [],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "cc7e4eeaab0b828e",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "David Coulthard defends Fred Vasseur after ‘unfair’ Ferrari treatment",
-      "summary": "David Coulthard believes Fred Vasseur should not be held responsible for Ferrari's prolonged F1 championship drought",
-      "link": "https://www.crash.net/f1/news/1112418/1/david-coulthard-defends-fred-vasseur-after-unfair-ferrari-treatment",
-      "published": "2026-12-16T15:15:00Z",
-      "source": "Crash.net",
-      "category": "Race weekend",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "Ferrari"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "db65baa036e88b19",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Toto Wolff first believed Kimi Antonelli would be an F1 world champion in 2018",
-      "summary": "Toto Wolff has revealed that he first saw F1 world championship potential in Kimi Antonelli during his karting days",
-      "link": "https://www.crash.net/f1/news/1112415/1/toto-wolff-first-believed-kimi-antonelli-would-be-f1-world-champion-2018",
-      "published": "2026-12-16T13:30:00Z",
-      "source": "Crash.net",
-      "category": "Race weekend",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "72384c45aba2b131",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "A 12th team in F1? Here’s how the FIA boss thinks it should happen",
-      "summary": "FIA president Mohammed Ben Sulayem has revealed that discussions are taking place over greater Chinese involvement in Formula 1",
-      "link": "https://www.crash.net/f1/news/1112414/1/12th-team-f1-heres-how-fia-boss-thinks-it-should-happen",
-      "published": "2026-12-16T12:30:00Z",
-      "source": "Crash.net",
-      "category": "Governance & calendar",
-      "topicTags": [
-        "regulations"
       ],
       "teams": [],
       "drivers": [],
