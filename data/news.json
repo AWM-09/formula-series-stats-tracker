@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T15:55:40Z",
+  "updatedAt": "2026-12-26T15:03:56Z",
   "source": "Crash.net, Autosport and FIA RSS",
   "feedStatus": {
     "f1:crashnet": "ok",
@@ -11,6 +11,80 @@
   "aiEnrichment": "local-structured-fallback",
   "aiModel": "",
   "articles": [
+    {
+      "id": "a704140d96d2c767",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Ricciardo is still using the lessons he learned as Vettel's team-mate",
+      "summary": "When Daniel Ricciardo was promoted to Red Bull for the 2014 season, the team that had just claimed four consecutive drivers’ and constructors’ titles struggled in Formula 1’s new era. F1 switched to turbo hybrid power units and Mercedes overwhelmingly dominated that campaign, as…",
+      "link": "https://www.autosport.com/f1/news/ricciardo-is-still-using-the-lessons-he-learned-as-vettels-team-mate/10885022/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "published": "2026-12-26T13:00:03Z",
+      "source": "Autosport",
+      "category": "General",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "Mercedes",
+        "Red Bull Racing"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "7a9842cfe311f9f0",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Honda details the reasons behind its struggles in F1 2026",
+      "summary": "The first year of Honda’s partnership with Aston Martin in Formula 1 has proved to be a major challenge. The Silverstone-based team finished ahead of only Cadillac in the constructors' championship and suffered a total of 23 retirements in 2026, a retirement rate of no less than…",
+      "link": "https://www.autosport.com/f1/news/honda-details-why-it-struggled-in-f1-2026/10885001/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "published": "2026-12-26T09:35:49Z",
+      "source": "Autosport",
+      "category": "Race weekend",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "Aston Martin",
+        "Cadillac"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "cd81a055930b1219",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Adrian Newey hailed despite Aston Martin F1 2026 disaster: “He is ahead of time”",
+      "summary": "Adrian Newey's impact on Aston Martin has been lauded - despite the team's torrid 2026 F1 season.",
+      "link": "https://www.crash.net/f1/news/1112328/1/adrian-newey-hailed-despite-aston-martin-f1-2026-disaster-he-ahead-time",
+      "published": "2026-12-26T09:00:00Z",
+      "source": "Crash.net",
+      "category": "General",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "Aston Martin"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
     {
       "id": "018464070d3e6dcc",
       "series": "f1",
@@ -1347,57 +1421,9 @@
       "aiTagged": false
     },
     {
-      "id": "7edca2c839a23c36",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "McLaren’s 2027 F1 car sells for millions before turning a wheel",
-      "summary": "McLaren's 2027 F1 challenger has fetched millions at auction, but the successful bidder will have to wait until late 2029 to take delivery of the car",
-      "link": "https://www.crash.net/f1/news/1112422/1/mclarens-2027-f1-car-sells-millions-turning-wheel",
-      "published": "2026-12-16T16:30:00Z",
-      "source": "Crash.net",
-      "category": "General",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "McLaren"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "a1f4a021b565634c",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Ralf Schumacher makes wild claim about Lewis Hamilton’s preferred next Ferrari boss",
-      "summary": "Ralf Schumacher makes a shock claim about who Lewis Hamilton apparently wants to become Ferrari's next team boss.",
-      "link": "https://www.crash.net/f1/news/1112421/1/ralf-schumacher-makes-wild-claim-about-lewis-hamiltons-preferred-next-ferrari",
-      "published": "2026-12-16T16:19:54Z",
-      "source": "Crash.net",
-      "category": "Team news",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "Ferrari"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
       "id": "55e5c6a7596ab5ec",
-      "series": "f1",
-      "seriesLabel": "F1",
+      "series": "f2",
+      "seriesLabel": "F2",
       "title": "F2 champion confirms next career move with major signing",
       "summary": "Alex Dunne will make the switch to IndyCar in 2027 after securing the Formula 2 championship, joining Dale Coyne Racing",
       "link": "https://www.crash.net/f1/news/1112420/1/f2-champion-confirms-next-career-move-major-signing",
@@ -2266,28 +2292,6 @@
       "summary": "Theo Pourchaire has won the first Formula 2 feature race of the 2022 season after a slow pit stop for Jüri Vips.",
       "link": "https://www.crash.net/f2/race-report/999094/1/pourchaire-wins-bahrain-f2-feature-race-after-slow-pit-stop-vips",
       "published": "2022-03-20T12:15:56Z",
-      "source": "Crash.net",
-      "category": "Race weekend",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "21c07c47f52236e9",
-      "series": "f3",
-      "seriesLabel": "F3",
-      "title": "Martins wins F3 Bahrain feature race ahead of Leclerc",
-      "summary": "Victor Martins has won the first Formula 3 feature race of the 2022 season ahead of Arthur Leclerc.",
-      "link": "https://www.crash.net/f3/race-report/999082/1/martins-wins-f3-bahrain-feature-race-ahead-leclerc",
-      "published": "2022-03-20T10:04:46Z",
       "source": "Crash.net",
       "category": "Race weekend",
       "topicTags": [
