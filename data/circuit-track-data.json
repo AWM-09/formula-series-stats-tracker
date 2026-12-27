@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T15:03:59Z",
+  "updatedAt": "2026-12-27T15:34:09Z",
   "source": {
     "specifications": "F1DB",
     "layouts": "MisterSix2295/f1-circuits-svg"
@@ -36,17 +36,17 @@
       "countryId": "japan",
       "latitude": 34.915,
       "longitude": 134.221111,
-      "type": null,
-      "direction": null,
-      "lengthKm": null,
-      "turns": null,
+      "type": "RACE",
+      "direction": "CLOCKWISE",
+      "lengthKm": 3.703,
+      "turns": 13,
       "totalRacesHeld": null,
       "layouts": [
         {
           "id": "aida-1",
           "seasons": "1994-1995",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 3.703,
+          "turns": 13,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/aida-1.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -111,17 +111,17 @@
       "countryId": "sweden",
       "latitude": 57.264167,
       "longitude": 13.601389,
-      "type": null,
-      "direction": null,
-      "lengthKm": null,
-      "turns": null,
+      "type": "RACE",
+      "direction": "CLOCKWISE",
+      "lengthKm": 4.031,
+      "turns": 8,
       "totalRacesHeld": null,
       "layouts": [
         {
           "id": "anderstorp-1",
           "seasons": "1973-1978",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 4.031,
+          "turns": 8,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/anderstorp-1.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -229,17 +229,17 @@
       "countryId": "azerbaijan",
       "latitude": 40.3725,
       "longitude": 49.853333,
-      "type": null,
-      "direction": null,
-      "lengthKm": null,
-      "turns": null,
+      "type": "STREET",
+      "direction": "ANTI_CLOCKWISE",
+      "lengthKm": 6.003,
+      "turns": 20,
       "totalRacesHeld": null,
       "layouts": [
         {
           "id": "baku-1",
           "seasons": "2016-2019,2021-2025",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 6.003,
+          "turns": 20,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/baku-1.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -288,17 +288,17 @@
       "countryId": "switzerland",
       "latitude": 46.95,
       "longitude": 7.410833,
-      "type": null,
-      "direction": null,
-      "lengthKm": null,
-      "turns": null,
+      "type": "ROAD",
+      "direction": "CLOCKWISE",
+      "lengthKm": 7.28,
+      "turns": 13,
       "totalRacesHeld": null,
       "layouts": [
         {
           "id": "bremgarten-1",
           "seasons": "1950-1954",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 7.28,
+          "turns": 13,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/bremgarten-1.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -510,17 +510,17 @@
       "countryId": "france",
       "latitude": 45.747222,
       "longitude": 3.038889,
-      "type": null,
-      "direction": null,
-      "lengthKm": null,
-      "turns": null,
+      "type": "ROAD",
+      "direction": "CLOCKWISE",
+      "lengthKm": 8.055,
+      "turns": 48,
       "totalRacesHeld": null,
       "layouts": [
         {
           "id": "clermont-ferrand-1",
           "seasons": "1965,1969-1970,1972",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 8.055,
+          "turns": 48,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/clermont-ferrand-1.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -560,17 +560,17 @@
       "countryId": "united-states-of-america",
       "latitude": 42.32975,
       "longitude": -83.040111,
-      "type": null,
-      "direction": null,
-      "lengthKm": null,
-      "turns": null,
+      "type": "STREET",
+      "direction": "ANTI_CLOCKWISE",
+      "lengthKm": 4.023,
+      "turns": 22,
       "totalRacesHeld": null,
       "layouts": [
         {
           "id": "detroit-1",
           "seasons": "1982",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 4.168,
+          "turns": 24,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/detroit-1.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -578,8 +578,8 @@
         {
           "id": "detroit-2",
           "seasons": "1983-1988",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 4.023,
+          "turns": 22,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/detroit-2.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -653,17 +653,17 @@
       "countryId": "south-africa",
       "latitude": -33.048611,
       "longitude": 27.873611,
-      "type": null,
-      "direction": null,
-      "lengthKm": null,
-      "turns": null,
+      "type": "RACE",
+      "direction": "CLOCKWISE",
+      "lengthKm": 3.92,
+      "turns": 9,
       "totalRacesHeld": null,
       "layouts": [
         {
           "id": "east-london-1",
           "seasons": "1962-1963,1965",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 3.92,
+          "turns": 9,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/east-london-1.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -746,17 +746,17 @@
       "countryId": "germany",
       "latitude": 49.327778,
       "longitude": 8.565833,
-      "type": null,
-      "direction": null,
-      "lengthKm": null,
-      "turns": null,
+      "type": "RACE",
+      "direction": "CLOCKWISE",
+      "lengthKm": 4.574,
+      "turns": 17,
       "totalRacesHeld": null,
       "layouts": [
         {
           "id": "hockenheimring-1",
           "seasons": "1970,1977-1981",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 6.79,
+          "turns": 14,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/hockenheimring-1.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -764,8 +764,8 @@
         {
           "id": "hockenheimring-2",
           "seasons": "1982-1984,1986-1991",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 6.802,
+          "turns": 16,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/hockenheimring-2.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -773,8 +773,8 @@
         {
           "id": "hockenheimring-3",
           "seasons": "1992-2001",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 6.815,
+          "turns": 16,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/hockenheimring-3.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -782,8 +782,8 @@
         {
           "id": "hockenheimring-4",
           "seasons": "2002-2006,2008,2010,2012,2014,2016,2018-2019",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 4.574,
+          "turns": 17,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/hockenheimring-4.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -841,17 +841,17 @@
       "countryId": "italy",
       "latitude": 44.341111,
       "longitude": 11.713333,
-      "type": null,
-      "direction": null,
-      "lengthKm": null,
-      "turns": null,
+      "type": "RACE",
+      "direction": "ANTI_CLOCKWISE",
+      "lengthKm": 4.909,
+      "turns": 19,
       "totalRacesHeld": null,
       "layouts": [
         {
           "id": "imola-1",
           "seasons": "1980-1994",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 5.04,
+          "turns": 22,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/imola-1.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -859,8 +859,8 @@
         {
           "id": "imola-2",
           "seasons": "1995-2006",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 4.959,
+          "turns": 22,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/imola-2.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -868,8 +868,8 @@
         {
           "id": "imola-3",
           "seasons": "2020-2025",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 4.909,
+          "turns": 19,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/imola-3.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -884,17 +884,17 @@
       "countryId": "united-states-of-america",
       "latitude": 39.798333,
       "longitude": -86.232778,
-      "type": null,
-      "direction": null,
-      "lengthKm": null,
-      "turns": null,
+      "type": "RACE",
+      "direction": "CLOCKWISE",
+      "lengthKm": 4.192,
+      "turns": 13,
       "totalRacesHeld": null,
       "layouts": [
         {
           "id": "indianapolis-1",
           "seasons": "1950-1960",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 4.023,
+          "turns": 4,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/indianapolis-1.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -902,8 +902,8 @@
         {
           "id": "indianapolis-2",
           "seasons": "2000-2007",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 4.192,
+          "turns": 13,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/indianapolis-2.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -952,17 +952,17 @@
       "countryId": "turkey",
       "latitude": 40.951667,
       "longitude": 29.405,
-      "type": null,
-      "direction": null,
-      "lengthKm": null,
-      "turns": null,
+      "type": "RACE",
+      "direction": "ANTI_CLOCKWISE",
+      "lengthKm": 5.338,
+      "turns": 14,
       "totalRacesHeld": null,
       "layouts": [
         {
           "id": "istanbul-1",
           "seasons": "2005-2011,2020-2021",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 5.338,
+          "turns": 14,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/istanbul-1.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -1095,17 +1095,17 @@
       "countryId": "south-africa",
       "latitude": -25.998611,
       "longitude": 28.068889,
-      "type": null,
-      "direction": null,
-      "lengthKm": null,
-      "turns": null,
+      "type": "RACE",
+      "direction": "ANTI_CLOCKWISE",
+      "lengthKm": 4.261,
+      "turns": 13,
       "totalRacesHeld": null,
       "layouts": [
         {
           "id": "kyalami-1",
           "seasons": "1967-1980,1982-1985",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 4.094,
+          "turns": 9,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/kyalami-1.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -1113,8 +1113,8 @@
         {
           "id": "kyalami-2",
           "seasons": "1992-1993",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 4.261,
+          "turns": 13,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/kyalami-2.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -1265,17 +1265,17 @@
       "countryId": "singapore",
       "latitude": 1.291531,
       "longitude": 103.86385,
-      "type": null,
-      "direction": null,
-      "lengthKm": null,
-      "turns": null,
+      "type": "STREET",
+      "direction": "ANTI_CLOCKWISE",
+      "lengthKm": 4.927,
+      "turns": 19,
       "totalRacesHeld": null,
       "layouts": [
         {
           "id": "marina-bay-1",
           "seasons": "2008-2012",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 5.073,
+          "turns": 23,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/marina-bay-1.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -1283,8 +1283,8 @@
         {
           "id": "marina-bay-2",
           "seasons": "2013-2014",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 5.065,
+          "turns": 23,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/marina-bay-2.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -1292,8 +1292,8 @@
         {
           "id": "marina-bay-3",
           "seasons": "2015-2019,2022",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 5.065,
+          "turns": 23,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/marina-bay-3.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -1301,8 +1301,8 @@
         {
           "id": "marina-bay-4",
           "seasons": "2023-2025",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 4.927,
+          "turns": 19,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/marina-bay-4.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -1317,17 +1317,17 @@
       "countryId": "australia",
       "latitude": -37.849722,
       "longitude": 144.968333,
-      "type": null,
-      "direction": null,
-      "lengthKm": null,
-      "turns": null,
+      "type": "STREET",
+      "direction": "CLOCKWISE",
+      "lengthKm": 5.278,
+      "turns": 14,
       "totalRacesHeld": null,
       "layouts": [
         {
           "id": "melbourne-1",
           "seasons": "1996-2019",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 5.303,
+          "turns": 16,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/melbourne-1.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -1335,8 +1335,8 @@
         {
           "id": "melbourne-2",
           "seasons": "2022-2025",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 5.278,
+          "turns": 14,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/melbourne-2.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -1394,17 +1394,17 @@
       "countryId": "united-states-of-america",
       "latitude": 25.958056,
       "longitude": -80.238889,
-      "type": null,
-      "direction": null,
-      "lengthKm": null,
-      "turns": null,
+      "type": "STREET",
+      "direction": "ANTI_CLOCKWISE",
+      "lengthKm": 5.412,
+      "turns": 19,
       "totalRacesHeld": null,
       "layouts": [
         {
           "id": "miami-1",
           "seasons": "2022-2025",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 5.412,
+          "turns": 19,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/miami-1.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -1419,17 +1419,17 @@
       "countryId": "monaco",
       "latitude": 43.734722,
       "longitude": 7.420556,
-      "type": null,
-      "direction": null,
-      "lengthKm": null,
-      "turns": null,
+      "type": "STREET",
+      "direction": "CLOCKWISE",
+      "lengthKm": 3.337,
+      "turns": 19,
       "totalRacesHeld": null,
       "layouts": [
         {
           "id": "monaco-1",
           "seasons": "1950,1955-1972",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 3.18,
+          "turns": 14,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/monaco-1.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -1437,8 +1437,8 @@
         {
           "id": "monaco-2",
           "seasons": "1973-1975",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 3.145,
+          "turns": 13,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/monaco-2.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -1446,8 +1446,8 @@
         {
           "id": "monaco-3",
           "seasons": "1976-1985",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 3.278,
+          "turns": 17,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/monaco-3.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -1455,8 +1455,8 @@
         {
           "id": "monaco-4",
           "seasons": "1986-2002",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 3.312,
+          "turns": 20,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/monaco-4.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -1464,8 +1464,8 @@
         {
           "id": "monaco-5",
           "seasons": "2003-2019,2021-2025",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 3.328,
+          "turns": 20,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/monaco-5.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -1695,17 +1695,17 @@
       "countryId": "canada",
       "latitude": 44.05,
       "longitude": -78.677778,
-      "type": null,
-      "direction": null,
-      "lengthKm": null,
-      "turns": null,
+      "type": "RACE",
+      "direction": "CLOCKWISE",
+      "lengthKm": 3.957,
+      "turns": 10,
       "totalRacesHeld": null,
       "layouts": [
         {
           "id": "mosport-1",
           "seasons": "1967,1969,1971-1974,1976-1977",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 3.957,
+          "turns": 10,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/mosport-1.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -1720,17 +1720,17 @@
       "countryId": "italy",
       "latitude": 43.9975,
       "longitude": 11.371944,
-      "type": null,
-      "direction": null,
-      "lengthKm": null,
-      "turns": null,
+      "type": "RACE",
+      "direction": "CLOCKWISE",
+      "lengthKm": 5.245,
+      "turns": 15,
       "totalRacesHeld": null,
       "layouts": [
         {
           "id": "mugello-1",
           "seasons": "2020",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 5.245,
+          "turns": 15,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/mugello-1.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -1770,17 +1770,17 @@
       "countryId": "germany",
       "latitude": 50.335556,
       "longitude": 6.9475,
-      "type": null,
-      "direction": null,
-      "lengthKm": null,
-      "turns": null,
+      "type": "RACE",
+      "direction": "CLOCKWISE",
+      "lengthKm": 5.148,
+      "turns": 15,
       "totalRacesHeld": null,
       "layouts": [
         {
           "id": "nurburgring-1",
           "seasons": "1951-1958,1961-1969,1971-1976",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 22.81,
+          "turns": 160,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/nurburgring-1.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -1788,8 +1788,8 @@
         {
           "id": "nurburgring-2",
           "seasons": "1984-1985",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 4.542,
+          "turns": 12,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/nurburgring-2.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -1797,8 +1797,8 @@
         {
           "id": "nurburgring-3",
           "seasons": "1995-2001",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 4.556,
+          "turns": 12,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/nurburgring-3.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -1806,8 +1806,8 @@
         {
           "id": "nurburgring-4",
           "seasons": "2002-2007,2009,2011,2013,2020",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 5.148,
+          "turns": 15,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/nurburgring-4.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -1865,17 +1865,17 @@
       "countryId": "spain",
       "latitude": 41.390278,
       "longitude": 2.116667,
-      "type": null,
-      "direction": null,
-      "lengthKm": null,
-      "turns": null,
+      "type": "STREET",
+      "direction": "CLOCKWISE",
+      "lengthKm": 6.316,
+      "turns": 6,
       "totalRacesHeld": null,
       "layouts": [
         {
           "id": "pedralbes-1",
           "seasons": "1951,1954",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 6.316,
+          "turns": 6,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/pedralbes-1.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -1890,17 +1890,17 @@
       "countryId": "italy",
       "latitude": 42.475,
       "longitude": 14.150833,
-      "type": null,
-      "direction": null,
-      "lengthKm": null,
-      "turns": null,
+      "type": "ROAD",
+      "direction": "CLOCKWISE",
+      "lengthKm": 25.579,
+      "turns": 24,
       "totalRacesHeld": null,
       "layouts": [
         {
           "id": "pescara-1",
           "seasons": "1957",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 25.579,
+          "turns": 24,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/pescara-1.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -1974,17 +1974,17 @@
       "countryId": "portugal",
       "latitude": 41.170472,
       "longitude": -8.67325,
-      "type": null,
-      "direction": null,
-      "lengthKm": null,
-      "turns": null,
+      "type": "STREET",
+      "direction": "ANTI_CLOCKWISE",
+      "lengthKm": 7.406,
+      "turns": 19,
       "totalRacesHeld": null,
       "layouts": [
         {
           "id": "porto-1",
           "seasons": "1958,1960",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 7.406,
+          "turns": 19,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/porto-1.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -1999,17 +1999,17 @@
       "countryId": "france",
       "latitude": 49.254075,
       "longitude": 3.930561,
-      "type": null,
-      "direction": null,
-      "lengthKm": null,
-      "turns": null,
+      "type": "ROAD",
+      "direction": "CLOCKWISE",
+      "lengthKm": 8.302,
+      "turns": 7,
       "totalRacesHeld": null,
       "layouts": [
         {
           "id": "reims-1",
           "seasons": "1950-1951",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 7.815,
+          "turns": 5,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/reims-1.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -2017,8 +2017,8 @@
         {
           "id": "reims-2",
           "seasons": "1953-1954,1956,1958-1961,1963,1966",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 8.302,
+          "turns": 7,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/reims-2.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -2058,17 +2058,17 @@
       "countryId": "france",
       "latitude": 49.330639,
       "longitude": 1.004583,
-      "type": null,
-      "direction": null,
-      "lengthKm": null,
-      "turns": null,
+      "type": "ROAD",
+      "direction": "CLOCKWISE",
+      "lengthKm": 6.542,
+      "turns": 12,
       "totalRacesHeld": null,
       "layouts": [
         {
           "id": "rouen-1",
           "seasons": "1952",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 5.1,
+          "turns": 10,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/rouen-1.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -2076,8 +2076,8 @@
         {
           "id": "rouen-2",
           "seasons": "1957,1962,1964,1968",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 6.542,
+          "turns": 12,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/rouen-2.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -2117,17 +2117,17 @@
       "countryId": "malaysia",
       "latitude": 2.760556,
       "longitude": 101.7375,
-      "type": null,
-      "direction": null,
-      "lengthKm": null,
-      "turns": null,
+      "type": "RACE",
+      "direction": "CLOCKWISE",
+      "lengthKm": 5.543,
+      "turns": 15,
       "totalRacesHeld": null,
       "layouts": [
         {
           "id": "sepang-1",
           "seasons": "1999-2017",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 5.543,
+          "turns": 15,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/sepang-1.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -2142,17 +2142,17 @@
       "countryId": "china",
       "latitude": 31.338889,
       "longitude": 121.219722,
-      "type": null,
-      "direction": null,
-      "lengthKm": null,
-      "turns": null,
+      "type": "RACE",
+      "direction": "CLOCKWISE",
+      "lengthKm": 5.451,
+      "turns": 16,
       "totalRacesHeld": null,
       "layouts": [
         {
           "id": "shanghai-1",
           "seasons": "2004-2019,2025",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 5.451,
+          "turns": 16,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/shanghai-1.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -2167,17 +2167,17 @@
       "countryId": "united-kingdom",
       "latitude": 52.078611,
       "longitude": -1.016944,
-      "type": null,
-      "direction": null,
-      "lengthKm": null,
-      "turns": null,
+      "type": "RACE",
+      "direction": "CLOCKWISE",
+      "lengthKm": 5.891,
+      "turns": 18,
       "totalRacesHeld": null,
       "layouts": [
         {
           "id": "silverstone-1",
           "seasons": "1950-1954,1956,1958,1960,1963,1965,1967,1969,1971,1973",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 4.649,
+          "turns": 8,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/silverstone-1.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -2185,8 +2185,8 @@
         {
           "id": "silverstone-2",
           "seasons": "1975,1977,1979,1981,1983,1985",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 4.719,
+          "turns": 9,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/silverstone-2.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -2194,8 +2194,8 @@
         {
           "id": "silverstone-3",
           "seasons": "1987-1990",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 4.778,
+          "turns": 9,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/silverstone-3.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -2203,8 +2203,8 @@
         {
           "id": "silverstone-4",
           "seasons": "1991-1993",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 5.226,
+          "turns": 14,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/silverstone-4.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -2212,8 +2212,8 @@
         {
           "id": "silverstone-5",
           "seasons": "1994-1995",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 5.057,
+          "turns": 17,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/silverstone-5.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -2221,8 +2221,8 @@
         {
           "id": "silverstone-6",
           "seasons": "1996",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 5.072,
+          "turns": 17,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/silverstone-6.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -2230,8 +2230,8 @@
         {
           "id": "silverstone-7",
           "seasons": "1997-2009",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 5.141,
+          "turns": 17,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/silverstone-7.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -2239,8 +2239,8 @@
         {
           "id": "silverstone-8",
           "seasons": "2010-2025",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 5.891,
+          "turns": 18,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/silverstone-8.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -2280,17 +2280,17 @@
       "countryId": "belgium",
       "latitude": 50.437222,
       "longitude": 5.971389,
-      "type": null,
-      "direction": null,
-      "lengthKm": null,
-      "turns": null,
+      "type": "RACE",
+      "direction": "CLOCKWISE",
+      "lengthKm": 7.004,
+      "turns": 19,
       "totalRacesHeld": null,
       "layouts": [
         {
           "id": "spa-francorchamps-1",
           "seasons": "1950-1956,1958-1968,1970",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 14.12,
+          "turns": 21,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/spa-francorchamps-1.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -2298,8 +2298,8 @@
         {
           "id": "spa-francorchamps-2",
           "seasons": "1983,1985-2002",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 6.94,
+          "turns": 19,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/spa-francorchamps-2.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -2307,8 +2307,8 @@
         {
           "id": "spa-francorchamps-3",
           "seasons": "2004-2005",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 6.976,
+          "turns": 19,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/spa-francorchamps-3.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -2316,8 +2316,8 @@
         {
           "id": "spa-francorchamps-4",
           "seasons": "2007-2025",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 7.004,
+          "turns": 19,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/spa-francorchamps-4.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -2332,17 +2332,17 @@
       "countryId": "austria",
       "latitude": 47.219722,
       "longitude": 14.764722,
-      "type": null,
-      "direction": null,
-      "lengthKm": null,
-      "turns": null,
+      "type": "RACE",
+      "direction": "CLOCKWISE",
+      "lengthKm": 4.326,
+      "turns": 10,
       "totalRacesHeld": null,
       "layouts": [
         {
           "id": "spielberg-1",
           "seasons": "1970-1976",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 5.911,
+          "turns": 16,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/spielberg-1.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -2350,8 +2350,8 @@
         {
           "id": "spielberg-2",
           "seasons": "1977-1987",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 5.942,
+          "turns": 18,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/spielberg-2.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -2359,8 +2359,8 @@
         {
           "id": "spielberg-3",
           "seasons": "1997-2003,2014-2025",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 4.326,
+          "turns": 10,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/spielberg-3.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -2375,17 +2375,17 @@
       "countryId": "japan",
       "latitude": 34.843056,
       "longitude": 136.540556,
-      "type": null,
-      "direction": null,
-      "lengthKm": null,
-      "turns": null,
+      "type": "RACE",
+      "direction": "CLOCKWISE",
+      "lengthKm": 5.807,
+      "turns": 18,
       "totalRacesHeld": null,
       "layouts": [
         {
           "id": "suzuka-1",
           "seasons": "1987-2002",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 5.86,
+          "turns": 18,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/suzuka-1.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -2393,8 +2393,8 @@
         {
           "id": "suzuka-2",
           "seasons": "2003-2006,2009-2019,2022-2025",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 5.807,
+          "turns": 18,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/suzuka-2.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -2409,17 +2409,17 @@
       "countryId": "spain",
       "latitude": 39.458778,
       "longitude": -0.325556,
-      "type": null,
-      "direction": null,
-      "lengthKm": null,
-      "turns": null,
+      "type": "STREET",
+      "direction": "CLOCKWISE",
+      "lengthKm": 5.419,
+      "turns": 25,
       "totalRacesHeld": null,
       "layouts": [
         {
           "id": "valencia-1",
           "seasons": "2008-2012",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 5.419,
+          "turns": 25,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/valencia-1.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -2511,17 +2511,17 @@
       "countryId": "south-korea",
       "latitude": 34.733333,
       "longitude": 126.416667,
-      "type": null,
-      "direction": null,
-      "lengthKm": null,
-      "turns": null,
+      "type": "RACE",
+      "direction": "ANTI_CLOCKWISE",
+      "lengthKm": 5.615,
+      "turns": 18,
       "totalRacesHeld": null,
       "layouts": [
         {
           "id": "yeongam-1",
           "seasons": "2010-2013",
-          "lengthKm": null,
-          "turns": null,
+          "lengthKm": 5.615,
+          "turns": 18,
           "effective": false,
           "svgUrl": "https://raw.githubusercontent.com/MisterSix2295/f1-circuits-svg/main/circuits/white-outline/yeongam-1.svg",
           "layoutSource": "MisterSix2295/f1-circuits-svg"
@@ -2660,6 +2660,21 @@
       "direction": "CLOCKWISE",
       "lengthKm": 5.416,
       "turns": 22,
+      "totalRacesHeld": null,
+      "layouts": [],
+      "specSource": "f1db/f1db",
+      "layoutSource": null
+    },
+    {
+      "id": "sirius",
+      "name": "Sirius Autodrom",
+      "countryId": "russia",
+      "latitude": 43.410278,
+      "longitude": 39.968271,
+      "type": "ROAD",
+      "direction": "CLOCKWISE",
+      "lengthKm": 5.848,
+      "turns": 18,
       "totalRacesHeld": null,
       "layouts": [],
       "specSource": "f1db/f1db",
