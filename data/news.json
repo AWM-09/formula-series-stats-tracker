@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T15:34:09Z",
+  "updatedAt": "2026-12-28T19:19:52Z",
   "source": "Crash.net, Autosport and FIA RSS",
   "feedStatus": {
     "f1:crashnet": "ok",
@@ -11,6 +11,102 @@
   "aiEnrichment": "local-structured-fallback",
   "aiModel": "",
   "articles": [
+    {
+      "id": "df66e2a86ba085ce",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "The crucial lesson Perez didn’t expect to learn at Cadillac",
+      "summary": "“It’s better to be alone than in bad company,” a quote popularly attributed to George Washington, ought to be a lesson to all Formula 1 drivers who have struggled in some regard and found their teams unsympathetic. Sergio Perez won five grands prix with Red Bull but was dropped…",
+      "link": "https://www.autosport.com/f1/news/the-crucial-lesson-perez-didnt-expect-to-learn-at-cadillac/10885311/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "published": "2026-12-28T15:00:03Z",
+      "source": "Autosport",
+      "category": "General",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "Red Bull Racing",
+        "Cadillac"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "d10ecb05f70f55c7",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Lewis Hamilton compares Ferrari and Mercedes experiences after two years at Maranello",
+      "summary": "Lewis Hamilton believes his connection with Ferrari has reached a similar level to the one he enjoyed after two seasons with Mercedes, despite contrasting results on the track",
+      "link": "https://www.crash.net/f1/news/1112433/1/lewis-hamilton-compares-ferrari-and-mercedes-experiences-after-two-years",
+      "published": "2026-12-28T10:00:00Z",
+      "source": "Crash.net",
+      "category": "General",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "Mercedes",
+        "Ferrari"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "df7caba1ecd6ae4c",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "The factors behind Red Bull's slow start to F1 2026",
+      "summary": "Max Verstappen will head into the 2027 Formula 1 season as the bookmakers’ favourite to clinch his fifth world title - but that was a very unrealistic scenario in only July this year. It’s because Red Bull suffered a slow start to the 2026 regulation switch with no podiums acros…",
+      "link": "https://www.autosport.com/f1/news/the-three-factors-behind-red-bulls-slow-start-to-f1-2026/10885233/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "published": "2026-12-28T09:14:06Z",
+      "source": "Autosport",
+      "category": "Technical & rules",
+      "topicTags": [
+        "regulations"
+      ],
+      "teams": [
+        "Red Bull Racing"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "6eeee46f5ec42cc5",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "What Lando Norris has learned to accept after short-lived F1 reign",
+      "summary": "Lando Norris opens up on his learnings from the 2026 F1 season.",
+      "link": "https://www.crash.net/f1/news/1112352/1/what-lando-norris-has-learned-accept-after-short-lived-f1-reign",
+      "published": "2026-12-28T09:00:00Z",
+      "source": "Crash.net",
+      "category": "General",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
     {
       "id": "32b2fa8a30d6934f",
       "series": "f1",
@@ -1316,98 +1412,6 @@
         "regulations"
       ],
       "teams": [],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "6b8038e72d9187ff",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Autosport Top 50 of 2026: #22 Pierre Gasly",
-      "summary": "Saddled with a car that generally qualified better than it raced, Gasly had a roller-coaster season. One thing that could be said of the A526 was that it had remarkable straightline efficiency, and yet one of his best early-season finishes was at Suzuka, that great test of a dri…",
-      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-22-pierre-gasly/10883239/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "published": "2026-12-17T08:19:11Z",
-      "source": "Autosport",
-      "category": "General",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "4533fa262d62e680",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Autosport Top 50 of 2026: #19 Isack Hadjar",
-      "summary": "After being elevated to the Red Bull line-up in his sophomore year, the Frenchman has perhaps been more of a match for Max Verstappen than most of his team-mates across the past few seasons. Underpinned by exceptional qualifying pace, Hadjar enjoyed a strong first year with Red…",
-      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-19-isack-hadjar/10883250/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "published": "2026-12-17T08:18:08Z",
-      "source": "Autosport",
-      "category": "Driver moves",
-      "topicTags": [
-        "driver-moves"
-      ],
-      "teams": [
-        "Red Bull Racing"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "ab687777e4f50d7d",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Autosport Top 50 of 2026: #13 George Russell",
-      "summary": "Russell began 2026 as favourite to win the drivers’ championship but the season soon unravelled. Some of it was bad luck – a safety car deployment just after he pitted in Japan, engine failures at Barcelona and Sepang, opening-lap deployment glitches in Belgium and Mexico. With…",
-      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-13-george-russell/10883279/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "published": "2026-12-17T08:16:35Z",
-      "source": "Autosport",
-      "category": "Technical & rules",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "f5be93127a6eceae",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Autosport Top 50 of 2026: #11 Liam Lawson",
-      "summary": "This has been a true career renaissance. Seemingly down and out after being bumped out of Red Bull last year just two races in, Lawson dug deep to become one of 2026’s top performers. Frequently the gatekeeper between the frontrunners and the midfield, Lawson was consistently ex…",
-      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-11-liam-lawson/10883283/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "published": "2026-12-17T08:15:52Z",
-      "source": "Autosport",
-      "category": "General",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "Red Bull Racing"
-      ],
       "drivers": [],
       "event": "",
       "majorUpgrade": false,
