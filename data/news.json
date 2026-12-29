@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T19:19:52Z",
+  "updatedAt": "2026-12-29T16:44:54Z",
   "source": "Crash.net, Autosport and FIA RSS",
   "feedStatus": {
     "f1:crashnet": "ok",
@@ -11,6 +11,166 @@
   "aiEnrichment": "local-structured-fallback",
   "aiModel": "",
   "articles": [
+    {
+      "id": "74082ef3d13c4e36",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "\"Then I'm like the Pogacar of F1\" – Verstappen jokes about yo-yo racing in 2026",
+      "summary": "Although Max Verstappen is certainly no fan of the current Formula 1 regulations, the Dutchman demonstrated in both Las Vegas and Abu Dhabi that he has mastered the energy management game. Pierre Gasly described the night race on the Strip as a Tour de France stage, with the Gra…",
+      "link": "https://www.autosport.com/f1/news/then-im-like-the-pogacar-of-f1-max-verstappen-jokes-about-yo-yo-racing-in-2026/10885470/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "published": "2026-12-29T15:34:20Z",
+      "source": "Autosport",
+      "category": "Race weekend",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "5bf3f3ed8cdc2111",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Why Williams' 50th celebration will be a weird mix of pride and guilt",
+      "summary": "The 2027 season marks the 50th anniversary of one of F1's oldest teams. Williams turns 50 on 8 February, a moment it will mark with a fan event in London dubbed W50 Live. Williams is celebrating its half-century milestone with mixed emotions. The team Sir Frank Williams and Patr…",
+      "link": "https://www.autosport.com/f1/news/why-williams-50th-celebration-will-be-a-weird-mix-of-pride-and-guilt/10885393/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "published": "2026-12-29T11:55:55Z",
+      "source": "Autosport",
+      "category": "General",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "Williams"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "1c998f455b89e636",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "F1 team bosses' top 10 drivers of 2026 vote revealed",
+      "summary": "F1 team bosses have ranked their top 10 drivers of the 2026 season.",
+      "link": "https://www.crash.net/f1/news/1112458/1/f1-team-bosses-top-10-drivers-2026-vote-revealed",
+      "published": "2026-12-29T11:30:48Z",
+      "source": "Crash.net",
+      "category": "General",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "f84af8dc91334056",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Ex-F1 driver assesses rise of influencers and slams ‘c***’ engine regulations",
+      "summary": "A former F1 driver has reflected on the changing landscape of Formula 1 under Liberty Media whilst delivering a damning verdict on the sport's current engine regulations",
+      "link": "https://www.crash.net/f1/news/1112436/1/ex-f1-driver-assesses-rise-influencers-and-slams-c-engine-regulations",
+      "published": "2026-12-29T10:00:00Z",
+      "source": "Crash.net",
+      "category": "Technical & rules",
+      "topicTags": [
+        "driver-moves"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "b89bcee52e17f7d8",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Max Verstappen outlines bullish F1 2027 target after statement win",
+      "summary": "Max Verstappen sets out his clear objective for F1 2027.",
+      "link": "https://www.crash.net/f1/news/1112354/1/max-verstappen-outlines-bullish-f1-2027-target-after-statement-win",
+      "published": "2026-12-29T09:00:00Z",
+      "source": "Crash.net",
+      "category": "General",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "0b8c44915f4c39c8",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Red Bull ties down two more key F1 figures after Verstappen and Mekies",
+      "summary": "Red Bull has prioritised stability in 2026. Max Verstappen announced a contract extension until the end of 2030 ahead of his final home race at Zandvoort, and Laurent Mekies followed suit two months later. Having signed his new deal in October, the team principal is under contra…",
+      "link": "https://www.autosport.com/f1/news/red-bull-ties-down-two-more-key-f1-figures-after-max-verstappen-and-laurent-mekies/10885384/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "published": "2026-12-29T08:56:45Z",
+      "source": "Autosport",
+      "category": "Driver moves",
+      "topicTags": [
+        "driver-moves"
+      ],
+      "teams": [
+        "Red Bull Racing"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "0238ade1bb1dac0a",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Red Bull secures futures of two more crucial F1 figures after Max Verstappen and Laurent Mekies",
+      "summary": "Red Bull has tied down the futures of two of its key F1 figures.",
+      "link": "https://www.crash.net/f1/news/1112457/1/red-bull-secures-futures-two-more-crucial-f1-figures-after-max-verstappen-and",
+      "published": "2026-12-28T21:55:11Z",
+      "source": "Crash.net",
+      "category": "General",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "Red Bull Racing"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
     {
       "id": "df66e2a86ba085ce",
       "series": "f1",
@@ -1250,168 +1410,6 @@
       "teams": [
         "Cadillac"
       ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "e35324dbad35a75b",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Ferrari outline requirements for next F1 team principal after Fred Vasseur’s exit",
-      "summary": "Ferrari CEO Benedetto Vigna has outlined the leadership qualities he is looking for in Fred Vasseur's successor and revealed that discussions have already taken place with key figures within the team",
-      "link": "https://www.crash.net/f1/news/1112423/1/ferrari-outline-requirements-next-f1-team-principal-after-fred-vasseurs-exit",
-      "published": "2026-12-17T09:45:00Z",
-      "source": "Crash.net",
-      "category": "Team news",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "Ferrari"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "344c1ef250472cc3",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Autosport Top 50 of 2026: #49 Nico Hulkenberg",
-      "summary": "He’d been seemingly forever on the cusp of the points without crossing into the top 10, and the German finally broke his duck for the year at the Hungarian Grand Prix – round 11 – after the early season was undone by iffy reliability and slow starts to races. Once Audi began to…",
-      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-49-nico-hulkenberg/10882836/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "published": "2026-12-17T08:30:27Z",
-      "source": "Autosport",
-      "category": "Race weekend",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "Audi"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "21109c86374b7ecc",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Autosport Top 50 of 2026: #40 Gabriel Bortoleto",
-      "summary": "Opened Audi’s season with a ninth-place finish in Melbourne but spent much of the season frustratingly on the outside of the top 10 as Audi faced a tough fight against its midfield adversaries. His run to two consecutive eighth-place finishes at Silverstone and Spa demonstrated…",
-      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-40-gabriel-bortoleto/10883170/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "published": "2026-12-17T08:27:32Z",
-      "source": "Autosport",
-      "category": "General",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "Audi"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "f133fb17444241e4",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Autosport Top 50 of 2026: #31 Rafael Camara",
-      "summary": "Following Gabriel Bortoleto and Leonardo Fornaroli on the successful Trident-to-Invicta, F3-to-F2 pipeline, Camara showed his pure talent with five pole positions; he never qualified outside the top six. Mistakes in wheel-to-wheel combat were costly in the Montreal, Monaco and M…",
-      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-31-rafael-camara/10883192/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "published": "2026-12-17T08:23:16Z",
-      "source": "Autosport",
-      "category": "Race weekend",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "6350364920c3c190",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Autosport Top 50 of 2026: #29 Oscar Piastri",
-      "summary": "Had a curiously anonymous season, as if what happened in Australia was a portent: an unexpected torque surge caught him out on the lap to the grid, rotating him into the barrier so he didn’t even start his home race. His cause wasn’t aided by the McLaren’s tetchy handling. The M…",
-      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-29-oscar-piastri/10883196/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "published": "2026-12-17T08:22:21Z",
-      "source": "Autosport",
-      "category": "Race weekend",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "McLaren"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "505503cbe5c9cc2e",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Autosport Top 50 of 2026: #25 Ollie Bearman",
-      "summary": "When the F1 field was struggling to find its feet at the start of 2026, Bearman revelled in the chaos and was one of the brightest lights in the opening races. His run to seventh in the Albert Park opener preceded a scintillating fifth in Shanghai, where the Briton beat Pierre G…",
-      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-25-ollie-bearman/10883228/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "published": "2026-12-17T08:20:12Z",
-      "source": "Autosport",
-      "category": "General",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "c8184122161f72a2",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Autosport Top 50 of 2026: #24 Arvid Lindblad",
-      "summary": "s F1’s sole rookie at the start of the year, the Briton made an immediate impact with his first-lap heroics in Australia, where he briefly worked his way up to third – later finishing eighth as the first race under the 2026 rules eventually normalised. On qualifying pace, he was…",
-      "link": "https://www.autosport.com/general/news/autosport-top-50-of-2026-24-arvid-lindblad/10883231/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "published": "2026-12-17T08:20:02Z",
-      "source": "Autosport",
-      "category": "Technical & rules",
-      "topicTags": [
-        "regulations"
-      ],
-      "teams": [],
       "drivers": [],
       "event": "",
       "majorUpgrade": false,
