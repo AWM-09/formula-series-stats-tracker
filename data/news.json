@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T16:44:54Z",
+  "updatedAt": "2026-12-30T16:23:40Z",
   "source": "Crash.net, Autosport and FIA RSS",
   "feedStatus": {
     "f1:crashnet": "ok",
@@ -11,6 +11,74 @@
   "aiEnrichment": "local-structured-fallback",
   "aiModel": "",
   "articles": [
+    {
+      "id": "da5f688a99519a56",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Arvid Lindblad reveals biggest lessons from rookie F1 season",
+      "summary": "Arvid Lindblad has reflected on the challenges of his maiden F1 season and identified the areas he needs to improve heading into his second year",
+      "link": "https://www.crash.net/f1/news/1112438/1/arvid-lindblad-reveals-biggest-lessons-rookie-f1-season",
+      "published": "2026-12-30T10:00:00Z",
+      "source": "Crash.net",
+      "category": "General",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "dfb2d6eb6805367f",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Red Bull details what caused Verstappen's mysterious issue in 2026",
+      "summary": "Aside from the difficulties associated with the much-discussed Formula 1 regulations, one topic repeatedly cropped up at Red Bull in 2026: car degradation. Max Verstappen spoke about it openly after qualifying at Monza, for example. The Dutchman explained that the performance of…",
+      "link": "https://www.autosport.com/f1/news/red-bull-details-what-caused-verstappens-mysterious-issue-in-2026/10885547/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "published": "2026-12-30T09:13:33Z",
+      "source": "Autosport",
+      "category": "Race weekend",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "Red Bull Racing"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "3e5f088674932e1d",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Kimi Antonelli hopes for “super cool” multi-driver F1 2027 title fight",
+      "summary": "Kimi Antonelli would welcome a multi-driver F1 title fight in 2027.",
+      "link": "https://www.crash.net/f1/news/1112355/1/kimi-antonelli-hopes-super-cool-multi-driver-f1-2027-title-fight",
+      "published": "2026-12-30T09:00:00Z",
+      "source": "Crash.net",
+      "category": "General",
+      "topicTags": [
+        "driver-moves"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
     {
       "id": "74082ef3d13c4e36",
       "series": "f1",
@@ -1337,78 +1405,6 @@
       ],
       "teams": [
         "Mercedes"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "df0a11cdd41a700e",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Ferrari CEO opens up on circumstances surrounding Fred Vasseur’s departure",
-      "summary": "Ferrari CEO Benedetto Vigna has explained why he did not question Fred Vasseur's decision to step down as the Italian team's F1 team principal",
-      "link": "https://www.crash.net/f1/news/1112428/1/ferrari-ceo-opens-circumstances-surrounding-fred-vasseurs-departure",
-      "published": "2026-12-17T14:00:00Z",
-      "source": "Crash.net",
-      "category": "Driver moves",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "Ferrari"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "3bd7915a4906730b",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Fred Vasseur breaks silence following Ferrari F1 departure",
-      "summary": "Fred Vasseur has issued a farewell message to Ferrari's staff, fans and partners following the end of his four-year spell as the team's F1 team principal",
-      "link": "https://www.crash.net/f1/news/1112426/1/fred-vasseur-breaks-silence-following-ferrari-f1-departure",
-      "published": "2026-12-17T12:30:00Z",
-      "source": "Crash.net",
-      "category": "Driver moves",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "Ferrari"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "b6d8dab7a3e3c334",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Cadillac F1 owners no longer targets of US criminal investigation",
-      "summary": "Companies associated with Cadillac F1 shareholder Mark Walter are no longer the focus of a federal criminal fraud investigation",
-      "link": "https://www.crash.net/f1/news/1112424/1/cadillac-f1-owners-no-longer-targets-us-criminal-investigation",
-      "published": "2026-12-17T11:00:00Z",
-      "source": "Crash.net",
-      "category": "Governance & calendar",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "Cadillac"
       ],
       "drivers": [],
       "event": "",
