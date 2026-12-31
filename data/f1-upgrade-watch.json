@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-30T16:27:02Z",
+  "updatedAt": "2026-12-31T16:42:49Z",
   "season": 2026,
   "nextRace": null,
-  "sourceNewsUpdatedAt": "2026-12-30T16:23:40Z",
+  "sourceNewsUpdatedAt": "2026-12-31T16:39:22Z",
   "aiEnrichment": "local-structured-fallback",
   "teams": [
     {
@@ -79,9 +79,39 @@
     },
     {
       "team": "Mercedes",
-      "nextUpgrade": null,
-      "reportedUpdates": [],
-      "status": "not-announced"
+      "nextUpgrade": {
+        "id": "e1c253161d8d3b7e:Mercedes",
+        "team": "Mercedes",
+        "season": 2026,
+        "event": "",
+        "eventDate": "",
+        "components": [],
+        "status": "reported",
+        "statusLabel": "Reported by publisher",
+        "detail": "There was considerable surprise when the outcome of the first ADUO period (Additional Development and Upgrade Opportunities) filtered through the Formula 1 paddock in Monaco. It was Red Bull rather than Mercedes that had been ranked highest by the FIA – partly because only the i…",
+        "sourceTitle": "How Red Bull made major strides with its F1 engine without ADUO upgrades",
+        "sourceUrl": "https://www.autosport.com/f1/news/how-red-bull-made-major-strides-with-its-f1-engine-without-aduo-upgrades/10885705/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+        "sourceDate": "2026-12-31",
+        "sourceType": "media-report"
+      },
+      "reportedUpdates": [
+        {
+          "id": "e1c253161d8d3b7e:Mercedes",
+          "team": "Mercedes",
+          "season": 2026,
+          "event": "",
+          "eventDate": "",
+          "components": [],
+          "status": "reported",
+          "statusLabel": "Reported by publisher",
+          "detail": "There was considerable surprise when the outcome of the first ADUO period (Additional Development and Upgrade Opportunities) filtered through the Formula 1 paddock in Monaco. It was Red Bull rather than Mercedes that had been ranked highest by the FIA – partly because only the i…",
+          "sourceTitle": "How Red Bull made major strides with its F1 engine without ADUO upgrades",
+          "sourceUrl": "https://www.autosport.com/f1/news/how-red-bull-made-major-strides-with-its-f1-engine-without-aduo-upgrades/10885705/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+          "sourceDate": "2026-12-31",
+          "sourceType": "media-report"
+        }
+      ],
+      "status": "reported"
     },
     {
       "team": "Ferrari",
@@ -91,9 +121,39 @@
     },
     {
       "team": "Red Bull Racing",
-      "nextUpgrade": null,
-      "reportedUpdates": [],
-      "status": "not-announced"
+      "nextUpgrade": {
+        "id": "e1c253161d8d3b7e:Red Bull Racing",
+        "team": "Red Bull Racing",
+        "season": 2026,
+        "event": "",
+        "eventDate": "",
+        "components": [],
+        "status": "reported",
+        "statusLabel": "Reported by publisher",
+        "detail": "There was considerable surprise when the outcome of the first ADUO period (Additional Development and Upgrade Opportunities) filtered through the Formula 1 paddock in Monaco. It was Red Bull rather than Mercedes that had been ranked highest by the FIA – partly because only the i…",
+        "sourceTitle": "How Red Bull made major strides with its F1 engine without ADUO upgrades",
+        "sourceUrl": "https://www.autosport.com/f1/news/how-red-bull-made-major-strides-with-its-f1-engine-without-aduo-upgrades/10885705/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+        "sourceDate": "2026-12-31",
+        "sourceType": "media-report"
+      },
+      "reportedUpdates": [
+        {
+          "id": "e1c253161d8d3b7e:Red Bull Racing",
+          "team": "Red Bull Racing",
+          "season": 2026,
+          "event": "",
+          "eventDate": "",
+          "components": [],
+          "status": "reported",
+          "statusLabel": "Reported by publisher",
+          "detail": "There was considerable surprise when the outcome of the first ADUO period (Additional Development and Upgrade Opportunities) filtered through the Formula 1 paddock in Monaco. It was Red Bull rather than Mercedes that had been ranked highest by the FIA – partly because only the i…",
+          "sourceTitle": "How Red Bull made major strides with its F1 engine without ADUO upgrades",
+          "sourceUrl": "https://www.autosport.com/f1/news/how-red-bull-made-major-strides-with-its-f1-engine-without-aduo-upgrades/10885705/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+          "sourceDate": "2026-12-31",
+          "sourceType": "media-report"
+        }
+      ],
+      "status": "reported"
     },
     {
       "team": "Aston Martin",

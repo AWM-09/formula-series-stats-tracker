@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T16:23:40Z",
+  "updatedAt": "2026-12-31T16:39:22Z",
   "source": "Crash.net, Autosport and FIA RSS",
   "feedStatus": {
     "f1:crashnet": "ok",
@@ -11,6 +11,100 @@
   "aiEnrichment": "local-structured-fallback",
   "aiModel": "",
   "articles": [
+    {
+      "id": "8202f08130cd3460",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "\"We are against time\": Why Cadillac had to stop thinking long term",
+      "summary": "Sergio Perez has warned that Cadillac cannot sacrifice immediate progress at the altar of its long-term ambitions in Formula 1. The US-owned team, a partnership between TWG Motorsports and General Motors, is in the process of building a huge new factory in Fishers, a suburb of I…",
+      "link": "https://www.autosport.com/f1/news/we-are-against-time-why-cadillac-had-to-stop-thinking-long-term/10885764/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "published": "2026-12-31T16:30:04Z",
+      "source": "Autosport",
+      "category": "General",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "Cadillac"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "e1c253161d8d3b7e",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "How Red Bull made major strides with its F1 engine without ADUO upgrades",
+      "summary": "There was considerable surprise when the outcome of the first ADUO period (Additional Development and Upgrade Opportunities) filtered through the Formula 1 paddock in Monaco. It was Red Bull rather than Mercedes that had been ranked highest by the FIA – partly because only the i…",
+      "link": "https://www.autosport.com/f1/news/how-red-bull-made-major-strides-with-its-f1-engine-without-aduo-upgrades/10885705/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "published": "2026-12-31T12:00:03Z",
+      "source": "Autosport",
+      "category": "Technical & rules",
+      "topicTags": [
+        "technical-upgrade",
+        "regulations"
+      ],
+      "teams": [
+        "Mercedes",
+        "Red Bull Racing"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": true,
+      "upgradeStatus": "unspecified",
+      "gridPenaltyMentioned": false,
+      "importance": "high",
+      "aiTagged": false
+    },
+    {
+      "id": "54a524258d98d0ea",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Lando Norris recognised in King’s New Year Honours list",
+      "summary": "Lando Norris has been recognised by the crown in the King's New Year Honours.",
+      "link": "https://www.crash.net/f1/news/1112460/1/lando-norris-recognised-kings-new-year-honours-list",
+      "published": "2026-12-31T09:25:46Z",
+      "source": "Crash.net",
+      "category": "General",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "f406ac7c05045797",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Lewis Hamilton reveals lifestyle fix made him “two and a half years younger”",
+      "summary": "Lewis Hamilton shares his secret to dealing with increasingly-long F1 seasons as he gets older.",
+      "link": "https://www.crash.net/f1/news/1112326/1/lewis-hamilton-reveals-lifestyle-fix-made-him-two-and-half-years-younger",
+      "published": "2026-12-31T09:00:00Z",
+      "source": "Crash.net",
+      "category": "General",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
     {
       "id": "da5f688a99519a56",
       "series": "f1",
@@ -505,7 +599,7 @@
       "id": "018464070d3e6dcc",
       "series": "f1",
       "seriesLabel": "F1",
-      "title": "Oscar Piastri: First time in my career I had to adapt so much",
+      "title": "Piastri: First time in my career I had to adapt so much",
       "summary": "Oscar Piastri says that 2026's Formula 1 cars have required \"a fundamental overhaul\" in driving style, and feels he's never had to work on adapting to a new car as much in his racing career. A strong end to 2026 was reflected in Piastri's trio of podium finishes, two third place…",
       "link": "https://www.autosport.com/f1/news/oscar-piastri-first-time-in-my-career-i-had-to-adapt-so-much/10884897/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
       "published": "2026-12-25T15:30:05Z",
@@ -1309,102 +1403,6 @@
       ],
       "teams": [
         "Ferrari"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "2f5229f5e29ae9ee",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Key Ferrari F1 engineer Togninalli departs Maranello",
-      "summary": "Ferrari's long-standing head of track engineering Matteo Togninalli has left the Formula 1 squad in what is the second major departure following the exit of team principal Fred Vasseur. Togninalli has been a key figure of Ferrari for decades, first joining the Scuderia straight…",
-      "link": "https://www.autosport.com/f1/news/key-ferrari-f1-engineer-matteo-togninalli-departs-maranello/10883646/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "published": "2026-12-18T09:20:57Z",
-      "source": "Autosport",
-      "category": "Driver moves",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "Ferrari"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "125cdbe4a190beec",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Mercedes highlighted F1 2026 as \"our year\" during ground-effect struggles",
-      "summary": "Toto Wolff has revealed that Mercedes pinpointed the 2026 Formula 1 campaign as “our year” during its title drought in the ground effect era. The Silver Arrows dominated its way to a ninth constructors’ title and 10th drivers’ crown via Kimi Antonelli this season to end a barren…",
-      "link": "https://www.autosport.com/f1/news/mercedes-highlighted-f1-2026-as-our-year-during-ground-effect-struggles/10883503/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
-      "published": "2026-12-17T17:00:03Z",
-      "source": "Autosport",
-      "category": "General",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "Mercedes"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "c3ddd1157f28cf6f",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Ferrari chairman set for crucial talks with frontrunner to replace Fred Vasseur",
-      "summary": "Aprilia Racing CEO Massimo Rivola is reportedly set to meet with Ferrari chairman John Elkann on Sunday as the Italian marque continues its search for a new F1 team principal",
-      "link": "https://www.crash.net/f1/news/1112431/1/ferrari-chairman-set-crucial-talks-frontrunner-replace-fred-vasseur",
-      "published": "2026-12-17T16:55:00Z",
-      "source": "Crash.net",
-      "category": "Team news",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "Ferrari"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "620d93f2da4492d4",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "George Russell tipped for ‘much easier’ 2027 F1 season after Kimi Antonelli's title success",
-      "summary": "Mercedes boss Toto Wolff believes Kimi Antonelli's maiden F1 world championship triumph could ease the weight of expectation on George Russell heading into 2027",
-      "link": "https://www.crash.net/f1/news/1112430/1/george-russell-tipped-much-easier-2027-f1-season-after-kimi-antonellis-title",
-      "published": "2026-12-17T15:30:00Z",
-      "source": "Crash.net",
-      "category": "Race weekend",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "Mercedes"
       ],
       "drivers": [],
       "event": "",
