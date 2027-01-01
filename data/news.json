@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T16:39:22Z",
+  "updatedAt": "2027-01-01T16:49:33Z",
   "source": "Crash.net, Autosport and FIA RSS",
   "feedStatus": {
     "f1:crashnet": "ok",
@@ -11,6 +11,52 @@
   "aiEnrichment": "local-structured-fallback",
   "aiModel": "",
   "articles": [
+    {
+      "id": "f0ca22116c338ae3",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Verstappen on the dream he shared with Mateschitz and why he may never drive for Ferrari",
+      "summary": "While Max Verstappen seriously considered walking away from Formula 1 on several occasions during the opening months of 2026 – something he spoke openly about in an exclusive interview with Autosport – the eventual outcome proved to be considerably more positive, including for F…",
+      "link": "https://www.autosport.com/f1/news/the-dream-max-verstappen-shared-with-dietrich-mateschitz-and-why-he-may-never-drive-for-ferrari/10885820/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "published": "2027-01-01T09:12:13Z",
+      "source": "Autosport",
+      "category": "General",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "Ferrari"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "cc5b1c0670a447b2",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "What’s new in F1 2027? Every rule change explained",
+      "summary": "Everything you need to know about the changes for the upcoming 2027 Formula 1 season.",
+      "link": "https://www.crash.net/f1/news/1112347/1/whats-new-f1-2027-every-rule-change-explained",
+      "published": "2027-01-01T09:00:00Z",
+      "source": "Crash.net",
+      "category": "Technical & rules",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
     {
       "id": "8202f08130cd3460",
       "series": "f1",
@@ -1350,54 +1396,6 @@
       "published": "2026-12-18T12:25:00Z",
       "source": "Crash.net",
       "category": "Team news",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "Ferrari"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "f5aea25f11b81eb0",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Max Verstappen fights back tears as Gianpiero Lambiase partnership comes to an end",
-      "summary": "Max Verstappen showed a rare display of emotion after being presented with a video celebrating his decade-long partnership with Gianpiero Lambiase at Red Bull",
-      "link": "https://www.crash.net/f1/news/1112434/1/max-verstappen-fights-back-tears-gianpiero-lambiase-partnership-comes-end",
-      "published": "2026-12-18T10:55:00Z",
-      "source": "Crash.net",
-      "category": "General",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "Red Bull Racing"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "be58d117bbaecee8",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Ferrari loses long-serving senior figure following Fred Vasseur's departure",
-      "summary": "Ferrari has confirmed the departure of head of track engineering Matteo Togninalli, bringing an end to his association with the Italian F1 team spanning more than two decades",
-      "link": "https://www.crash.net/f1/news/1112432/1/ferrari-lose-long-serving-senior-figure-just-days-after-fred-vasseurs-departure",
-      "published": "2026-12-18T09:25:00Z",
-      "source": "Crash.net",
-      "category": "Driver moves",
       "topicTags": [
         "general"
       ],

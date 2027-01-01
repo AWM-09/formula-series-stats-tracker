@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-31T16:42:49Z",
-  "season": 2026,
+  "updatedAt": "2027-01-01T16:51:18Z",
+  "season": 2027,
   "nextRace": null,
-  "sourceNewsUpdatedAt": "2026-12-31T16:39:22Z",
+  "sourceNewsUpdatedAt": "2027-01-01T16:49:33Z",
   "aiEnrichment": "local-structured-fallback",
   "teams": [
     {
@@ -82,7 +82,7 @@
       "nextUpgrade": {
         "id": "e1c253161d8d3b7e:Mercedes",
         "team": "Mercedes",
-        "season": 2026,
+        "season": 2027,
         "event": "",
         "eventDate": "",
         "components": [],
@@ -98,7 +98,7 @@
         {
           "id": "e1c253161d8d3b7e:Mercedes",
           "team": "Mercedes",
-          "season": 2026,
+          "season": 2027,
           "event": "",
           "eventDate": "",
           "components": [],
@@ -124,7 +124,7 @@
       "nextUpgrade": {
         "id": "e1c253161d8d3b7e:Red Bull Racing",
         "team": "Red Bull Racing",
-        "season": 2026,
+        "season": 2027,
         "event": "",
         "eventDate": "",
         "components": [],
@@ -140,7 +140,7 @@
         {
           "id": "e1c253161d8d3b7e:Red Bull Racing",
           "team": "Red Bull Racing",
-          "season": 2026,
+          "season": 2027,
           "event": "",
           "eventDate": "",
           "components": [],

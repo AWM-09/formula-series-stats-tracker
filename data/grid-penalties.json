@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T16:42:49Z",
+  "updatedAt": "2027-01-01T16:51:18Z",
   "source": "Official FIA documents + MIT-licensed historical F1 penalty compilation",
   "liveDocumentCount": 33,
   "liveDocumentsFound": true,
@@ -11414,7 +11414,7 @@
       "label": "Formula 1",
       "firstSeason": 1950,
       "historicalPenaltyDataFrom": 2020,
-      "lastSeasonChecked": 2026,
+      "lastSeasonChecked": 2027,
       "accessibleArchiveYears": [
         "2020",
         "2021",
@@ -11429,7 +11429,7 @@
     "f2": {
       "label": "Formula 2",
       "firstSeason": 2017,
-      "lastSeasonChecked": 2026,
+      "lastSeasonChecked": 2027,
       "checkedYears": [
         2017,
         2018,
@@ -11440,7 +11440,8 @@
         2023,
         2024,
         2025,
-        2026
+        2026,
+        2027
       ],
       "accessibleArchiveYears": [
         2017,
@@ -11473,7 +11474,7 @@
     "f3": {
       "label": "Formula 3",
       "firstSeason": 2019,
-      "lastSeasonChecked": 2026,
+      "lastSeasonChecked": 2027,
       "checkedYears": [
         2019,
         2020,
@@ -11482,7 +11483,8 @@
         2023,
         2024,
         2025,
-        2026
+        2026,
+        2027
       ],
       "accessibleArchiveYears": [
         2019,
@@ -11514,7 +11516,7 @@
     "url": "https://github.com/j5t3313/F1_Penalties_Dashboard",
     "license": "MIT",
     "licenseUrl": "https://github.com/j5t3313/F1_Penalties_Dashboard/blob/main/LICENSE",
-    "updatedAt": "2026-12-31T16:40:41Z",
+    "updatedAt": "2027-01-01T16:49:54Z",
     "coverage": {
       "2020": {
         "rowsRead": 139,
