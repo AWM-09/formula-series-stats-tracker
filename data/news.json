@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T16:49:33Z",
+  "updatedAt": "2027-01-02T15:32:52Z",
   "source": "Crash.net, Autosport and FIA RSS",
   "feedStatus": {
     "f1:crashnet": "ok",
@@ -11,6 +11,75 @@
   "aiEnrichment": "local-structured-fallback",
   "aiModel": "",
   "articles": [
+    {
+      "id": "345ddf18e10afb55",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "Bottas: Cadillac reliability woes cost me 50% of 2026 F1 season",
+      "summary": "Valtteri Bottas reckons that Cadillac's mechanical issues across its maiden Formula 1 season cost him about half of the year, as the Finn suffered with poor reliability more than team-mate Sergio Perez. The American squad produced its first F1 car for 2026 and, while performance…",
+      "link": "https://www.autosport.com/f1/news/bottas-cadillac-reliability-woes-cost-me-50-of-2026-f1-season/10885971/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "published": "2027-01-02T11:00:11Z",
+      "source": "Autosport",
+      "category": "General",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [
+        "Cadillac"
+      ],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "ec815f5f61cae610",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "The F1 drivers under the most pressure heading into crucial 2027 season",
+      "summary": "Which drivers need to up their game in F1 2027?",
+      "link": "https://www.crash.net/f1/feature/1112403/1/f1-drivers-under-most-pressure-heading-crucial-2027-season",
+      "published": "2027-01-02T09:00:00Z",
+      "source": "Crash.net",
+      "category": "General",
+      "topicTags": [
+        "general"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
+    {
+      "id": "af7ea5f2739e9512",
+      "series": "f1",
+      "seriesLabel": "F1",
+      "title": "FIA: 2027 F1 tweaks will make \"noticeable difference\"",
+      "summary": "Formula 1's powertrain tweaks for 2027 will make a \"noticeable difference\" based on early driver feedback, says the FIA's single-seater director Nikolas Tombazis, who expects teams to find over 40bhp over the winter with the updated regulations. The dominance of battery charge i…",
+      "link": "https://www.autosport.com/f1/news/fia-2027-f1-tweaks-will-make-noticeable-difference/10885891/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk",
+      "published": "2027-01-01T16:59:22Z",
+      "source": "Autosport",
+      "category": "Governance & calendar",
+      "topicTags": [
+        "driver-moves",
+        "regulations"
+      ],
+      "teams": [],
+      "drivers": [],
+      "event": "",
+      "majorUpgrade": false,
+      "upgradeStatus": "not-upgrade",
+      "gridPenaltyMentioned": false,
+      "importance": "low",
+      "aiTagged": false
+    },
     {
       "id": "f0ca22116c338ae3",
       "series": "f1",
@@ -1324,78 +1393,6 @@
       "published": "2026-12-18T16:50:00Z",
       "source": "Crash.net",
       "category": "General",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "Ferrari"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "db98272bd16b01e2",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Max Verstappen’s private ‘telling off’ marked turning point in Gianpiero Lambiase relationship",
-      "summary": "Gianpiero Lambiase has revealed how a private conversation at Suzuka over Max Verstappen's team radio behaviour helped strengthen their relationship during the early years of their Red Bull partnership",
-      "link": "https://www.crash.net/f1/news/1112440/1/max-verstappens-private-telling-marked-turning-point-gianpiero-lambiase",
-      "published": "2026-12-18T15:25:00Z",
-      "source": "Crash.net",
-      "category": "General",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "Red Bull Racing"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "831a7032623518a0",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Toto Wolff explains why Mercedes earmarked 2026 as ‘our year’ in F1",
-      "summary": "Toto Wolff has revealed how Mercedes used the lessons learned during their ground-effect struggles to lay the foundations for their return to F1 championship-winning ways in 2026",
-      "link": "https://www.crash.net/f1/news/1112439/1/toto-wolff-explains-why-mercedes-earmarked-2026-our-year-f1",
-      "published": "2026-12-18T13:55:00Z",
-      "source": "Crash.net",
-      "category": "Race weekend",
-      "topicTags": [
-        "general"
-      ],
-      "teams": [
-        "Mercedes"
-      ],
-      "drivers": [],
-      "event": "",
-      "majorUpgrade": false,
-      "upgradeStatus": "not-upgrade",
-      "gridPenaltyMentioned": false,
-      "importance": "low",
-      "aiTagged": false
-    },
-    {
-      "id": "4c10550de132a9f4",
-      "series": "f1",
-      "seriesLabel": "F1",
-      "title": "Ferrari urged to listen to Lewis Hamilton when choosing Fred Vasseur’s successor",
-      "summary": "Ferrari has been urged to utilise Lewis Hamilton's championship-winning experience when deciding who should succeed Fred Vasseur as team principal",
-      "link": "https://www.crash.net/f1/news/1112435/1/ferrari-urged-listen-lewis-hamilton-when-choosing-fred-vasseurs-successor",
-      "published": "2026-12-18T12:25:00Z",
-      "source": "Crash.net",
-      "category": "Team news",
       "topicTags": [
         "general"
       ],
